@@ -41,7 +41,7 @@ Contributors are **not**:
 
 ## Ownership and Structure
 
-WRDLNKDN is operated by **Drake Ent LLC**, doing business as **WRDLNKDN**.
+WRDLNKDN is operated by **Drake Svc LLC**, doing business as **WRDLNKDN**.
 
 For details on why this structure exists and how it may evolve:
 - **[Structure and Governance](Structure-and-Governance)**
@@ -79,3 +79,8 @@ For project direction involvement:
 - **[Steering Committee](Steering-Committee)**
 
 ---
+
+## Additional Resources
+
+- [WebDev README](https://github.com/WRDLNKDN/WebDev/blob/main/README.md) — Technical setup, project structure, and development guidelines
+- [Contributing Guide](https://github.com/WRDLNKDN/WebDev/blob/main/CONTRIBUTING.md) — How to contribute, code style, and PR process
