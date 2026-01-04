@@ -12,8 +12,12 @@ This wiki exists to explain the *why*, the *shape*, and the *intent* behind what
 - **[Project README](../blob/main/README.md)**  
   The source of truth for what this project is, how it works, and how to get rolling.
 
-- **[Contribution & Labeling Rules](../blob/main/.github/CONTRIBUTING.md)**  
+- **[Contribution & Labeling Rules](https://github.com/WRDLNKDN/WebDev/blob/main/CONTRIBUTING.md)**  
   The rules of the road for issues, labels, milestones, and keeping our workflow sharp.
+
+> **Note:**  
+> - `CONTRIBUTING.md` = How to contribute, code style, PR process, and workflow rules.  
+> - `CONTRIBUTORS.md` = Credits and thanks to project contributors.
 
 ---
 
