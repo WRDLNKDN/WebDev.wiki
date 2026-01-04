@@ -41,4 +41,46 @@ Contributing does not grant ownership, equity, or governance rights.
 
 ## Ownership and Structure
 
-WRDLNKDN is operated by **Drake**
+WRDLNKDN is operated by **Drake Ent LLC**, doing business as **WRDLNKDN**.
+
+Contributors do not hold ownership or authority within the LLC.
+
+---
+
+## Compensation
+
+Contributions are voluntary.
+
+WRDLNKDN does not provide:
+
+- Wages or salaries  
+- Stipends  
+- Profit sharing  
+- Payment for time or services  
+
+---
+
+## Expense Reimbursement
+
+Some Contributors may incur expenses on behalf of WRDLNKDN.
+
+Reimbursement is **possible**, not automatic, and subject to the conditions below.
+
+---
+
+### Eligibility
+
+Only Contributors with a **signed Contributor Agreement on file** may submit expenses for reimbursement.
+
+---
+
+### Reimbursable Expenses
+
+Expenses must be:
+
+- Directly related to WRDLNKDN activities  
+- Ordinary and necessary  
+- Personally paid by the Contributor  
+- Supported by receipts or documentation  
+
+Examples include software tools, event costs,
