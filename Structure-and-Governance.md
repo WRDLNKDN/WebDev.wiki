@@ -1,110 +1,105 @@
 # Structure and Governance
 
-This page explains why **WRDLNKDN** is currently operated as a DBA of **Drake Ent LLC**, how this structure supports the community in its early stages, and how governance may evolve over time.
+This page explains how WRDLNKDN is currently structured, how governance works today, and how both may evolve over time.
 
-It also explains how to express interest in helping guide the community forward.
-
----
-
-## Why We Started with Drake Ent LLC (DBA WRDLNKDN)
-
-WRDLNKDN is currently operated by **Drake Ent LLC**, doing business as **WRDLNKDN**.
-
-This structure was chosen intentionally to allow the community to:
-
-- Start quickly without heavy legal or administrative overhead  
-- Operate transparently and at or near cost  
-- Reimburse legitimate expenses cleanly and responsibly  
-- Avoid premature governance complexity  
-- Protect contributors and the community from legal ambiguity  
-
-A DBA allows WRDLNKDN to operate under its own name while keeping a single legal and financial entity during early growth.
+The goal is transparency without unnecessary complexity.
 
 ---
 
-## What This Structure Does (and Does Not) Mean
+## Purpose
 
-### What it means
-- WRDLNKDN has a clear legal owner and accountable operator  
-- Financial handling is centralized and auditable  
-- Contributors can participate without legal or financial risk  
-- Decisions can be made efficiently in early stages  
+WRDLNKDN is intentionally structured to allow the community to operate quickly, responsibly, and at low administrative overhead while remaining adaptable as participation grows.
 
-### What it does not mean
-- This is not a nonprofit  
-- This is not a permanent structure  
-- This does not prevent future shared governance  
-- This does not imply control for control’s sake  
-
-The goal is **stability first**, not centralization forever.
+This page documents:
+- The current legal and operating structure
+- Where authority and responsibility sit today
+- How governance may evolve in the future
 
 ---
 
-## How Governance May Evolve
+## Current Legal Structure
 
-As WRDLNKDN grows, the structure may evolve based on:
+WRDLNKDN operates as a **doing business as (DBA)** name under **Drake Ent LLC**.
 
-- Community size and engagement  
-- Operational complexity  
-- Sustainability needs  
-- Clear interest in shared governance  
+This means:
+- WRDLNKDN is not a separate legal entity
+- Drake Ent LLC is the legal and financial operator
+- Contracts, payments, and reimbursements are handled by the LLC
 
-Possible future paths include (but are not limited to):
-
-- Creating a separate LLC for WRDLNKDN  
-- Introducing a formal steering committee or advisory group  
-- Transitioning to a cooperative or other shared-ownership model  
-- Establishing a nonprofit arm for specific initiatives  
-
-No changes will be made lightly or unilaterally.  
-Any structural shift would be deliberate, transparent, and community-informed.
+This structure allows WRDLNKDN to function under its own community identity while maintaining a single, accountable legal entity.
 
 ---
 
-## Steering Committee (Interest and Exploration)
+## Why This Structure Exists
 
-As part of thinking ahead, we are open to forming a **Steering Committee** to help guide WRDLNKDN’s direction, values, and potential future structure.
+The current structure was chosen to:
+- Enable fast startup and iteration
+- Avoid premature legal complexity
+- Centralize financial and legal responsibility
+- Keep administrative costs low
+- Allow governance to evolve intentionally rather than reactively
 
-This is **exploratory**, not a formal governing body at this stage.
-
-A Steering Committee would likely help with:
-- Community direction and priorities  
-- Norms, values, and guardrails  
-- Evaluating future governance models  
-- Advising on when a structural shift makes sense  
-
-Participation would be collaborative and advisory.
+This is a pragmatic starting point, not a permanent declaration.
 
 ---
 
-## How to Express Interest in the Steering Committee
+## Governance Today
 
-If you are interested in being considered for a future Steering Committee, please email:
+At present:
+- Final authority rests with the operator (Drake Ent LLC)
+- Contributors participate voluntarily and without ownership or control
+- Advisory input is provided through the Steering Committee
 
-**wrdlnkdn@gmail.com**
-
-Include the following information:
-
-- Your name  
-- A link to your LinkedIn profile  
-- Your Discord handle  
-- Confirmation that you’ve joined the WRDLNKDN Discord  
-  (invite link: https://discord.gg/RkenxynH)  
-- A brief note on why you’re interested and how you’d like to contribute  
-
-This helps us understand interest, experience, and perspectives as we think about next steps.
+There is no formal voting, membership governance, or shared ownership model at this stage.
 
 ---
 
-## Transparency Going Forward
+## Advisory Role: Steering Committee
 
-Structural decisions will be documented here as they evolve.
+WRDLNKDN maintains a **Steering Committee** to provide perspective and guidance.
 
-If and when WRDLNKDN moves beyond the DBA model, this page will be updated to reflect:
-- The new structure  
-- The rationale for the change  
-- What it means for contributors and the community  
+The Steering Committee:
+- Is advisory only
+- Does not hold decision-making or fiduciary authority
+- Helps surface risks, opportunities, and future considerations
 
-Clarity and trust matter more than speed.
+More details:
+- **[Steering Committee](Steering-Committee)**
+
+---
+
+## Governance Evolution
+
+As WRDLNKDN grows, governance may evolve to include:
+- A separate legal entity
+- Shared or community governance models
+- Formalized roles or decision processes
+
+Any such changes will be:
+- Documented publicly
+- Communicated clearly
+- Reflected in updated agreements and policies
+
+No governance changes occur silently.
+
+---
+
+## Why Signed Agreements Are Not Public
+
+WRDLNKDN publishes the full text and version history of all agreements and policies for transparency.
+
+Signed agreements are **not stored in GitHub** because they contain personal information such as names, email addresses, and signatures. GitHub repositories are not an appropriate place to store executed legal documents or personal data.
+
+All Contributors sign the same published agreement version applicable at the time of signing.  
+Signed copies are stored privately by the operator to protect contributor privacy.
+
+---
+
+## Related Documentation
+
+- **[Contributor Onboarding](Contributor-Onboarding)**  
+- **[Reimbursement Request](Reimbursement-Request)**  
+- **WRDLNKDN Agreements Repository**  
+  https://github.com/WRDLNKDN/WRDLNKDN-Agreements
 
 ---
