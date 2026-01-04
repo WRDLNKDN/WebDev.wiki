@@ -1,5 +1,3 @@
-# Steering Committee
-
 The Steering Committee is an advisory group that helps guide WRDLNKDN thoughtfully as it grows.
 
 ---
