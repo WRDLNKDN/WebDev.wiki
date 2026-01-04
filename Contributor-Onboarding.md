@@ -59,6 +59,18 @@ WRDLNKDN does not provide:
 - Payment for time or services  
 
 ---
+## DBA and Banking Clarification
+
+WRDLNKDN is a **doing business as (DBA)** name operated by **Drake Ent LLC**.
+
+WRDLNKDN is not a separate legal entity.
+
+All contracts, payments, and reimbursements are handled by **Drake Ent LLC**.  
+Any reimbursement approved for WRDLNKDN activities is paid from the LLC’s business account.
+
+This structure allows WRDLNKDN to operate under its own community name while maintaining a single legal and financial entity.
+
+---
 
 ## Expense Reimbursement
 
