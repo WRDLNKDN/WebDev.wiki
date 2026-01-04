@@ -29,61 +29,47 @@ This wiki exists to explain the *why*, the *shape*, and the *intent* behind what
 - A duplicate of the README or CONTRIBUTING files  
 - A replacement for issues, pull requests, or code comments  
 
-Those belong in the repository itself and stay authoritative there.
-
 ---
 
 ## 🤝 Getting Involved (Read This First)
 
 Casual participation is always welcome.
 
-If you plan to contribute **regularly** or may incur **reimbursable expenses**, there is one important requirement:
+If you plan to contribute **regularly** or may incur **reimbursable expenses**:
 
 > **A signed Contributor Agreement is required before incurring reimbursable expenses or taking on ongoing contributor responsibilities.**
 
-This keeps expectations clear and protects both contributors and the project.
-
 Start here:
-- **[Contributor Onboarding](Contributor-Onboarding)**  
-  Expectations, boundaries, FAQs, and when a Contributor Agreement is required.
+- **[Contributor Onboarding](Contributor-Onboarding)**
 
 Join the conversation:
-- **[WRDLNKDN Discord](https://discord.gg/Yv6pHzEW)**  
-  Where day-to-day discussion, coordination, and Steering Committee conversation happens.
+- **[WRDLNKDN Discord](https://discord.gg/Yv6pHzEW)**
 
 ---
 
 ## 💸 Expense Reimbursement
-
-WRDLNKDN operates at or near cost.
 
 Reimbursement is possible **only** for Contributors who:
 - Have a signed Contributor Agreement on file
 - Submit documented, eligible expenses
 - Receive approval prior to payment
 
-Details live here:
+Details:
 - **[Reimbursement Request](Reimbursement-Request)**
 
 ---
 
 ## 🏗️ Structure and Direction
 
-To understand how WRDLNKDN is set up today and how it may evolve:
-
 - **[Structure and Governance](Structure-and-Governance)**  
-  Why we’re operating as Drake Ent LLC DBA WRDLNKDN, and how that can change over time.
-
-- **[Steering Committee](Steering-Committee)**  
-  An advisory group helping guide the community thoughtfully as it grows.
+- **[Steering Committee](Steering-Committee)**
 
 ---
 
 ## 🗣️ Need Something?
 
-- Open an **[Issue](../../issues)** or **[Pull Request](../../pulls)** if you want to contribute or spot a bug.
-- For questions about contribution, structure, or reimbursement, email:  
-  **wrdlnkdn@gmail.com**
+- Open an **[Issue](../../issues)** or **[Pull Request](../../pulls)**  
+- Or email: **wrdlnkdn@gmail.com**
 
 ---
 
