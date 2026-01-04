@@ -1,5 +1,3 @@
-# Reimbursement Request
-
 This page explains how Contributors may request reimbursement for approved expenses incurred on behalf of **WRDLNKDN**.
 
 ---
