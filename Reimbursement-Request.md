@@ -14,9 +14,9 @@ You may submit a reimbursement request only if:
 
 ## DBA and Payment Source
 
-WRDLNKDN operates as a DBA of **Drake Ent LLC**.
+WRDLNKDN operates as a DBA of **Drake Svc LLC**.
 
-All approved reimbursements are issued by **Drake Ent LLC** from its business account.
+All approved reimbursements are issued by **Drake Svc LLC** from its business account.
 
 ---
 
