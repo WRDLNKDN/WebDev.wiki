@@ -6,6 +6,16 @@ Reimbursement is intended to cover legitimate out-of-pocket expenses only and is
 
 ---
 
+## DBA and Payment Source (Important)
+
+WRDLNKDN operates as a **doing business as (DBA)** name of **Drake Ent LLC**.
+
+WRDLNKDN is not a separate legal entity and does not maintain its own bank account.
+
+All approved reimbursements are issued by **Drake Ent LLC** from its business bank account, even when the expense relates specifically to WRDLNKDN activities.
+
+---
+
 ## Who Can Submit a Reimbursement Request
 
 You may submit a reimbursement request **only if**:
@@ -81,7 +91,7 @@ Incomplete requests may be delayed or declined.
 - Approval is discretionary and subject to available funds  
 - Submission does not guarantee reimbursement  
 
-Approved reimbursements will be paid from the LLC’s business account.
+Approved reimbursements are paid from the LLC’s business account.
 
 ---
 
