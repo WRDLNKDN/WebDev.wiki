@@ -21,7 +21,7 @@ The Steering Committee:
 - Serves in an advisory capacity only
 - Does not vote on decisions
 - Does not manage operations
-- Does not represent WRDLNKDN or Drake Ent LLC
+- Does not represent WRDLNKDN or Drake Svc LLC
 
 All final decisions remain with the operator.
 
