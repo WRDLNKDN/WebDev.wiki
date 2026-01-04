@@ -19,11 +19,11 @@ This page documents:
 
 ## Current Legal Structure
 
-WRDLNKDN operates as a **doing business as (DBA)** name under **Drake Ent LLC**.
+WRDLNKDN operates as a **doing business as (DBA)** name under **Drake Svc LLC**.
 
 This means:
 - WRDLNKDN is not a separate legal entity
-- Drake Ent LLC is the legal and financial operator
+- Drake Svc LLC is the legal and financial operator
 - Contracts, payments, and reimbursements are handled by the LLC
 
 This structure allows WRDLNKDN to function under its own community identity while maintaining a single, accountable legal entity.
@@ -46,7 +46,7 @@ This is a pragmatic starting point, not a permanent declaration.
 ## Governance Today
 
 At present:
-- Final authority rests with the operator (Drake Ent LLC)
+- Final authority rests with the operator (Drake Svc LLC)
 - Contributors participate voluntarily and without ownership or control
 - Advisory input is provided through the Steering Committee
 
