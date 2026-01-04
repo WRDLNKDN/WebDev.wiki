@@ -1,5 +1,3 @@
-# Contributor Onboarding
-
 This page explains what it means to contribute to **WRDLNKDN**, including expectations, boundaries, and how expense reimbursement works.
 
 ---
