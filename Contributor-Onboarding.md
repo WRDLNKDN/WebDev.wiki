@@ -1,107 +1,157 @@
-# 👋 Welcome to the WeirdLinkedIn WebDev Wiki
+# Contributor Onboarding
 
 ## TL;DR
 
-This wiki explains why WeirdLinkedIn exists, how it is structured, and how decisions are made.  
-If you are new, start with the README and Resources.  
-If you are contributing, read the onboarding and governance pages before doing work or spending money.
+You are welcome to contribute casually without paperwork.  
+If you plan to contribute regularly, take on ownership, or incur reimbursable expenses, onboarding is required first.
 
-This wiki provides context and direction, not task-level instructions.
-
----
-
-This is the high-level context and orientation space for the **WeirdLinkedIn** project, living in the  
-**WRDLNKDN/WebDev** GitHub repository.
-
-This wiki exists to explain the *why*, the *shape*, and the *intent* behind what we’re building.
+Do not spend money or commit to ongoing work until onboarding is complete.
 
 ---
 
-## 📚 Start Here
+## Who This Is For
 
-- **[Project README](../blob/main/README.md)**  
-  The source of truth for what this project is, how it works, and how to get rolling.
+This page is for anyone who wants to contribute to WeirdLinkedIn beyond casual drive by participation.
 
-- **[Resources](Resources)**  
-  The single place to find all project links, including Google Drive, GitHub boards, Discord, and fundraising.
+This includes contributors who plan to:
+- Contribute code, documentation, or design work on an ongoing basis
+- Participate in planning, steering, or governance
+- Incur reimbursable expenses
+- Represent the project publicly or operationally
 
-- **Contribution & Labeling Rules**  
-  The rules of the road for issues, labels, milestones, and keeping our workflow sharp.
-  - [CONTRIBUTING.md](https://github.com/WRDLNKDN/WebDev/blob/main/CONTRIBUTING.md)  
-  - [CONTRIBUTORS.md](https://github.com/WRDLNKDN/WebDev/blob/main/CONTRIBUTORS.md)
-
----
-
-## 🧭 What This Wiki Is (and Isn’t)
-
-### This wiki **is**:
-- The place for high-level project context, vision, and rationale
-- Where architectural overviews, design intent, and long-form thinking live
-- Where we document *why* decisions were made, not just *what* was done
-
-### This wiki **isn’t**:
-- A dumping ground for process rules or task-level instructions
-- A duplicate of the README or CONTRIBUTING files
-- A replacement for issues, pull requests, or code comments
+If that is not you, feel free to jump into Discord or open an issue without onboarding.
 
 ---
 
-## 📁 Files, Assets, and Source of Truth
+## Casual Contributions (No Onboarding Required)
 
-Before creating or moving files, read these pages:
+You may contribute without onboarding if you are:
+- Opening issues or commenting on discussions
+- Submitting small pull requests
+- Providing feedback or ideas
+- Participating in Discord conversations
 
-- **[Google Drive Structure and Usage](Google-Drive-Structure-and-Usage)**  
-  Explains where files live in Google Drive and how folders are organized.
-
-- **[File Management and Asset Lifecycle](File-Management-and-Asset-Lifecycle)**  
-  Explains how files move from draft to review to final to GitHub.
-
-Short version:
-Google Drive is where work happens.  
-GitHub is where approved outputs are published.
+Casual contributors:
+- Do not incur expenses
+- Do not take ownership of long running work
+- Do not make binding decisions on behalf of the project
 
 ---
 
-## 🤝 Getting Involved (Read This First)
+## When Onboarding Is Required
 
-Casual participation is always welcome.
+Onboarding is required before you:
+- Take on a recurring contributor role
+- Join a working group or committee
+- Incur any reimbursable expense
+- Represent WeirdLinkedIn externally in an official capacity
 
-If you plan to contribute **regularly** or may incur **reimbursable expenses**:
+This protects both the contributor and the project.
 
-> **A signed Contributor Agreement is required before incurring reimbursable expenses or taking on ongoing contributor responsibilities.**
+---
+
+## Onboarding Steps
+
+### 1. Review project context
 
 Start here:
-- **[Contributor Onboarding](Contributor-Onboarding)**
+- Project README  
+  https://github.com/WRDLNKDN/WebDev/blob/main/README.md
 
-Join the conversation:
-- **[WRDLNKDN Discord](https://discord.gg/RkenxynH)**
+- Resources  
+  https://github.com/WRDLNKDN/WebDev/wiki/Resources
+
+- Structure and Governance  
+  https://github.com/WRDLNKDN/WebDev/wiki/Structure-and-Governance
 
 ---
 
-## 💸 Expense Reimbursement
+### 2. Review file and asset rules
 
-Reimbursement is possible **only** for Contributors who:
-- Have a signed Contributor Agreement on file
-- Submit documented, eligible expenses
-- Receive approval prior to payment
+Required reading:
+- Google Drive Structure and Usage  
+  https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
+
+- File Management and Asset Lifecycle  
+  https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
+
+---
+
+### 3. Sign the Contributor Agreement
+
+A signed Contributor Agreement is required before:
+- Incurring expenses
+- Taking on ongoing responsibilities
+
+If you do not yet have the agreement, ask in Discord or open an issue.
+
+---
+
+### 4. Confirm communication channels
+
+- Join Discord  
+  https://discord.gg/RkenxynH
+
+- Ensure you can access:
+  - GitHub Issues  
+    https://github.com/WRDLNKDN/WebDev/issues
+  - Pull Requests  
+    https://github.com/WRDLNKDN/WebDev/pulls
+
+---
+
+### 5. Clarify scope
+
+Before starting ongoing work, confirm:
+- What you are contributing
+- Who you coordinate with
+- What decisions you can make independently
+
+When in doubt, document the agreement in a GitHub issue.
+
+---
+
+## Expense and Reimbursement Policy
+
+Reimbursement is possible only if:
+- A Contributor Agreement is on file
+- Expenses are documented
+- Approval is received prior to payment
 
 Details:
-- **[Reimbursement Request](Reimbursement-Request)**
+- Reimbursement Request  
+  https://github.com/WRDLNKDN/WebDev/wiki/Reimbursement-Request
+
+Expenses incurred without prior approval may not be reimbursed.
 
 ---
 
-## 🏗️ Structure and Direction
+## Source of Truth
 
-- **[Structure and Governance](Structure-and-Governance)**  
-- **[Steering Committee](Steering-Committee)**
+- Work happens in Google Drive  
+  https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
+
+- Planning and tracking happen in GitHub  
+  https://github.com/orgs/WRDLNKDN/projects/1
+
+- Discussion happens in Discord  
+  https://discord.gg/RkenxynH
+
+- Approved outputs live in GitHub `/Assets`
+
+If there is a conflict, ask before acting.
 
 ---
 
-## 🗣️ Need Something?
+## Questions or Next Steps
 
-- Open an **[Issue](../../issues)** or **[Pull Request](../../pulls)**  
-- Or email: **wrdlnkdn@gmail.com**
+If you are unsure whether onboarding applies to you:
+- Ask in Discord
+- Or open a GitHub issue  
+  https://github.com/WRDLNKDN/WebDev/issues
+
+We would rather answer early questions than clean up late confusion.
 
 ---
 
-Stay weird. Build cool stuff. 🚀
+Welcome aboard. Stay weird.
