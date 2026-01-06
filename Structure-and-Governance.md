@@ -1,5 +1,3 @@
-# Structure and Governance
-
 This page explains how WRDLNKDN is currently structured, how governance works today, and how both may evolve over time.
 
 The goal is transparency without unnecessary complexity.
