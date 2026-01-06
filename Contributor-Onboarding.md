@@ -1,84 +1,107 @@
-This page explains what it means to contribute to **WRDLNKDN**, including expectations, boundaries, and how expense reimbursement works.
+# 👋 Welcome to the WeirdLinkedIn WebDev Wiki
+
+## TL;DR
+
+This wiki explains why WeirdLinkedIn exists, how it is structured, and how decisions are made.  
+If you are new, start with the README and Resources.  
+If you are contributing, read the onboarding and governance pages before doing work or spending money.
+
+This wiki provides context and direction, not task-level instructions.
 
 ---
 
-## Who This Is For
+This is the high-level context and orientation space for the **WeirdLinkedIn** project, living in the  
+**WRDLNKDN/WebDev** GitHub repository.
 
-This page applies to individuals considering becoming **Contributors**.
-
-Casual participation does not require agreement to these terms.
-
-This page matters if you plan to:
-- Contribute on an ongoing basis
-- Incur expenses on behalf of WRDLNKDN
+This wiki exists to explain the *why*, the *shape*, and the *intent* behind what we’re building.
 
 ---
 
-## What a Contributor Is
+## 📚 Start Here
 
-A **Contributor** voluntarily assists with WRDLNKDN activities, which may include:
+- **[Project README](../blob/main/README.md)**  
+  The source of truth for what this project is, how it works, and how to get rolling.
 
-- Moderation or facilitation  
-- Content creation or curation  
-- Research or synthesis  
-- Event or initiative support  
-- Technical or operational help  
+- **[Resources](Resources)**  
+  The single place to find all project links, including Google Drive, GitHub boards, Discord, and fundraising.
 
-There are no required hours or long-term commitments.
-
----
-
-## What a Contributor Is Not
-
-Contributors are **not**:
-- Owners or members
-- Employees or contractors
-- Decision-makers or voting authorities
+- **Contribution & Labeling Rules**  
+  The rules of the road for issues, labels, milestones, and keeping our workflow sharp.
+  - [CONTRIBUTING.md](https://github.com/WRDLNKDN/WebDev/blob/main/CONTRIBUTING.md)  
+  - [CONTRIBUTORS.md](https://github.com/WRDLNKDN/WebDev/blob/main/CONTRIBUTORS.md)
 
 ---
 
-## Ownership and Structure
+## 🧭 What This Wiki Is (and Isn’t)
 
-WRDLNKDN is operated by **Drake Svc LLC**, doing business as **WRDLNKDN**.
+### This wiki **is**:
+- The place for high-level project context, vision, and rationale
+- Where architectural overviews, design intent, and long-form thinking live
+- Where we document *why* decisions were made, not just *what* was done
 
-For details on why this structure exists and how it may evolve:
-- **[Structure and Governance](Structure-and-Governance)**
-
----
-
-## Contributor Agreement (Required for Reimbursable Activity)
-
-> **A signed Contributor Agreement is required before incurring reimbursable expenses.**
-
-The authoritative agreement text lives here:
-- https://github.com/WRDLNKDN/WRDLNKDN-Agreements/blob/main/contributor-agreement.md
-
-To sign:
-1. Download the Word template from the repo
-2. Sign electronically
-3. Email the signed copy to **wrdlnkdn@gmail.com**
-
-Signed agreements are stored privately and are not kept in GitHub.
+### This wiki **isn’t**:
+- A dumping ground for process rules or task-level instructions
+- A duplicate of the README or CONTRIBUTING files
+- A replacement for issues, pull requests, or code comments
 
 ---
 
-## Expense Reimbursement
+## 📁 Files, Assets, and Source of Truth
 
-Details and submission process:
+Before creating or moving files, read these pages:
+
+- **[Google Drive Structure and Usage](Google-Drive-Structure-and-Usage)**  
+  Explains where files live in Google Drive and how folders are organized.
+
+- **[File Management and Asset Lifecycle](File-Management-and-Asset-Lifecycle)**  
+  Explains how files move from draft to review to final to GitHub.
+
+Short version:
+Google Drive is where work happens.  
+GitHub is where approved outputs are published.
+
+---
+
+## 🤝 Getting Involved (Read This First)
+
+Casual participation is always welcome.
+
+If you plan to contribute **regularly** or may incur **reimbursable expenses**:
+
+> **A signed Contributor Agreement is required before incurring reimbursable expenses or taking on ongoing contributor responsibilities.**
+
+Start here:
+- **[Contributor Onboarding](Contributor-Onboarding)**
+
+Join the conversation:
+- **[WRDLNKDN Discord](https://discord.gg/RkenxynH)**
+
+---
+
+## 💸 Expense Reimbursement
+
+Reimbursement is possible **only** for Contributors who:
+- Have a signed Contributor Agreement on file
+- Submit documented, eligible expenses
+- Receive approval prior to payment
+
+Details:
 - **[Reimbursement Request](Reimbursement-Request)**
 
 ---
 
-## Where Collaboration Happens
+## 🏗️ Structure and Direction
 
-- **[WRDLNKDN Discord](https://discord.gg/Yv6pHzEW)**
-
-For project direction involvement:
+- **[Structure and Governance](Structure-and-Governance)**  
 - **[Steering Committee](Steering-Committee)**
 
 ---
 
-## Additional Resources
+## 🗣️ Need Something?
 
-- [WebDev README](https://github.com/WRDLNKDN/WebDev/blob/main/README.md) — Technical setup, project structure, and development guidelines
-- [Contributing Guide](https://github.com/WRDLNKDN/WebDev/blob/main/CONTRIBUTING.md) — How to contribute, code style, and PR process
+- Open an **[Issue](../../issues)** or **[Pull Request](../../pulls)**  
+- Or email: **wrdlnkdn@gmail.com**
+
+---
+
+Stay weird. Build cool stuff. 🚀
