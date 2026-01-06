@@ -1,12 +1,11 @@
-# File Management and Asset Lifecycle
-
 This page defines how files move from creation to publication across Google Drive and GitHub.
+
 Its purpose is to keep collaboration simple, repositories clean, and the source of truth unambiguous.
 
 For a complete list of project links and tools, see:
 https://github.com/WRDLNKDN/WebDev/wiki/Resources
 
-For exact Google Drive folder placement, see:
+For exact Google Drive folder placement and organization, see:
 https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
 
 ---
@@ -15,7 +14,7 @@ https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
 
 Google Drive is the source of truth for all working files.  
 Files stay in Drive until they are reviewed and approved.  
-Only approved, final files that are required by the repository are copied into GitHub.  
+Only approved, final files that are required by the repository are copied into GitHub.
 
 GitHub Assets is a downstream snapshot, not a working folder.
 
@@ -31,7 +30,7 @@ Google Drive
 
 GitHub  
 - Where approved outputs are published  
-- Contains only files required by the site, documentation, or repo  
+- Contains only files required by the site, documentation, or repository  
 
 Drive first. GitHub last.
 
@@ -41,7 +40,7 @@ Drive first. GitHub last.
 
 ### 1. Draft and Working Files
 
-Location:
+Location:  
 Google Drive only
 
 Examples:
@@ -51,7 +50,7 @@ Examples:
 - Iterative versions
 
 Rules:
-- Multiple versions allowed
+- Multiple versions are allowed
 - Informal naming is acceptable
 - These files must not be added to GitHub
 
@@ -59,14 +58,14 @@ Rules:
 
 ### 2. Review Files
 
-Location:
+Location:  
 Google Drive only
 
 Files that are ready for feedback but not yet approved.
 
 Acceptable patterns:
-- Subfolder named REVIEW
-- Filename suffix such as _REVIEW
+- Subfolder named `REVIEW`
+- Filename suffix such as `_REVIEW`
 
 Rules:
 - Still not eligible for GitHub
@@ -76,13 +75,13 @@ Rules:
 
 ### 3. Final and Approved Files
 
-Location:
+Location:  
 Google Drive only
 
 Files that are approved and ready for use.
 
 Recommended patterns:
-- FINAL subfolder
+- `FINAL` subfolder
 - Clear naming that indicates approval
 
 Rules:
@@ -94,18 +93,18 @@ Rules:
 
 ### 4. GitHub Distribution Snapshot
 
-Location:
+Location:  
 GitHub repository `/Assets` folder
 
 Only files that meet all criteria below may be copied to GitHub:
 - Approved and final
-- Required by the site, documentation, or repo
+- Required by the site, documentation, or repository
 - Not actively edited by non developers
 
 Examples:
 - Logos used by the website
 - Default banners referenced by the frontend
-- Images required for README or docs
+- Images required for README or documentation
 
 Non examples:
 - Drafts
@@ -120,7 +119,7 @@ Non examples:
 GitHub Assets must always map back to an approved file in Drive.
 
 Recommended approaches:
-- Maintain a GITHUB subfolder inside FINAL
+- Maintain a `GITHUB` subfolder inside `FINAL`
 - Or document clearly which Drive file corresponds to the GitHub copy
 
 If a file cannot be traced back to Drive, it does not belong in GitHub.
