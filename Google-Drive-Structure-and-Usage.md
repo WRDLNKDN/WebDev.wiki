@@ -63,4 +63,89 @@ Common contents:
 - Architecture diagrams
 - Technical documentation
 - Design references
-- Supporting materials for
+- Supporting materials for development
+
+Examples:
+- Engineering/Architecture/
+- Engineering/Docs/
+- Engineering/Diagrams/
+
+Do not store marketing graphics or social content here.
+
+---
+
+## Operations
+
+Used for how the project runs.
+
+Common contents:
+- Governance documents
+- Processes and workflows
+- Policies and decision records
+
+Examples:
+- Operations/Governance/
+- Operations/Processes/
+- Operations/Policies/
+
+Do not store creative or technical build artifacts here.
+
+---
+
+## Finance
+
+Used for financial tracking and fundraising related materials.
+
+Common contents:
+- Fundraising documentation
+- Expense tracking
+- Budget planning
+
+Examples:
+- Finance/Fundraising/
+- Finance/Expenses/
+- Finance/Budgets/
+
+Do not store marketing creative or engineering artifacts here.
+
+---
+
+## Community
+
+Used for people facing and collaboration related materials.
+
+Common contents:
+- Event planning
+- Partnerships
+- Communications
+- Community initiatives
+
+Examples:
+- Community/Events/
+- Community/Partnerships/
+- Community/Communications/
+
+Do not store internal governance or technical documentation here.
+
+---
+
+## General Placement Rules
+
+- Files live in the folder that reflects how they are used
+- Working and draft files stay in Google Drive
+- Approved files are explicitly marked as FINAL
+- Only approved, required files are copied to GitHub
+
+For approval and publishing rules, see:
+https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
+
+---
+
+## When in Doubt
+
+If you are unsure where something belongs:
+- Place it in the most logical functional folder
+- Ask in Discord before creating a new top level pattern
+- Update this page if a new category is introduced
+
+Consistency beats cleverness.
