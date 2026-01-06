@@ -8,11 +8,11 @@ Reimbursement is limited, intentional, and documented to protect both the contri
 
 ## TL;DR
 
-- Reimbursement is **not automatic**
-- A signed Contributor Agreement is required
-- Expenses must be approved before reimbursement
-- Receipts must be uploaded to the designated Google Drive folder
-- Requests are submitted by **email with a direct Google Drive link to the receipt**
+- Reimbursement is **not automatic**  
+- A signed Contributor Agreement is required  
+- Expenses must be approved before reimbursement  
+- Receipts must be uploaded to the designated Google Drive folder  
+- Requests are submitted by **email with a direct Google Drive link to the receipt**  
 
 No receipt link from the correct folder means no reimbursement.
 
@@ -22,9 +22,9 @@ No receipt link from the correct folder means no reimbursement.
 
 Reimbursement is possible **only** for contributors who:
 
-- Have a signed Contributor Agreement on file
-- Incur expenses explicitly related to WRDLNKDN work
-- Receive approval prior to payment
+- Have a signed Contributor Agreement on file  
+- Incur expenses explicitly related to WRDLNKDN work  
+- Receive approval prior to payment  
 
 Casual contributors are **not** eligible for reimbursement.
 
@@ -33,9 +33,10 @@ Casual contributors are **not** eligible for reimbursement.
 ## Approved Expense Types
 
 Examples may include:
-- Software or tooling required for project work
-- Domain or hosting costs approved in advance
-- Materials or services explicitly authorized by the Steering or WebDev committee
+
+- Software or tooling required for project work  
+- Domain or hosting costs approved in advance  
+- Materials or services explicitly authorized by the Steering or WebDev committee  
 
 If an expense is not pre-approved, assume it is **not reimbursable**.
 
@@ -43,30 +44,39 @@ If an expense is not pre-approved, assume it is **not reimbursable**.
 
 ## Receipt Storage (Required)
 
-All receipts **must** be uploaded to the official Receipts folder in Google Drive:
+All receipts **must** be uploaded to the official Receipts folder in Google Drive.
 
 **Receipts Root Folder:**  
-https://drive.google.com/drive/folders/19BiDS0leiFS6Au8MrsKhWkeCkZCbXdIt?usp=drive_link
+https://drive.google.com/drive/folders/19BiDS0leiFS6Au8MrsKhWkeCkZCbXdIt
 
 Rules:
-- Upload receipts **directly into this folder** (no subfolders)
-- Use timestamped filenames
-- Digital receipts or screenshots are acceptable if legible
-- Ensure the file is accessible via link
+
+- Upload receipts **directly into this folder** (no subfolders)  
+- Use timestamped filenames  
+- Digital receipts or screenshots are acceptable if legible  
+- Ensure the file is accessible via link  
 
 Example filename pattern:
-<img width="357" height="32" alt="image" src="https://github.com/user-attachments/assets/66a33a21-9f3d-4a0c-8566-a477822c02a7" />
 
+```
+YYYY-MM-DD_vendor_amount_description.pdf
+```
+
+Example:
+
+```
+2026-01-05_GitHub_25.00_domain-renewal.pdf
+```
 
 ---
 
 ## How to Request Reimbursement
 
-1. Confirm the expense is approved **before** incurring it
-2. Pay the expense personally
-3. Upload the receipt to the Receipts root folder linked above
-4. Copy the **shareable Google Drive link** to the receipt file
-5. Email the reimbursement request with the receipt link
+1. Confirm the expense is approved **before** incurring it  
+2. Pay the expense personally  
+3. Upload the receipt to the Receipts root folder linked above  
+4. Copy the **shareable Google Drive link** to the receipt file  
+5. Email the reimbursement request with the receipt link  
 
 ---
 
@@ -79,37 +89,37 @@ Send an email to:
 **Subject:**  
 Reimbursement Request – [Your Name] – [Expense Type]
 
-**Email Body:**  
+**Email Body:**
 
-Acting Role:
-Vendor Paid:
-Expense Description:
-Expense Amount:
-Date Incurred:
-Receipt direct link from Google Drive (above is link):
-Approval Reference: <will be added by finance admin>
-
+Acting Role:  
+Vendor Paid:  
+Expense Description:  
+Expense Amount:  
+Date Incurred:  
+Receipt direct link from Google Drive:  
+Approval Reference:  
 
 Notes:
-- Do **not** attach receipts to the email
-- The receipt link must point to a file inside the Receipts root folder
-- One expense per email is preferred
+
+- Do **not** attach receipts to the email  
+- The receipt link must point to a file inside the Receipts root folder  
+- One expense per email is preferred  
 
 ---
 
 ## Payment and Timing
 
-- Reimbursement depends on available funds
-- Submission does not guarantee payment
-- Payment timing varies based on fundraising status and volume
+- Reimbursement depends on available funds  
+- Submission does not guarantee payment  
+- Payment timing varies based on fundraising status and volume  
 
 ---
 
 ## Important Notes
 
-- Expenses incurred without prior approval may not be reimbursed
-- The project does not reimburse speculative or retroactive expenses
-- Personal time and labor are not reimbursable
+- Expenses incurred without prior approval may not be reimbursed  
+- The project does not reimburse speculative or retroactive expenses  
+- Personal time and labor are not reimbursable  
 
 ---
 
@@ -118,11 +128,9 @@ Notes:
 - Receipts live in Google Drive (Receipts root folder):  
   https://drive.google.com/drive/folders/19BiDS0leiFS6Au8MrsKhWkeCkZCbXdIt
 
-- Governance and eligibility rules live in the wiki
-- Questions should be raised **before** spending money
+- Governance and eligibility rules live in the wiki  
+- Questions should be raised **before** spending money  
 
 When in doubt, ask first.
 
 Consistency beats cleverness.
-
-
