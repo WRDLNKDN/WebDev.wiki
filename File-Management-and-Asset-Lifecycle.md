@@ -1,5 +1,3 @@
-# 🔄 File Management and Asset Lifecycle
-
 This page defines how files move from creation to publication across Google Drive and GitHub.
 
 Its purpose is to keep collaboration simple, repositories clean, and the source of truth unambiguous.
