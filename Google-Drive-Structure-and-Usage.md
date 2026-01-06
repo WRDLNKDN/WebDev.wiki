@@ -1,3 +1,5 @@
+# Google Drive Structure and Usage
+
 This page defines how the WRDLNKDN Google Drive is organized and where files belong while they are being worked on.
 
 If you are unsure where a file goes, start here.
@@ -28,8 +30,13 @@ https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
 
 Top-level structure:
 
-<img width="187" height="163" alt="image" src="https://github.com/user-attachments/assets/3a56ed52-209f-4697-bf73-8612028d7c22" />
-
+```
+WRDLNKDN/
+├── Marketing/
+├── Engineering/
+├── Operations/
+└── Finance/
+```
 
 ---
 
@@ -37,14 +44,33 @@ Top-level structure:
 
 Used for all outward-facing materials and campaigns.
 
-<img width="278" height="642" alt="image" src="https://github.com/user-attachments/assets/9afed713-2e89-41d3-97f6-cc44558bd0eb" />
+Structure:
 
+```
+Marketing/
+├── Social/
+│   ├── Canva/
+│   └── Exports/
+├── Campaigns/
+│   ├── Launches/
+│   └── Events/
+├── Branding/
+│   ├── Draft/
+│   ├── Review/
+│   ├── Final/
+│   ├── Colors-and-Typography/
+│   └── Brand-Guidelines/
+├── GitHub-Ready/
+└── WRDLNKDN Slogans
+```
 
 Notes:
-- Canva contains editable working files only
-- Exported assets move through Draft, Review, and Final
-- Banners are branding assets and live under Branding
-- **GitHub-Ready** is an explicit intent gate for GitHub publication
+
+- `Social/Canva/` contains editable working files only  
+- `Social/Exports/` contains rendered assets for review or use  
+- Branding assets move through `Draft/`, `Review/`, and `Final/`  
+- `GitHub-Ready/` is an explicit intent gate for GitHub publication  
+- Files outside `GitHub-Ready/` do **not** belong in GitHub  
 
 ---
 
@@ -52,13 +78,18 @@ Notes:
 
 Used for technical working artifacts.
 
-<img width="276" height="77" alt="image" src="https://github.com/user-attachments/assets/317c2f67-1ba8-4df4-bca0-181e484b234d" />
+Structure:
 
+```
+Engineering/
+└── Architecture Diagrams/
+```
 
 Notes:
-- Flat by design
-- Working diagrams only
-- Authoritative architecture lives in the wiki
+
+- Working diagrams only  
+- Authoritative architecture decisions live in the wiki  
+- Drive is not the long-term system of record for architecture  
 
 ---
 
@@ -66,12 +97,20 @@ Notes:
 
 Used for committee working materials and signed agreements.
 
-<img width="270" height="160" alt="image" src="https://github.com/user-attachments/assets/69eb7b59-4faa-4aa5-93e8-06a2d8b65442" />
+Structure:
 
+```
+Operations/
+└── Committees/
+    ├── WebDev/
+    ├── Steering/
+    └── Contributor-Agreements/
+```
 
 Notes:
-- Governance, process, and decisions live in the wiki
-- Drive holds drafts, working notes, and signed agreements only
+
+- Governance, decisions, and policy live in the wiki  
+- Drive holds drafts, working notes, and signed agreements only  
 
 ---
 
@@ -79,18 +118,24 @@ Notes:
 
 Used for financial evidence and fundraising materials.
 
-<img width="178" height="102" alt="image" src="https://github.com/user-attachments/assets/f2eb613a-0f60-456f-b832-60756a101367" />
+Structure:
 
+```
+Finance/
+├── Receipts/
+└── Fundraising/
+```
 
 Notes:
-- Receipts are stored flat with timestamped filenames
-- No subfolders under Receipts
+
+- Receipts are stored flat with timestamped filenames  
+- No subfolders under `Receipts/`  
 
 ---
 
 ## Source of Truth Summary
 
-- Wiki: rules, governance, onboarding, decisions
-- Google Drive: working files and records
-- GitHub: code and approved assets only
-- Discord: discussion and coordination
+- Wiki: rules, governance, onboarding, decisions  
+- Google Drive: working files and records  
+- GitHub: code and approved assets only  
+- Discord: discussion and coordination  
