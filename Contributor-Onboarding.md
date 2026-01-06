@@ -1,5 +1,3 @@
-# Contributor Onboarding
-
 ## TL;DR
 
 You are welcome to contribute casually without paperwork.  
