@@ -1,5 +1,3 @@
-# Steering Committee
-
 This page defines the role, scope, and operating boundaries of the WRDLNKDN Steering Committee.
 
 The Steering Committee exists to provide direction, prioritization, and accountability without slowing execution.
