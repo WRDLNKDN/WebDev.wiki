@@ -1,13 +1,21 @@
 # Resources
 
-This page is the single source of truth for all WeirdLinkedIn project resources.
-If someone asks “where is X,” it should be linked here.
+## TL;DR
+
+This page answers “where is everything.”
+
+Google Drive is the source of truth for all working files.  
+GitHub contains approved outputs, code, and planning artifacts.  
+Discord is for coordination and discussion.  
+If someone asks where something lives, it should be linked here.
 
 ---
 
 ## Google Drive (Source of Truth)
 
-Shared Google Drive (anyone with the link can access):
+Shared Google Drive  
+(anyone with the link can access):
+
 https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
 
 Use cases:
@@ -18,17 +26,26 @@ Use cases:
 
 Google Drive is where work happens.
 
+For Drive organization rules, see:
+https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
+
+For lifecycle and publishing rules, see:
+https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
+
 ---
 
 ## GitHub
 
 Primary development and planning platform.
 
+GitHub Organization:
+https://github.com/WRDLNKDN
+
+Primary Repository (WebDev):
+https://github.com/WRDLNKDN/WebDev
+
 GitHub Project Board:
 https://github.com/orgs/WRDLNKDN/projects/1
-
-Primary Repository:
-https://github.com/WRDLNKDN/WebDev
 
 GitHub Wiki:
 https://github.com/WRDLNKDN/WebDev/wiki
@@ -40,7 +57,7 @@ Usage:
 - Wiki documentation
 - `/Assets` folder for approved, production ready files only
 
-GitHub is a downstream snapshot of select finalized files from Google Drive.
+GitHub contains downstream snapshots of select finalized files from Google Drive.
 
 ---
 
@@ -70,7 +87,7 @@ Used for:
 Canva:
 Used for working design files and social content creation.
 
-Canva files and exports live in Google Drive until reviewed and approved.
+Canva working files and exports live in Google Drive until reviewed and approved.
 
 ---
 
