@@ -14,6 +14,7 @@ This page documents:
 
 - The current legal and operating structure  
 - Where authority and responsibility sit today  
+- How governance is exercised in practice  
 - How governance may evolve in the future  
 
 ---
@@ -52,21 +53,26 @@ At present:
 
 - Final authority rests with the operator (Drake Svc LLC)  
 - Contributors participate voluntarily and without ownership or control  
-- Advisory input is provided through the Steering Committee  
+- Advisory input and cross-cutting guidance are provided through the Steering Committee  
 
 There is no formal voting, membership governance, or shared ownership model at this stage.
+
+Governance is exercised through documented decisions, published policies, and advisory input rather than votes or representation.
 
 ---
 
 ## Advisory Role: Steering Committee
 
-WRDLNKDN maintains a **Steering Committee** to provide perspective and guidance.
+WRDLNKDN maintains a **Steering Committee** to provide perspective, guidance, and coordination across the project.
 
 The Steering Committee:
 
 - Is advisory only  
 - Does not hold decision-making or fiduciary authority  
 - Helps surface risks, opportunities, and future considerations  
+- Provides a forum for visibility and participation without requiring formal governance roles  
+
+The Steering Committee is the primary governance-adjacent body today.
 
 More details:
 
@@ -105,6 +111,7 @@ Signed copies are stored privately by the operator to protect contributor privac
 
 ## Related Documentation
 
+- **[Steering Committee](Steering-Committee)**  
 - **[Contributor Onboarding](Contributor-Onboarding)**  
 - **[Reimbursement Request](Reimbursement-Request)**  
 - **WRDLNKDN Agreements Repository**  
