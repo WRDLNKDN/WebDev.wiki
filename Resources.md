@@ -1,4 +1,6 @@
-This page is a **single index of official WRDLNKDN project locations**.
+# Resources
+
+This page is the **single index of official WRDLNKDN project locations**.
 
 If someone asks “where does X live?”, the answer should be a link on this page.
 
@@ -8,12 +10,12 @@ Rules, structure, and workflows are documented elsewhere and intentionally not r
 
 ## TL;DR
 
-- Google Drive is where working files live
-- GitHub is where code and approved assets live
-- Discord is where coordination happens
-- Fundraising methods may vary and are linked here
+- Google Drive is where working files live  
+- GitHub is where code and approved assets live  
+- Discord is where coordination happens  
+- Fundraising methods may vary and are linked here  
 
-If you need rules, follow the links from here.
+If you need rules, follow the links from this page.
 
 ---
 
@@ -23,11 +25,12 @@ Shared Google Drive (anyone with the link can access):
 https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
 
 Used for:
-- Working files
-- Draft, Review, and Final assets
-- Committee materials
-- Receipts and fundraising artifacts
-- Signed Contributor Agreements
+
+- Working files  
+- Draft, Review, and Final assets  
+- Committee materials  
+- Receipts and fundraising artifacts  
+- Signed Contributor Agreements  
 
 Organization rules:  
 https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
@@ -52,10 +55,11 @@ Wiki root:
 https://github.com/WRDLNKDN/WebDev/wiki
 
 GitHub contains:
-- Source code
-- Issues and planning
-- Wiki documentation
-- Approved assets copied from Google Drive
+
+- Source code  
+- Issues and planning  
+- Wiki documentation  
+- Approved assets copied from Google Drive  
 
 ---
 
@@ -65,9 +69,10 @@ Primary coordination channel:
 https://discord.gg/RkenxynH
 
 Used for:
-- Discussion
-- Questions
-- Contributor coordination
+
+- Discussion  
+- Questions  
+- Contributor coordination  
 
 ---
 
