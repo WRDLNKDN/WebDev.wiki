@@ -1,22 +1,27 @@
+# File Management and Asset Lifecycle
+
 This page defines how files move from creation to publication across Google Drive and GitHub.
 
 Its purpose is to keep collaboration simple, repositories clean, and the source of truth unambiguous.
 
-For a complete list of project links and tools, see:
+For a complete list of project links and tools, see:  
 https://github.com/WRDLNKDN/WebDev/wiki/Resources
 
-For exact Google Drive folder placement and organization, see:
+For exact Google Drive folder placement and organization, see:  
 https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
 
 ---
 
 ## TL;DR
 
-Google Drive is the source of truth for all working files.  
+Google Drive is the source of truth for all working files:  
+https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
+
 Files stay in Drive until they are reviewed and approved.  
 Only approved, final files that are required by the repository are copied into GitHub.
 
-GitHub Assets is a downstream snapshot, not a working folder.
+GitHub `/assets` is a downstream snapshot, not a working folder:  
+https://github.com/WRDLNKDN/WebDev/tree/main/assets
 
 If it is not final in Drive, it does not belong in GitHub.
 
@@ -24,13 +29,28 @@ If it is not final in Drive, it does not belong in GitHub.
 
 ## Source of Truth
 
-Google Drive  
+### Google Drive  
+https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
+
 - Where work happens  
 - Where drafts, reviews, and final approvals live  
 
-GitHub  
+Drive structure details:  
+https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
+
+---
+
+### GitHub  
+https://github.com/WRDLNKDN/WebDev
+
 - Where approved outputs are published  
 - Contains only files required by the site, documentation, or repository  
+
+Approved asset snapshots live here:  
+https://github.com/WRDLNKDN/WebDev/tree/main/assets
+
+Planning and tracking:  
+https://github.com/orgs/WRDLNKDN/projects/1
 
 Drive first. GitHub last.
 
@@ -41,7 +61,8 @@ Drive first. GitHub last.
 ### 1. Draft and Working Files
 
 Location:  
-Google Drive only
+Google Drive only  
+https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
 
 Examples:
 - Canva working files
@@ -50,16 +71,17 @@ Examples:
 - Iterative versions
 
 Rules:
-- Multiple versions are allowed
-- Informal naming is acceptable
-- These files must not be added to GitHub
+- Multiple versions are allowed  
+- Informal naming is acceptable  
+- These files must not be added to GitHub  
 
 ---
 
 ### 2. Review Files
 
 Location:  
-Google Drive only
+Google Drive only  
+https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
 
 Files that are ready for feedback but not yet approved.
 
@@ -68,59 +90,62 @@ Acceptable patterns:
 - Filename suffix such as `_REVIEW`
 
 Rules:
-- Still not eligible for GitHub
-- Subject to feedback and revision
+- Still not eligible for GitHub  
+- Subject to feedback and revision  
 
 ---
 
 ### 3. Final and Approved Files
 
 Location:  
-Google Drive only
+Google Drive only  
+https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
 
 Files that are approved and ready for use.
 
 Recommended patterns:
-- `FINAL` subfolder
-- Clear naming that indicates approval
+- `FINAL` subfolder  
+- Clear naming that indicates approval  
 
 Rules:
-- These are the default files people should use
-- Changes require intentional rework
-- Final does not automatically mean published to GitHub
+- These are the default files people should use  
+- Changes require intentional rework  
+- Final does not automatically mean published to GitHub  
 
 ---
 
 ### 4. GitHub Distribution Snapshot
 
 Location:  
-GitHub repository `/Assets` folder
+GitHub repository `/assets` directory  
+https://github.com/WRDLNKDN/WebDev/tree/main/assets
 
 Only files that meet all criteria below may be copied to GitHub:
-- Approved and final
-- Required by the site, documentation, or repository
-- Not actively edited by non developers
+- Approved and final in Google Drive  
+- Required by the site, documentation, or repository  
+- Not actively edited by non developers  
 
 Examples:
-- Logos used by the website
-- Default banners referenced by the frontend
-- Images required for README or documentation
+- Logos used by the website  
+- Default banners referenced by the frontend  
+- Images required for README or documentation  
 
 Non examples:
-- Drafts
-- Canva files
-- Campaign one offs
-- Experimental designs
+- Drafts  
+- Canva files  
+- Campaign one offs  
+- Experimental designs  
 
 ---
 
 ## Maintaining Parity Between Drive and GitHub
 
-GitHub Assets must always map back to an approved file in Drive.
+GitHub assets must always map back to an approved file in Google Drive:  
+https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
 
 Recommended approaches:
-- Maintain a `GITHUB` subfolder inside `FINAL`
-- Or document clearly which Drive file corresponds to the GitHub copy
+- Maintain a `GITHUB` subfolder inside `FINAL`  
+- Or document clearly which Drive file corresponds to the GitHub copy  
 
 If a file cannot be traced back to Drive, it does not belong in GitHub.
 
@@ -133,12 +158,22 @@ GitHub is where approved outputs are published.
 
 This rule overrides all edge cases.
 
+Related guidance:
+- Resources  
+  https://github.com/WRDLNKDN/WebDev/wiki/Resources
+- Google Drive Structure and Usage  
+  https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
+
 ---
 
 ## Questions and Exceptions
 
 If a file does not clearly fit this lifecycle:
-- Ask in Discord before introducing a new pattern
-- Update this page if a new rule is established
+- Ask in Discord  
+  https://discord.gg/RkenxynH
+- Or open a GitHub issue  
+  https://github.com/WRDLNKDN/WebDev/issues
+
+If a new rule is established, update this page.
 
 Consistency beats cleverness.
