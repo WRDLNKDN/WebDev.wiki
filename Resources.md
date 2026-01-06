@@ -1,111 +1,87 @@
-This page is the canonical index of all shared resources for the WRDLNKDN project.
+This page is a **single index of official WRDLNKDN project locations**.
 
-If someone asks “where is that?” the answer should be a link on this page.  
-If a shared tool, folder, or system exists and is not listed here, it should be added.
+If someone asks “where does X live?”, the answer should be a link on this page.
 
-This page intentionally links out to other wiki pages for rules and structure, rather than duplicating them.
+Rules, structure, and workflows are documented elsewhere and intentionally not repeated here.
 
 ---
 
 ## TL;DR
 
-Google Drive is the source of truth for all working files.  
-GitHub contains code, planning, documentation, and approved outputs.  
-Discord is used for coordination and discussion.  
-Fundraising and external tools are linked here for visibility.
+- Google Drive is where working files live
+- GitHub is where code and approved assets live
+- Discord is where coordination happens
+- Fundraising methods may vary and are linked here
+
+If you need rules, follow the links from here.
 
 ---
 
-## Google Drive (Source of Truth)
+## Google Drive
 
-Shared Google Drive  
-(anyone with the link can access):
-
+Shared Google Drive (anyone with the link can access):  
 https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
 
 Used for:
-- Working files and drafts
-- Files under review
-- Final approved assets
-- Cross-functional collaboration
+- Working files
+- Draft, Review, and Final assets
+- Committee materials
+- Receipts and fundraising artifacts
+- Signed Contributor Agreements
 
-Rules and guidance:
-- Google Drive structure and placement  
-  https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
-- File lifecycle and GitHub publishing  
-  https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
+Organization rules:  
+https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
+
+Lifecycle and GitHub publishing rules:  
+https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
 
 ---
 
 ## GitHub
 
-Primary platform for development, planning, and documentation.
-
-GitHub organization:  
+Organization:  
 https://github.com/WRDLNKDN
 
 Primary repository (WebDev):  
 https://github.com/WRDLNKDN/WebDev
 
-Project board (planning and tracking):  
+Project board:  
 https://github.com/orgs/WRDLNKDN/projects/1
 
-Wiki (governance and documentation):  
+Wiki root:  
 https://github.com/WRDLNKDN/WebDev/wiki
 
-Usage:
+GitHub contains:
 - Source code
-- Issues and feature requests
-- Project planning and tracking
-- Governance and documentation
-- `/assets` directory for approved, production-ready files only
-
-Approved assets (downstream snapshots):  
-https://github.com/WRDLNKDN/WebDev/tree/main/assets
+- Issues and planning
+- Wiki documentation
+- Approved assets copied from Google Drive
 
 ---
 
-## Communication
+## Discord
 
-Discord (primary coordination channel):  
+Primary coordination channel:  
 https://discord.gg/RkenxynH
 
 Used for:
-- Day-to-day discussion
-- Quick alignment and decisions
-- Cross-contributor coordination
+- Discussion
+- Questions
+- Contributor coordination
 
 ---
 
 ## Fundraising
 
-GoFundMe (general fund):  
+Fundraising may occur through one or more platforms depending on the campaign.
+
+Current and historical fundraising links will be listed here as they are active.
+
+Example (not exclusive):  
 https://www.gofundme.com/f/support-the-future-of-weirdlinkedin
 
-Used to support WRDLNKDN platform development during MVP and early build phases.
-
 ---
 
-## Design and Media Tools
+## Canonical Rule
 
-Canva  
-Used for creating and iterating on design and social media content.
-
-Notes:
-- Canva working files and exports live in Google Drive
-- Files follow Draft, Review, and Final states in Drive
-- Only approved assets required by the repository are copied to GitHub
-
-Lifecycle rules:  
-https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
-
----
-
-## Governance Note
-
-- Google Drive is the source of truth for work
-- GitHub contains approved outputs and planning artifacts
-- Discord is for coordination, not record keeping
-- This page should be updated whenever a new shared resource is introduced
-
-Consistency beats cleverness.
+If a shared tool, folder, platform, or external service is introduced and people might ask where it lives, it belongs on this page.
