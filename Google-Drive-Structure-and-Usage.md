@@ -1,5 +1,3 @@
-# Google Drive Structure and Usage
-
 This page defines how the WeirdLinkedIn Google Drive is organized and how files should be placed and managed within it.
 
 It answers two questions:
