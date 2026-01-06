@@ -4,6 +4,17 @@ The goal is transparency without unnecessary complexity.
 
 ---
 
+## TL;DR
+
+- WRDLNKDN operates as a DBA under Drake Svc LLC  
+- Drake Svc LLC holds legal and financial responsibility  
+- Contributors do not have ownership or governance authority  
+- Governance today is lightweight and advisory  
+- The Steering Committee provides guidance, not control  
+- Governance may evolve over time, but changes are documented and explicit  
+
+---
+
 ## Purpose
 
 WRDLNKDN is intentionally structured to allow the community to operate quickly, responsibly, and at low administrative overhead while remaining adaptable as participation grows.
