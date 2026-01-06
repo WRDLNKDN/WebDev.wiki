@@ -42,7 +42,7 @@ https://github.com/WRDLNKDN/WebDev
 - Where approved outputs are published
 - Contains only files required by the site, documentation, or repository
 
-Approved asset snapshots live here:  
+Approved asset snapshots live in the `/assets` directory:  
 https://github.com/WRDLNKDN/WebDev/tree/main/assets
 
 Planning and tracking:  
@@ -97,12 +97,25 @@ Final does not automatically mean published to GitHub.
 
 ### 4. GitHub Distribution Snapshot
 
-Location: GitHub `/assets`
+Location:  
+GitHub `/assets` directory  
+https://github.com/WRDLNKDN/WebDev/tree/main/assets
 
 Files copied to GitHub must be:
 - Final and approved in Drive
 - Required by the site, documentation, or repository
 - Not actively edited by non developers
+
+Examples:
+- Logos used by the website
+- Default banners referenced by the frontend
+- Images required for README or documentation
+
+Non examples:
+- Drafts
+- Canva files
+- Campaign one offs
+- Experimental designs
 
 ---
 
