@@ -1,21 +1,22 @@
-This page defines how the WeirdLinkedIn Google Drive is organized and how files should be placed within it.
+This page defines how the WRDLNKDN Google Drive is organized and how files should be placed while they are being worked on.
 
-It answers one question:
-Where does this file live while it is being worked on?
+Its purpose is to make file placement predictable and consistent during collaboration.
 
 For a complete list of project links and tools, see:  
 https://github.com/WRDLNKDN/WebDev/wiki/Resources
 
-For lifecycle and GitHub publishing rules, see:  
+For rules on how files move from Drive to GitHub, see:  
 https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
 
 ---
 
 ## TL;DR
 
-Google Drive is organized by function, not file type.  
-Files stay in Drive through Draft, Review, and Final states.  
-Folder choice is based on how a file is used, not who created it.
+Google Drive is organized by **function**, not file type or lifecycle stage.  
+Files remain in Google Drive while they are Draft, For Review, and Final.  
+Only approved files required by the repository are copied to GitHub `/assets`.
+
+If you are unsure where something belongs, choose the folder based on **how it is used**.
 
 ---
 
@@ -24,24 +25,66 @@ Folder choice is based on how a file is used, not who created it.
 Shared Google Drive (anyone with the link can access):  
 https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
 
-The Drive root is organized by functional ownership.
+The Drive root is organized by functional ownership, not lifecycle state.
 
 ---
 
-## Functional Folder Model
+## How Google Drive Organization Works
 
-Each file has:
-- One functional home
-- One lifecycle status
+Every file in Google Drive has **two independent attributes**:
 
-Status does not determine folder placement.
+### 1. Functional Folder
+This determines *where* the file lives and should not change unless the file’s purpose changes.
+
+Marketing  
+Engineering  
+Operations  
+Finance  
+Community  
+
+### 2. Lifecycle Status
+This determines *what stage* the file is in and may change over time.
+
+Draft / Working  
+For Review  
+Final / Approved  
+
+Lifecycle status does **not** determine folder placement.
+
+Lifecycle rules are defined here:  
+https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
 
 ---
 
-## Folder Definitions and Examples
+## Lifecycle Status Conventions (Drive Only)
+
+These conventions apply **within all functional folders**.
+
+### Draft / Working
+- Default state for new files
+- Iteration expected
+- Informal naming acceptable
+
+### For Review
+- Ready for feedback, not yet approved
+- Use either:
+  - `REVIEW` subfolder, or
+  - `_REVIEW` filename suffix
+
+### Final / Approved
+- Approved and ready for use
+- Use either:
+  - `FINAL` subfolder, or
+  - Clear naming indicating approval
+
+Final status does **not** automatically mean GitHub.
+
+---
+
+## Functional Folder Definitions and Examples
 
 ### Marketing
-Outward-facing promotion and brand representation.
+Outward-facing promotion, branding, and public communications.
 
 Examples:
 - Logos and brand elements
@@ -58,11 +101,11 @@ Not here:
 ---
 
 ### Engineering
-Platform design and technical documentation.
+Platform design, build, and technical documentation.
 
 Examples:
 - Architecture diagrams
-- Technical design docs
+- Technical design documents
 - API specifications
 - Developer references
 
@@ -73,7 +116,7 @@ Not here:
 ---
 
 ### Operations
-How the project is run and governed.
+How the WRDLNKDN project is run and governed.
 
 Examples:
 - Governance documentation
@@ -83,7 +126,7 @@ Examples:
 
 Not here:
 - Creative assets
-- Code artifacts
+- Code or build artifacts
 
 ---
 
@@ -97,7 +140,7 @@ Examples:
 
 Not here:
 - Marketing creative
-- Engineering docs
+- Engineering documentation
 
 ---
 
@@ -116,11 +159,28 @@ Not here:
 
 ---
 
+## Relationship to GitHub
+
+GitHub is **not** a working location.
+
+Only files that are:
+- Final and approved in Google Drive
+- Required by the site, documentation, or repository
+
+are copied to GitHub under `/assets`:  
+https://github.com/WRDLNKDN/WebDev/tree/main/assets
+
+All other files remain in Google Drive.
+
+---
+
 ## When in Doubt
 
-Choose the folder based on use, not creator.  
-Default to Draft status.  
-Ask in Discord before creating new patterns:  
-https://discord.gg/RkenxynH
+If you are unsure where a file belongs or how it should be marked:
+- Choose the folder based on use, not creator
+- Default to Draft
+- Ask in Discord before creating new patterns  
+  https://discord.gg/RkenxynH
+- Update this page if a new rule is established
 
 Consistency beats cleverness.
