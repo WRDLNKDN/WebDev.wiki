@@ -1,4 +1,4 @@
-This page defines how files move from creation to publication across Google Drive and GitHub.
+This page defines how files move from creation to publication across Google Drive and GitHub for the WRDLNKDN project.
 
 Its purpose is to keep collaboration simple, repositories clean, and the source of truth unambiguous.
 
@@ -103,17 +103,6 @@ Files copied to GitHub must be:
 - Final and approved in Drive
 - Required by the site, documentation, or repository
 - Not actively edited by non developers
-
-Examples:
-- Logos used by the website
-- Default banners referenced by the frontend
-- Images required for README or documentation
-
-Non examples:
-- Drafts
-- Canva files
-- Campaign one offs
-- Experimental designs
 
 ---
 
