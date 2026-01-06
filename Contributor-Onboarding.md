@@ -62,6 +62,9 @@ Start here:
 - Structure and Governance  
   https://github.com/WRDLNKDN/WebDev/wiki/Structure-and-Governance
 
+- Steering Committee  
+  https://github.com/WRDLNKDN/WebDev/wiki/Steering-Committee
+
 ---
 
 ### 2. Review file and asset rules
@@ -75,17 +78,34 @@ Required reading:
 
 ---
 
-### 3. Sign the Contributor Agreement
+### 3. Review and Sign the Contributor Agreement
 
 A signed Contributor Agreement is required before:
 - Incurring expenses
 - Taking on ongoing responsibilities
+- Joining the Steering Committee or a working group
 
-If you do not yet have the agreement, ask in Discord or open an issue.
+Contributor Agreement:
+https://github.com/WRDLNKDN/WebDev/wiki/Contributor-Agreement
+
+If you have questions about the agreement, ask in Discord before proceeding.
 
 ---
 
-### 4. Confirm communication channels
+### 4. Steering Committee Participation (If Applicable)
+
+If you are joining or supporting the Steering Committee, review:
+- Steering Committee Charter  
+  https://github.com/WRDLNKDN/WebDev/wiki/Steering-Committee
+
+- Steering Committee Templates  
+  https://github.com/WRDLNKDN/WebDev/wiki/Steering-Committee-Templates
+
+These documents define expectations, decision making authority, and meeting structure.
+
+---
+
+### 5. Confirm communication channels
 
 - Join Discord  
   https://discord.gg/RkenxynH
@@ -98,14 +118,14 @@ If you do not yet have the agreement, ask in Discord or open an issue.
 
 ---
 
-### 5. Clarify scope
+### 6. Clarify scope
 
 Before starting ongoing work, confirm:
 - What you are contributing
 - Who you coordinate with
 - What decisions you can make independently
 
-When in doubt, document the agreement in a GitHub issue.
+When in doubt, document scope in a GitHub issue.
 
 ---
 
