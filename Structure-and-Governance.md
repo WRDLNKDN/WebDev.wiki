@@ -1,3 +1,5 @@
+# Structure and Governance
+
 This page explains how WRDLNKDN is currently structured, how governance works today, and how both may evolve over time.
 
 The goal is transparency without unnecessary complexity.
@@ -9,9 +11,10 @@ The goal is transparency without unnecessary complexity.
 WRDLNKDN is intentionally structured to allow the community to operate quickly, responsibly, and at low administrative overhead while remaining adaptable as participation grows.
 
 This page documents:
-- The current legal and operating structure
-- Where authority and responsibility sit today
-- How governance may evolve in the future
+
+- The current legal and operating structure  
+- Where authority and responsibility sit today  
+- How governance may evolve in the future  
 
 ---
 
@@ -20,9 +23,10 @@ This page documents:
 WRDLNKDN operates as a **doing business as (DBA)** name under **Drake Svc LLC**.
 
 This means:
-- WRDLNKDN is not a separate legal entity
-- Drake Svc LLC is the legal and financial operator
-- Contracts, payments, and reimbursements are handled by the LLC
+
+- WRDLNKDN is not a separate legal entity  
+- Drake Svc LLC is the legal and financial operator  
+- Contracts, payments, and reimbursements are handled by the LLC  
 
 This structure allows WRDLNKDN to function under its own community identity while maintaining a single, accountable legal entity.
 
@@ -31,11 +35,12 @@ This structure allows WRDLNKDN to function under its own community identity whil
 ## Why This Structure Exists
 
 The current structure was chosen to:
-- Enable fast startup and iteration
-- Avoid premature legal complexity
-- Centralize financial and legal responsibility
-- Keep administrative costs low
-- Allow governance to evolve intentionally rather than reactively
+
+- Enable fast startup and iteration  
+- Avoid premature legal complexity  
+- Centralize financial and legal responsibility  
+- Keep administrative costs low  
+- Allow governance to evolve intentionally rather than reactively  
 
 This is a pragmatic starting point, not a permanent declaration.
 
@@ -44,9 +49,10 @@ This is a pragmatic starting point, not a permanent declaration.
 ## Governance Today
 
 At present:
-- Final authority rests with the operator (Drake Svc LLC)
-- Contributors participate voluntarily and without ownership or control
-- Advisory input is provided through the Steering Committee
+
+- Final authority rests with the operator (Drake Svc LLC)  
+- Contributors participate voluntarily and without ownership or control  
+- Advisory input is provided through the Steering Committee  
 
 There is no formal voting, membership governance, or shared ownership model at this stage.
 
@@ -57,11 +63,13 @@ There is no formal voting, membership governance, or shared ownership model at t
 WRDLNKDN maintains a **Steering Committee** to provide perspective and guidance.
 
 The Steering Committee:
-- Is advisory only
-- Does not hold decision-making or fiduciary authority
-- Helps surface risks, opportunities, and future considerations
+
+- Is advisory only  
+- Does not hold decision-making or fiduciary authority  
+- Helps surface risks, opportunities, and future considerations  
 
 More details:
+
 - **[Steering Committee](Steering-Committee)**
 
 ---
@@ -69,14 +77,16 @@ More details:
 ## Governance Evolution
 
 As WRDLNKDN grows, governance may evolve to include:
-- A separate legal entity
-- Shared or community governance models
-- Formalized roles or decision processes
+
+- A separate legal entity  
+- Shared or community governance models  
+- Formalized roles or decision processes  
 
 Any such changes will be:
-- Documented publicly
-- Communicated clearly
-- Reflected in updated agreements and policies
+
+- Documented publicly  
+- Communicated clearly  
+- Reflected in updated agreements and policies  
 
 No governance changes occur silently.
 
@@ -88,7 +98,7 @@ WRDLNKDN publishes the full text and version history of all agreements and polic
 
 Signed agreements are **not stored in GitHub** because they contain personal information such as names, email addresses, and signatures. GitHub repositories are not an appropriate place to store executed legal documents or personal data.
 
-All Contributors sign the same published agreement version applicable at the time of signing.  
+All contributors sign the same published agreement version applicable at the time of signing.  
 Signed copies are stored privately by the operator to protect contributor privacy.
 
 ---
@@ -99,5 +109,3 @@ Signed copies are stored privately by the operator to protect contributor privac
 - **[Reimbursement Request](Reimbursement-Request)**  
 - **WRDLNKDN Agreements Repository**  
   https://github.com/WRDLNKDN/WRDLNKDN-Agreements
-
----
