@@ -1,7 +1,7 @@
 # 👋 Welcome to the WeirdLinkedIn WebDev Wiki
 
 This wiki is the high-level context and orientation space for the **WRDLNKDN (WeirdLinkedIn.com)** project, living in the  
-**WRDLNKDN/WebDev** GitHub repository.
+**WRDLNKDN** GitHub repositories.
 
 It exists to explain the *why*, the *shape*, and the *intent* behind what we’re building — not to document day-to-day tasks.
 
