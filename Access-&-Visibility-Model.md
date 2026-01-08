@@ -1,148 +1,125 @@
-This page explains how visibility, permissions, and paid seats work in the WRDLNKDN GitHub organization.  
-These rules are intentional. They balance openness, contributor enablement, security, cost control, and governance as the project scales.
+# Access and Visibility Model
 
-**Important context:**  
-The **WebDev repository is public and currently hosts the main wiki content and the primary project backlog**.  
-As a result, **anyone on the internet can view the backlog and wiki content**, even without a GitHub account.
+This page explains how visibility, permissions, and paid seats work in the
+WRDLNKDN GitHub organization.
+
+These rules are intentional. They balance openness, contributor enablement,
+security, cost control, and governance as the project scales.
+
+---
+
+## Important Context
+
+The **WebDev repository is public** and currently hosts:
+
+- The main WebDev wiki content
+- The primary project backlog (repository-level Project board)
+
+As a result, **anyone on the internet can view the backlog and wiki content**,
+even without a GitHub account.
+
+Public visibility does **not** imply contribution or decision-making rights.
+
+---
+
+## Why This Page Exists
 
 This page is the **source of truth** for questions like:
-- “Why can I see the backlog but not add items?”
-- “Why can I read the wiki but not edit it?”
-- “Why am I an outside collaborator?”
-- “Why do some people need paid seats?”
+
+- Why can I see the backlog but not add items?
+- Why can I read the wiki but not edit it?
+- Why am I an outside collaborator?
+- Why do some people require paid seats?
+- How do I request contributor access?
 
 ---
 
 ## TL;DR
 
-- The **WebDev repo is public**, so the wiki and backlog are publicly visible.
+- The **WebDev repository is public**, so the wiki and backlog are publicly visible.
 - Public visibility does **not** grant edit or write access.
-- **Outside collaborators** can add backlog items with the right repo permissions.
-- **Paid seats (org members)** are for governance, planning, and cross-repo context.
+- **Outside collaborators** can contribute with repo-scoped permissions.
+- **Paid seats (organization members)** exist for governance, planning, and continuity.
 - Visibility and permission are intentionally separate.
-- Promotion to a seat happens when someone needs **decision-making context**, not just tasks.
+- Promotion or expanded access is granted based on **scope and responsibility**, not tenure.
 
 ---
 
 ## Public Repository Visibility (WebDev)
 
-Because the **WebDev repository is public**, anyone can see:
+Because the **WebDev repository is public**, anyone can view:
 
 - Repository code
-- The **WebDev repo wiki** (which currently hosts the main project wiki content)
+- The **WebDev wiki**
 - The **repository-level Project board** (the backlog)
 - Issues and pull requests
 
 This includes:
+
 - Anonymous visitors
 - Logged-in GitHub users
 - Outside collaborators
-- Org members
+- Organization members
 
 Public means **readable**, not editable.
 
 ---
 
-## Who Can ADD Backlog Items?
+## Who Can Add or Modify Backlog Items?
 
-Backlog items are issues or Project board entries in the WebDev repository.
+Backlog items are issues and Project board entries within the WebDev repository.
 
-### 1. Anyone on the internet
-- ✅ Can **view** the backlog
-- ❌ Cannot create issues
-- ❌ Cannot add or move backlog items
+### 1. Anyone on the Internet
+- Can view the backlog
+- Cannot create issues
+- Cannot add or modify Project items
 
-### 2. Logged-in GitHub users (no repo access)
+### 2. Logged-In GitHub Users (No Repo Access)
 - Same as anonymous users
 - View-only access
 
-### 3. Outside Collaborators (repo-scoped access)
-Outside collaborators are granted access **to the WebDev repository only**.
+### 3. Outside Collaborators (Repo-Scoped Access)
+
+Outside collaborators are granted access **only to the WebDev repository**.
 
 Depending on permission level:
-- **Read**: view only
-- **Triage**:
+
+- **Read**
+  - View only
+
+- **Triage**
   - Create issues
-  - Add labels
-  - Add and move Project items
-- **Write or higher**:
-  - Full execution access
+  - Apply labels
+  - Add issues to the Project board
+  - Move items within the Project board
+
+- **Write or higher**
+  - Full execution access for the repository
 
 Outside collaborators:
-- Do **not** consume paid seats
-- Cannot see:
-  - Org wiki
-  - Org-level Projects
-  - Other repositories
-  - Teams or org governance
 
-This is the **minimum role required** to add backlog items.
+- Do **not** consume paid seats
+- Do **not** have organization-wide visibility
+- Cannot see:
+  - Organization-level wikis
+  - Organization-level Projects
+  - Other repositories
+  - Teams or governance structures
+
+This is the **minimum role required** for active backlog contribution.
 
 ---
 
-## Paid Seats (Org Members)
+## Paid Seats (Organization Members)
 
-Org members consume paid seats and are added intentionally.
+Organization members consume paid seats and are added intentionally.
 
 They can:
-- See the **org wiki**
-- See **org-level Projects** (if used)
+
+- See organization-level content
+- Access organization-level Projects (if used)
 - Belong to teams
 - Work across multiple repositories
 - Participate in planning, prioritization, and governance
 
-Seats are for **decision-making and continuity**, not basic contribution.
-
----
-
-## Repo-Level vs Org-Level Projects
-
-### Repo-Level Projects (current)
-- Live in the WebDev repository
-- Public because the repo is public
-- Anyone can **see** the backlog
-- Only collaborators with permissions can **modify** it
-
-### Org-Level Projects (future option)
-- Live at the organization level
-- Private by default
-- Visible only to org members
-- Used for internal planning and governance
-
----
-
-## Purpose of Outside Collaborators
-
-Outside collaborators exist to:
-- Allow real contribution without org-wide visibility
-- Limit governance and security blast radius
-- Control costs
-- Support open-source and community participation
-
-They are ideal for scoped execution work.
-
-They are **not** junior org members.
-
----
-
-## Promotion to a Paid Seat
-
-Promotion from outside collaborator to org member happens when someone needs:
-- Governance or roadmap context
-- Cross-repo visibility
-- Planning or prioritization authority
-- Ongoing ownership responsibilities
-
-This is a governance decision, not a reward.
-
----
-
-## Summary
-
-- The WebDev wiki and backlog are **publicly visible**
-- Anyone can **see** the backlog
-- Only collaborators can **change** it
-- Outside collaborators = scoped execution
-- Paid seats = governance and continuity
-
-This model keeps WRDLNKDN open, intentional, and scalable.
+Paid seats exist for **decision-mak**
