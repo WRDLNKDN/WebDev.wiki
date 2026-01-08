@@ -4,18 +4,20 @@ This page is the **single index of official WRDLNKDN project locations**.
 
 If someone asks “where does X live?”, the answer should be a link on this page.
 
-Rules, structure, and workflows are documented elsewhere and intentionally not repeated here.
+Rules, structure, governance, and workflows are documented elsewhere and are
+**intentionally not repeated here**.
 
 ---
 
 ## TL;DR
 
-- Google Drive is where working files live  
-- GitHub is where code and approved assets live  
-- Discord is where coordination happens  
-- Fundraising methods may vary and are linked here  
+- Google Drive is where working files and records live
+- GitHub is where code, planning, and approved assets live
+- Agreements live in a dedicated repository and wiki
+- Discord is where coordination happens
+- Fundraising methods may vary and are linked here
 
-If you need rules, follow the links from this page.
+If you need rules or policies, follow the links from this page.
 
 ---
 
@@ -26,16 +28,16 @@ https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
 
 Used for:
 
-- Working files  
-- Draft, Review, and Final assets  
-- Committee materials  
-- Receipts and fundraising artifacts  
-- Signed Contributor Agreements  
+- Working files
+- Draft, Review, and Final assets
+- Committee working materials
+- Receipts and fundraising artifacts
+- Signed agreements and records
 
 Organization rules:  
 https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
 
-Lifecycle and GitHub publishing rules:  
+File lifecycle and GitHub publishing rules:  
 https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
 
 ---
@@ -48,18 +50,38 @@ https://github.com/WRDLNKDN
 Primary repository (WebDev):  
 https://github.com/WRDLNKDN/WebDev
 
-Project board:  
-https://github.com/orgs/WRDLNKDN/projects/1
+Repository project board (primary backlog):  
+https://github.com/WRDLNKDN/WebDev/projects
 
-Wiki root:  
+WebDev wiki (project context and operations):  
 https://github.com/WRDLNKDN/WebDev/wiki
 
 GitHub contains:
 
-- Source code  
-- Issues and planning  
-- Wiki documentation  
-- Approved assets copied from Google Drive  
+- Source code
+- Issues and planning
+- Project wiki documentation
+- Approved assets copied from Google Drive
+
+---
+
+## Agreements and Policies
+
+Authoritative contributor agreements and policies live in a **separate
+repository and wiki**.
+
+Agreements repository:  
+https://github.com/WRDLNKDN/Agreements
+
+Agreements wiki (source of truth):  
+https://github.com/WRDLNKDN/Agreements/wiki
+
+Includes:
+
+- Contributor Agreement
+- Expense Reimbursement Policy
+
+These documents apply wherever WRDLNKDN work occurs.
 
 ---
 
@@ -70,9 +92,11 @@ https://discord.gg/RkenxynH
 
 Used for:
 
-- Discussion  
-- Questions  
-- Contributor coordination  
+- Discussion
+- Questions
+- Contributor coordination
+
+Discord is not a system of record.
 
 ---
 
@@ -80,7 +104,7 @@ Used for:
 
 Fundraising may occur through one or more platforms depending on the campaign.
 
-Current and historical fundraising links will be listed here as they are active.
+Current and historical fundraising links will be listed here while active.
 
 Example (not exclusive):  
 https://www.gofundme.com/f/support-the-future-of-weirdlinkedin
@@ -89,4 +113,5 @@ https://www.gofundme.com/f/support-the-future-of-weirdlinkedin
 
 ## Canonical Rule
 
-If a shared tool, folder, platform, or external service is introduced and people might ask where it lives, it belongs on this page.
+If a shared tool, folder, platform, repository, or external service is introduced
+and people might reasonably ask where it lives, it belongs on this page.
