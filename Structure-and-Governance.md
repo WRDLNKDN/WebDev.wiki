@@ -1,30 +1,42 @@
-This page explains how WRDLNKDN is currently structured, how governance works today, and how both may evolve over time.
+# Structure and Governance
 
-The goal is transparency without unnecessary complexity.
+This page explains how WRDLNKDN is currently structured, how governance works
+today, and how both may evolve over time.
+
+The goal is transparency without unnecessary complexity, while supporting a
+collaborative, community-driven project.
 
 ---
 
 ## TL;DR
 
-- WRDLNKDN operates as a DBA under Drake Svc LLC  
-- Drake Svc LLC holds legal and financial responsibility  
-- Contributors do not have ownership or governance authority  
-- Governance today is lightweight and advisory  
-- The Steering Committee provides guidance, not control  
-- Governance may evolve over time, but changes are documented and explicit  
+- WRDLNKDN currently operates under **Drake Svc LLC** using a DBA structure  
+- Legal and financial administration is handled by Drake Svc LLC to keep
+  operations simple and accountable  
+- WRDLNKDN is not currently registered as a trademark  
+- Contributors retain ownership of the work they create, shared under a
+  project-wide license for collaborative use  
+- Governance today is intentionally lightweight and advisory in nature  
+- The Steering Committee exists to provide guidance, alignment, and perspective,
+  not day-to-day control  
+- As the community grows, governance and legal structure may evolve, with any
+  changes documented and communicated clearly  
 
 ---
 
 ## Purpose
 
-WRDLNKDN is intentionally structured to allow the community to operate quickly, responsibly, and at low administrative overhead while remaining adaptable as participation grows.
+WRDLNKDN is intentionally structured to allow the community to operate quickly,
+responsibly, and with low administrative overhead while remaining adaptable as
+participation grows.
 
 This page documents:
 
 - The current legal and operating structure  
 - Where authority and responsibility sit today  
 - How governance is exercised in practice  
-- How governance may evolve in the future  
+- How intellectual property is handled  
+- How governance and structure may evolve in the future  
 
 ---
 
@@ -35,24 +47,53 @@ WRDLNKDN operates as a **doing business as (DBA)** name under **Drake Svc LLC**.
 This means:
 
 - WRDLNKDN is not a separate legal entity  
-- Drake Svc LLC is the legal and financial operator  
+- Drake Svc LLC provides legal and financial administration  
 - Contracts, payments, and reimbursements are handled by the LLC  
 
-This structure allows WRDLNKDN to function under its own community identity while maintaining a single, accountable legal entity.
+This structure allows WRDLNKDN to function under its own community identity
+while maintaining a single, accountable operator.
 
 ---
 
-## Why This Structure Exists
+## Trademark Status
 
-The current structure was chosen to:
+WRDLNKDN is **not currently registered as a trademark** at the state or federal
+level.
 
-- Enable fast startup and iteration  
-- Avoid premature legal complexity  
-- Centralize financial and legal responsibility  
-- Keep administrative costs low  
-- Allow governance to evolve intentionally rather than reactively  
+At this stage:
 
-This is a pragmatic starting point, not a permanent declaration.
+- The name WRDLNKDN is used as a DBA and community identifier  
+- No state or federal trademark protections are in force  
+
+As the project matures, the operator may explore:
+
+- State-level trademark registration  
+- Federal trademark registration  
+- Or continued use without trademark registration  
+
+Any changes to trademark status or brand protection will be documented and
+communicated openly.
+
+---
+
+## Copyright and Intellectual Property
+
+WRDLNKDN uses a **contributor-retained ownership model**.
+
+Under this model:
+
+- Contributors retain ownership of their original work  
+- Contributors retain ownership of any pre-existing intellectual property  
+- Contributors grant WRDLNKDN and Drake Svc LLC a non-exclusive, royalty-free,
+  worldwide license to use, modify, display, distribute, and maintain their
+  contributions in support of the project  
+
+WRDLNKDN does not require contributors to assign copyright to the operator.
+
+The authoritative terms governing intellectual property are defined in the
+**Contributor Agreement**:
+
+https://github.com/WRDLNKDN/Agreements/wiki/Contributor-Agreement
 
 ---
 
@@ -60,28 +101,30 @@ This is a pragmatic starting point, not a permanent declaration.
 
 At present:
 
-- Final authority rests with the operator (Drake Svc LLC)  
-- Contributors participate voluntarily and without ownership or control  
-- Advisory input and cross-cutting guidance are provided through the Steering Committee  
+- Overall responsibility rests with the operator (Drake Svc LLC)  
+- Contributors participate voluntarily and without ownership obligations  
+- Strategic and cross-cutting guidance is provided through the Steering
+  Committee  
 
-There is no formal voting, membership governance, or shared ownership model at this stage.
+There is no formal voting, membership governance, or shared ownership model at
+this stage.
 
-Governance is exercised through documented decisions, published policies, and advisory input rather than votes or representation.
+Governance is exercised through documented decisions, published policies, and
+advisory input rather than formal representation.
 
 ---
 
 ## Advisory Role: Steering Committee
 
-WRDLNKDN maintains a **Steering Committee** to provide perspective, guidance, and coordination across the project.
+WRDLNKDN maintains a **Steering Committee** to provide perspective, guidance, and
+coordination across the project.
 
 The Steering Committee:
 
-- Is advisory only  
-- Does not hold decision-making or fiduciary authority  
+- Serves in an advisory capacity  
+- Does not hold fiduciary or day-to-day decision-making authority  
 - Helps surface risks, opportunities, and future considerations  
-- Provides a forum for visibility and participation without requiring formal governance roles  
-
-The Steering Committee is the primary governance-adjacent body today.
+- Provides visibility and alignment without formal control  
 
 More details:
 
@@ -95,7 +138,8 @@ As WRDLNKDN grows, governance may evolve to include:
 
 - A separate legal entity  
 - Shared or community governance models  
-- Formalized roles or decision processes  
+- More formalized roles or decision processes  
+- Changes to trademark or brand ownership strategy  
 
 Any such changes will be:
 
@@ -103,18 +147,21 @@ Any such changes will be:
 - Communicated clearly  
 - Reflected in updated agreements and policies  
 
-No governance changes occur silently.
+No governance or ownership changes occur silently.
 
 ---
 
 ## Why Signed Agreements Are Not Public
 
-WRDLNKDN publishes the full text and version history of all agreements and policies for transparency.
+WRDLNKDN publishes the full text and version history of its agreements and
+policies for transparency.
 
-Signed agreements are **not stored in GitHub** because they contain personal information such as names, email addresses, and signatures. GitHub repositories are not an appropriate place to store executed legal documents or personal data.
+Signed agreements are not stored in GitHub because they contain personal
+information such as names, email addresses, and signatures. GitHub repositories
+are not appropriate storage locations for executed legal documents.
 
-All contributors sign the same published agreement version applicable at the time of signing.  
-Signed copies are stored privately by the operator to protect contributor privacy.
+Acceptance records are stored privately by the operator to protect contributor
+privacy.
 
 ---
 
@@ -124,4 +171,4 @@ Signed copies are stored privately by the operator to protect contributor privac
 - **[Contributor Onboarding](Contributor-Onboarding)**  
 - **[Reimbursement Request](Reimbursement-Request)**  
 - **WRDLNKDN Agreements Repository**  
-  https://github.com/WRDLNKDN/WRDLNKDN-Agreements
+  https://github.com/WRDLNKDN/Agreements
