@@ -1,125 +1,212 @@
 # Access and Visibility Model
 
-This page explains how visibility, permissions, and paid seats work in the
-WRDLNKDN GitHub organization.
+This page explains how access, visibility, and participation work for WRDLNKDN repositories **today**, and how they may evolve over time.
 
-These rules are intentional. They balance openness, contributor enablement,
-security, cost control, and governance as the project scales.
+WRDLNKDN is intentionally designed to be **open and transparent by default**, while still protecting coordination, planning, and governance as the project grows.
 
----
-
-## Important Context
-
-The **WebDev repository is public** and currently hosts:
-
-- The main WebDev wiki content
-- The primary project backlog (repository-level Project board)
-
-As a result, **anyone on the internet can view the backlog and wiki content**,
-even without a GitHub account.
-
-Public visibility does **not** imply contribution or decision-making rights.
-
----
-
-## Why This Page Exists
-
-This page is the **source of truth** for questions like:
-
-- Why can I see the backlog but not add items?
-- Why can I read the wiki but not edit it?
-- Why am I an outside collaborator?
-- Why do some people require paid seats?
-- How do I request contributor access?
+All rules described here apply regardless of technical background. You do not need to understand GitHub internals to participate.
 
 ---
 
 ## TL;DR
 
-- The **WebDev repository is public**, so the wiki and backlog are publicly visible.
-- Public visibility does **not** grant edit or write access.
-- **Outside collaborators** can contribute with repo-scoped permissions.
-- **Paid seats (organization members)** exist for governance, planning, and continuity.
-- Visibility and permission are intentionally separate.
-- Promotion or expanded access is granted based on **scope and responsibility**, not tenure.
+- Most WRDLNKDN repositories are **public**
+- Anyone can **view** public repositories and their documentation
+- Anyone may be able to **participate** (for example by creating issues or commenting), depending on settings
+- Editing content, managing backlogs, or changing project structure requires explicit permission
+- Some repositories are **private by design**
+- Outside collaborator access is **not generally required today**
+- Additional access may be granted in the future when clearly needed
+- Governance and access decisions are intentional and documented
 
 ---
 
-## Public Repository Visibility (WebDev)
+## How Visibility Works
 
-Because the **WebDev repository is public**, anyone can view:
+### Public Repositories
 
-- Repository code
-- The **WebDev wiki**
-- The **repository-level Project board** (the backlog)
-- Issues and pull requests
+WRDLNKDN currently maintains public repositories, including:
 
-This includes:
+- `WRDLNKDN/WebDev`
+- `WRDLNKDN/Agreements`
 
+Because these repositories are public, **anyone can view**:
+
+- Repository contents
+- Repository wiki pages
+- Issues
+- Repository-level project boards (the backlog)
+
+This visibility applies to:
 - Anonymous visitors
 - Logged-in GitHub users
-- Outside collaborators
-- Organization members
+- Contributors
+- Committee members
 
-Public means **readable**, not editable.
+This openness is intentional and supports transparency, trust, and community participation.
 
 ---
 
-## Who Can Add or Modify Backlog Items?
+### Participation in Public Repositories
 
-Backlog items are issues and Project board entries within the WebDev repository.
+In addition to viewing content, **public repositories may allow participation**, depending on repository settings.
 
-### 1. Anyone on the Internet
-- Can view the backlog
-- Cannot create issues
-- Cannot add or modify Project items
+This can include:
 
-### 2. Logged-In GitHub Users (No Repo Access)
-- Same as anonymous users
-- View-only access
+- Creating issues
+- Commenting on issues or pull requests
+- Submitting pull requests through forks
 
-### 3. Outside Collaborators (Repo-Scoped Access)
+These actions allow people to contribute ideas, feedback, and proposed changes **without** granting control over the project.
 
-Outside collaborators are granted access **only to the WebDev repository**.
+---
 
-Depending on permission level:
+## What Requires Explicit Permission
 
-- **Read**
-  - View only
+Even in public repositories, certain actions always require explicit permission.
 
-- **Triage**
-  - Create issues
-  - Apply labels
-  - Add issues to the Project board
-  - Move items within the Project board
+Public visibility or participation does **not** grant permission to:
 
-- **Write or higher**
-  - Full execution access for the repository
+- Edit repository files directly
+- Edit wiki pages directly
+- Move, prioritize, or manage backlog items
+- Change labels, milestones, or project configuration
+- Change repository settings or access rules
+- Make decisions on behalf of WRDLNKDN
+
+These activities are limited to trusted contributors with granted access.
+
+---
+
+## Private Repositories
+
+WRDLNKDN also maintains **private repositories** for work that may involve:
+
+- Early-stage drafts or experiments
+- Sensitive coordination
+- Administrative or operational setup
+- Work not yet ready for public visibility
+
+Private repositories are **not visible** to the public.
+
+Access is granted intentionally, based on need and scope.
+
+---
+
+## Contribution Without Special Access
+
+Most people can participate in WRDLNKDN **without any special permissions**.
+
+You can:
+
+- Read documentation
+- Review the backlog
+- Share ideas in Discord
+- Open issues or comment where enabled
+- Provide feedback or ask questions
+
+This is sufficient for the majority of contributors and community members.
+
+---
+
+## Outside Collaborators
+
+### What Outside Collaborators Are
+
+Outside collaborators are individuals who are granted **access to a specific repository** without becoming organization members.
+
+They may be granted access to:
+- Public repositories
+- Private repositories (when appropriate)
 
 Outside collaborators:
-
-- Do **not** consume paid seats
-- Do **not** have organization-wide visibility
-- Cannot see:
-  - Organization-level wikis
-  - Organization-level Projects
-  - Other repositories
-  - Teams or governance structures
-
-This is the **minimum role required** for active backlog contribution.
+- Do not consume paid seats
+- Only see the repositories they are explicitly added to
+- Do not gain governance authority
+- Do not gain control over unrelated project areas
 
 ---
 
-## Paid Seats (Organization Members)
+### Why Outside Collaborators Are Not Commonly Needed Today
 
-Organization members consume paid seats and are added intentionally.
+At present:
+- Most context and planning is public
+- Coordination happens primarily in Discord
+- The project does not require many people to manage content directly
 
-They can:
+Because of this, outside collaborator access is **not commonly required today**.
 
-- See organization-level content
-- Access organization-level Projects (if used)
-- Belong to teams
-- Work across multiple repositories
-- Participate in planning, prioritization, and governance
+This keeps participation simple and avoids unnecessary complexity.
 
-Paid seats exist for **decision-mak**
+---
+
+### When Outside Collaborators May Be Added
+
+Outside collaborator access may be granted in the future if someone needs to:
+
+- Maintain or update specific repository content
+- Manage issues or backlog items
+- Work on a defined execution area
+- Access a private repository for scoped work
+
+Access is granted based on **what is needed**, not seniority or title.
+
+Granting access does not imply governance authority.
+
+---
+
+## Organization Membership (Future Consideration)
+
+WRDLNKDN does not currently rely on organization membership for daily operation.
+
+In the future, organization membership may be introduced if needed for:
+
+- Ongoing governance responsibilities
+- Cross-repository planning and stewardship
+- Long-term continuity roles
+- Administrative or financial oversight
+
+If this occurs, it will be documented clearly.
+
+---
+
+## Requesting Additional Access
+
+If you believe you need additional access:
+
+- Ask in Discord  
+  https://discord.gg/RkenxynH
+
+- Or open a GitHub issue explaining:
+  - What you want to work on
+  - Which repository is involved
+  - Why additional access is needed
+
+Some access requests may require:
+- Completion of Contributor Onboarding
+- Acceptance of the Contributor Agreement
+
+---
+
+## Guiding Principles
+
+- Open by default
+- Access granted intentionally
+- Participation without pressure
+- Governance separated from contribution
+- Complexity added only when justified
+
+This model keeps WRDLNKDN open, understandable, and adaptable as it grows.
+
+---
+
+## Plain-Language Summary (Non-Technical)
+
+If you are not technical, here is the simplest way to think about it:
+
+- Anyone can **look**
+- Many people can **suggest or discuss**
+- Fewer people can **change or manage**
+- Even fewer people guide **direction and governance**
+
+That separation is intentional and protects both contributors and the project.
