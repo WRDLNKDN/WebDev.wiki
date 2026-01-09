@@ -88,7 +88,7 @@ These documents apply wherever WRDLNKDN work occurs.
 ## Discord
 
 Primary coordination channel:  
-https://discord.gg/RkenxynH
+https://discord.gg/4REZ8XtM
 
 Used for:
 
