@@ -49,6 +49,9 @@ The Steering Committee may:
 Decisions with lasting impact should be documented in the wiki or a linked
 GitHub issue.
 
+Project wiki (governance, structure, and decisions):  
+https://github.com/WRDLNKDN/WebDev/wiki
+
 ---
 
 ## What the Steering Committee Does Not Do
@@ -89,6 +92,12 @@ Non-members may:
 
 Participation does **not** imply decision-making authority.
 
+To add yourself to the Stakeholders and Contributors list, complete this form:  
+https://docs.google.com/forms/d/e/1FAIpQLSezRIhc7pvsQqEY0KnSIUI-PYXxLil4c7MPwPTalcKX9P-MQg/viewform?usp=publish-editor
+
+Published responses (read-only):  
+https://docs.google.com/spreadsheets/d/1cZCn5OZLiO7s1oRL5d9zkjlYf6bLdQs4WaudxdI78ZE/edit?usp=sharing
+
 ---
 
 ## Communication Channels
@@ -100,6 +109,8 @@ contributor preferences.
 
 - Used by contributors who prefer Discord
 - Suitable for async discussion and early signal gathering
+
+Discord is used for discussion only. Final decisions are documented elsewhere.
 
 ---
 
@@ -127,6 +138,9 @@ Attendance is optional and does not guarantee committee membership.
 Meeting link:  
 https://calendar.app.google/w1E3SUqiRdAggSzZ9
 
+Meeting notes and records:  
+https://drive.google.com/drive/folders/1CApnKBEMecFaVReA6ycVw9UkMetrTGNF
+
 ---
 
 ## Decision Recording
@@ -136,6 +150,9 @@ Steering decisions should be documented in one of the following places:
 - GitHub issues (preferred for technical or scope decisions)
 - Wiki pages (for governance or policy changes)
 - Committee notes stored in Google Drive
+
+GitHub repository (issues and discussions):  
+https://github.com/WRDLNKDN/WebDev
 
 Verbal decisions must be written down.
 
@@ -158,6 +175,9 @@ The Steering Committee coordinates across groups without replacing them.
 Working materials and signed records live in Google Drive:
 
 Operations → Committees → Steering
+
+Shared project Drive (all contributor materials):  
+https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
 
 Steering notes (meeting notes, context, and non-binding discussion records):  
 https://drive.google.com/drive/folders/1CApnKBEMecFaVReA6ycVw9UkMetrTGNF
