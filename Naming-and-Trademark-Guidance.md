@@ -1,8 +1,12 @@
 # Naming and Trademark Guidance
 
-This page documents how the WRDLNKDN project name is used, spoken, and described publicly.
+This page documents how the WRDLNKDN project name is used, spoken, and described
+publicly.
 
-Its explicit purpose is to **avoid trademark confusion**, **prevent implied affiliation**, and **demonstrate good-faith separation** from existing commercial platforms. This guidance exists as a risk-reduction and clarity measure, not as marketing, comparison, or endorsement.
+Its explicit purpose is to **avoid trademark confusion**, **prevent implied
+affiliation**, and **demonstrate good-faith separation** from existing commercial
+platforms. This guidance exists as a risk-reduction and clarity measure, not as
+marketing, comparison, or endorsement.
 
 This page is public by design.
 
@@ -14,10 +18,16 @@ WRDLNKDN is an independent, community-driven project.
 
 The project intentionally avoids:
 - Using third-party trademarks as project identifiers or branding
-- Creating confusion about affiliation, endorsement, sponsorship, or official status
+- Creating confusion about affiliation, endorsement, sponsorship, or official
+  status
 - Positioning itself as a replacement for or alternative to any named service
 
-This page exists to make those boundaries explicit for contributors, users, and the public, and to align with third-party brand and trademark guidelines.
+Any descriptive mention of third-party platforms must follow nominative
+fair-use principles and must not be used as a branding element, headline,
+product name, or identifier.
+
+This page exists to make those boundaries explicit for contributors, users, and
+the public, and to align with third-party brand and trademark guidelines.
 
 ---
 
@@ -32,7 +42,8 @@ It must be used as the primary written name in:
 - Presentations
 - Public references
 
-No alternate spellings, expansions, or derivatives should be used as brand identifiers.
+No alternate spellings, expansions, or derivatives should be used as brand
+identifiers.
 
 ---
 
@@ -42,33 +53,42 @@ If a spoken form is needed, WRDLNKDN may be pronounced:
 
 **“Weird Link-uh-din”**
 
-This is an intentionally invented pronunciation. It is not derived from, intended to reference, or intended to sound identical to any existing platform name.
+This is an intentionally invented pronunciation. It is not derived from,
+intended to reference, or intended to sound identical to any existing platform
+name.
 
 Use of a spoken name is optional. When clarity is preferred, spell out:
 
 **W-R-D-L-N-K-D-N**
 
-For public-facing branding, marketing, and on-platform usage, contributors are encouraged to use **WRDLNKDN** or spell out the name rather than rely on pronunciation.
+For public-facing branding, marketing, and on-platform usage, contributors are
+encouraged to use **WRDLNKDN** or spell out the name rather than rely on
+pronunciation.
 
-Pronunciations that closely resemble third-party platform names should be avoided in public-facing contexts, particularly on those platforms themselves.
+Pronunciations that closely resemble third-party platform names should be
+avoided in public-facing contexts, particularly on those platforms themselves.
 
 ---
 
 ## Explicit Non-Affiliation
 
-WRDLNKDN is **not affiliated with, endorsed by, sponsored by, or connected to** any commercial professional networking platform or its operators.
+WRDLNKDN is **not affiliated with, endorsed by, sponsored by, or connected to**
+any commercial professional networking platform or its operators.
 
 Where reference is necessary for clarity, the following disclaimer may be used:
 
-> WRDLNKDN is an independent project and is not affiliated with LinkedIn® or Microsoft.
+> WRDLNKDN is an independent project and is not affiliated with LinkedIn® or
+> Microsoft.
 
-Any reference to LinkedIn® is nominative and descriptive only, and is not used as a branding element.
+Any reference to LinkedIn® is nominative and descriptive only and is not used as
+a branding element.
 
 ---
 
 ## What Is Explicitly Avoided
 
-To reduce trademark risk and prevent confusion, the following are **not permitted** in public or project-facing contexts:
+To reduce trademark risk and prevent confusion, the following are **not
+permitted** in public or project-facing contexts:
 
 - “Weird LinkedIn”
 - “LinkedIn alternative” or similar comparative phrasing
@@ -89,18 +109,24 @@ These restrictions apply across:
 
 ## Names, Handles, and Group Usage (IMPORTANT)
 
-To comply with trademark guidelines and avoid confusingly similar usage, the following rules apply to **all WRDLNKDN-affiliated spaces**, including GitHub, Discord, LinkedIn, and any other platforms.
+To comply with trademark guidelines and avoid confusingly similar usage, the
+following rules apply to **all WRDLNKDN-affiliated spaces**, including GitHub,
+Discord, and any other platforms.
 
-The following are **not permitted** in account names, group names, handles, tags, or titles:
+The following are **not permitted** in account names, group names, handles,
+tags, or titles:
 
 - Use of “LinkedIn” or “LinkedIn®”
-- Phonetic, abbreviated, or look-alike variants (including “LNKDN,” “Linkdin,” or similar)
+- Phonetic, abbreviated, or look-alike variants (including “LNKDN,” “Linkdin,”
+  or similar)
 - Names that make a third-party trademark the dominant or identifying element
-- Any naming that could reasonably be interpreted as official, affiliated, or endorsed
+- Any naming that could reasonably be interpreted as official, affiliated, or
+  endorsed
 
 **WRDLNKDN must always be the primary and dominant identifier.**
 
-These rules exist to protect contributors and the project by preventing trademark confusion and unintended policy violations.
+These rules exist to protect contributors and the project by preventing
+trademark confusion and unintended policy violations.
 
 ---
 
@@ -114,7 +140,9 @@ Appropriate positioning focuses on:
 - Collaboration and contribution
 - Exploration beyond traditional professional norms
 
-WRDLNKDN may include commentary or critique of professional networking culture, but it does not use third-party trademarks as branding, identifiers, or legitimacy signals.
+WRDLNKDN may include commentary or critique of professional networking culture,
+but it does not use third-party trademarks as branding, identifiers, or
+legitimacy signals.
 
 ---
 
@@ -125,7 +153,9 @@ At this time:
 
 The project name and identifiers are used under common-law principles.
 
-As the project evolves, the operator may evaluate trademark registration to further protect the project and its community. Any change in trademark status will be documented and communicated transparently.
+As the project evolves, the operator may evaluate trademark registration to
+further protect the project and its community. Any change in trademark status
+will be documented and communicated transparently.
 
 ---
 
