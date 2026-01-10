@@ -1,6 +1,7 @@
 # Structure and Governance
 
-This page explains how WRDLNKDN is currently structured, how governance works today, and how both may evolve over time.
+This page explains how WRDLNKDN is currently structured, how governance works
+today, and how both may evolve over time.
 
 The goal is transparency without unnecessary complexity.
 
@@ -20,7 +21,9 @@ The goal is transparency without unnecessary complexity.
 
 ## Purpose
 
-WRDLNKDN is intentionally structured to allow the community to operate quickly, responsibly, and at low administrative overhead while remaining adaptable as participation grows.
+WRDLNKDN is intentionally structured to allow the community to operate quickly,
+responsibly, and at low administrative overhead while remaining adaptable as
+participation grows.
 
 This page documents:
 
@@ -41,7 +44,8 @@ This means:
 - Drake Svc LLC is the legal and financial operator  
 - Contracts, payments, and reimbursements are handled by the LLC  
 
-This structure allows WRDLNKDN to function under its own community identity while maintaining a single, accountable legal entity.
+This structure allows WRDLNKDN to function under its own community identity while
+maintaining a single, accountable legal entity.
 
 ---
 
@@ -65,24 +69,29 @@ At present:
 
 - Final authority rests with the operator (Drake Svc LLC)  
 - Contributors participate voluntarily and without ownership or control  
-- Advisory input and cross-cutting guidance are provided through the Steering Committee  
+- Advisory input and cross-cutting guidance are provided through the Steering
+  Committee  
 
-There is no formal voting, membership governance, or shared ownership model at this stage.
+There is no formal voting, membership governance, or shared ownership model at
+this stage.
 
-Governance is exercised through documented decisions, published policies, and advisory input rather than votes or representation.
+Governance is exercised through documented decisions, published policies, and
+advisory input rather than votes or representation.
 
 ---
 
 ## Advisory Role: Steering Committee
 
-WRDLNKDN maintains a **Steering Committee** to provide perspective, guidance, and coordination across the project.
+WRDLNKDN maintains a **Steering Committee** to provide perspective, guidance, and
+coordination across the project.
 
 The Steering Committee:
 
 - Is advisory only  
 - Does not hold decision-making or fiduciary authority  
 - Helps surface risks, opportunities, and future considerations  
-- Provides a forum for visibility and participation without requiring formal governance roles  
+- Provides a forum for visibility and participation without requiring formal
+  governance roles  
 
 The Steering Committee is the primary governance-adjacent body today.
 
@@ -100,27 +109,37 @@ At this time:
 
 - **WRDLNKDN is not registered as a trademark** at the state or federal level  
 
-The project name, branding, and identifiers are used under common-law principles only.
+The project name, branding, and identifiers are used under common-law principles
+only.
 
-As WRDLNKDN grows, the operator may evaluate registering trademarks at the state or federal level to protect the project and its community. Any such action will be documented and communicated clearly.
+As WRDLNKDN grows, the operator may evaluate registering trademarks at the state
+or federal level to protect the project and its community. Any such action will
+be documented and communicated clearly.
 
-Guidance on project naming, pronunciation, and brand usage is maintained separately to reduce trademark risk and avoid confusion.
+Guidance on project naming, pronunciation, and brand usage is maintained
+separately to reduce trademark risk and avoid confusion.
 
-See: **Naming and Trademark Guidance**
+See: **[Naming and Trademark Guidance](Naming-and-Trademark-Guidance)**
+
+---
 
 ### Copyright and Contributor Work
 
-WRDLNKDN operates under a **shared license model**, not an ownership-transfer model.
+WRDLNKDN operates under a **shared license model**, not an ownership-transfer
+model.
 
 This means:
 
 - Contributors retain ownership of the original work they create  
 - Contributors do **not** assign or transfer copyright to the operator  
-- Contributors grant WRDLNKDN and Drake Svc LLC a non-exclusive, royalty-free, worldwide license to use, modify, display, distribute, and maintain their contributions for project purposes  
+- Contributors grant WRDLNKDN and Drake Svc LLC a non-exclusive, royalty-free,
+  worldwide license to use, modify, display, distribute, and maintain their
+  contributions for project purposes  
 
 These terms are defined in the **WRDLNKDN Contributor Agreement**.
 
-Contributor rights and expectations are preserved while enabling collaboration and continuity.
+Contributor rights and expectations are preserved while enabling collaboration
+and continuity.
 
 Authoritative agreement text lives in the Agreements wiki:
 
@@ -149,12 +168,17 @@ No governance changes occur silently.
 
 ## Why Signed Agreements Are Not Public
 
-WRDLNKDN publishes the full text and version history of all agreements and policies for transparency.
+WRDLNKDN publishes the full text and version history of all agreements and
+policies for transparency.
 
-Signed agreements are **not stored in GitHub** because they contain personal information such as names, email addresses, and signatures. GitHub repositories are not an appropriate place to store executed legal documents or personal data.
+Signed agreements are **not stored in GitHub** because they contain personal
+information such as names, email addresses, and signatures. GitHub repositories
+are not an appropriate place to store executed legal documents or personal data.
 
-All contributors accept the same published agreement version applicable at the time of acceptance.  
-Executed copies are stored privately by the operator and are **never published or shared publicly**.
+All contributors accept the same published agreement version applicable at the
+time of acceptance.  
+Executed copies are stored privately by the operator and are **never published
+or shared publicly**.
 
 ---
 
