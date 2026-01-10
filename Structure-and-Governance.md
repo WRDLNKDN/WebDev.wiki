@@ -92,7 +92,7 @@ More details:
 
 ---
 
-## Intellectual Property and Trademarks (Current State)
+## Intellectual Property (Current State)
 
 ### Trademarks
 
@@ -103,6 +103,10 @@ At this time:
 The project name, branding, and identifiers are used under common-law principles only.
 
 As WRDLNKDN grows, the operator may evaluate registering trademarks at the state or federal level to protect the project and its community. Any such action will be documented and communicated clearly.
+
+Guidance on project naming, pronunciation, and brand usage is maintained separately to reduce trademark risk and avoid confusion.
+
+See: **Naming and Trademark Guidance**
 
 ### Copyright and Contributor Work
 
