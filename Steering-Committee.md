@@ -12,11 +12,11 @@ It does **not** manage day-to-day work.
 
 ## TL;DR
 
-- The Steering Committee sets **direction**, not tasks
-- It approves strategy, scope, and spending boundaries
-- It does not micromanage contributors or execution
-- Decisions are documented in the wiki or GitHub issues
-- Operational work happens elsewhere
+- The Steering Committee sets **direction**, not tasks  
+- It approves strategy, scope, and spending boundaries  
+- It does not micromanage contributors or execution  
+- Decisions are documented in the wiki or GitHub issues  
+- Operational work happens elsewhere  
 
 If you are looking for rules, workflows, or files, this page links you to the
 correct place.
@@ -27,10 +27,10 @@ correct place.
 
 The Steering Committee exists to:
 
-- Provide strategic direction and prioritization
-- Establish guardrails around scope, risk, and funding
-- Resolve cross-cutting decisions affecting the project as a whole
-- Protect contributors and the long-term viability of WRDLNKDN
+- Provide strategic direction and prioritization  
+- Establish guardrails around scope, risk, and funding  
+- Resolve cross-cutting decisions affecting the project as a whole  
+- Protect contributors and the long-term viability of WRDLNKDN  
 
 The committee exists to **enable progress**, not control it.
 
@@ -40,11 +40,11 @@ The committee exists to **enable progress**, not control it.
 
 The Steering Committee may:
 
-- Approve or reject major initiatives
-- Set funding priorities and spending constraints
-- Approve reimbursement categories or exceptions
-- Establish or amend governance rules
-- Delegate authority to working groups or committees
+- Approve or reject major initiatives  
+- Set funding priorities and spending constraints  
+- Approve reimbursement categories or exceptions  
+- Establish or amend governance rules  
+- Delegate authority to working groups or committees  
 
 Decisions with lasting impact should be documented in the wiki or a linked
 GitHub issue.
@@ -58,10 +58,10 @@ https://github.com/WRDLNKDN/WebDev/wiki
 
 The Steering Committee does **not**:
 
-- Assign individual tasks
-- Manage contributors’ day-to-day work
-- Review every pull request
-- Act as a bottleneck for routine decisions
+- Assign individual tasks  
+- Manage contributors’ day-to-day work  
+- Review every pull request  
+- Act as a bottleneck for routine decisions  
 
 Execution ownership remains with contributors and working groups.
 
@@ -71,9 +71,9 @@ Execution ownership remains with contributors and working groups.
 
 ### Steering Committee Membership
 
-- Formal Steering Committee membership is limited
-- Members are expected to act in the project’s best interest
-- Membership may evolve as the project grows
+- Formal Steering Committee membership is limited  
+- Members are expected to act in the project’s best interest  
+- Membership may evolve as the project grows  
 
 Formal membership determines decision-making authority.
 
@@ -86,9 +86,9 @@ committee membership**.
 
 Non-members may:
 
-- Observe Steering discussions
-- Participate in quarterly Steering visibility meetings
-- Signal interest in future participation or membership
+- Observe Steering discussions  
+- Participate in quarterly Steering visibility meetings  
+- Signal interest in future participation or membership  
 
 Participation does **not** imply decision-making authority.
 
@@ -102,26 +102,15 @@ https://docs.google.com/spreadsheets/d/1cZCn5OZLiO7s1oRL5d9zkjlYf6bLdQs4WaudxdI7
 
 ## Communication Channels
 
-Steering-related discussion may occur in multiple places to accommodate
-contributor preferences.
+Steering-related discussion may occur in the following places.
 
 ### Discord
 
-- Used by contributors who prefer Discord
-- Suitable for async discussion and early signal gathering
+- Used for async discussion and early signal gathering  
+- Open to contributors with access  
 
-Discord is used for discussion only. Final decisions are documented elsewhere.
-
----
-
-### LinkedIn Steering Committee Chat
-
-A **closed LinkedIn chat** exists for Steering Committee discussion for those
-who do not use Discord.
-
-- Participation is by invitation
-- Used for discussion and coordination
-- Final decisions are still documented in GitHub or the wiki
+Discord is used for discussion only.  
+Final decisions are documented in GitHub or the wiki.
 
 ---
 
@@ -129,9 +118,9 @@ who do not use Discord.
 
 Quarterly meetings are open to contributors who want:
 
-- Visibility into Steering topics
-- Context on direction and priorities
-- Consideration for deeper participation
+- Visibility into Steering topics  
+- Context on direction and priorities  
+- Consideration for deeper participation  
 
 Attendance is optional and does not guarantee committee membership.
 
@@ -147,9 +136,9 @@ https://drive.google.com/drive/folders/1CApnKBEMecFaVReA6ycVw9UkMetrTGNF
 
 Steering decisions should be documented in one of the following places:
 
-- GitHub issues (preferred for technical or scope decisions)
-- Wiki pages (for governance or policy changes)
-- Committee notes stored in Google Drive
+- GitHub issues (preferred for technical or scope decisions)  
+- Wiki pages (for governance or policy changes)  
+- Committee notes stored in Google Drive  
 
 GitHub repository (issues and discussions):  
 https://github.com/WRDLNKDN/WebDev
@@ -162,9 +151,9 @@ If it is not documented, it is not a decision.
 
 ## Relationship to Other Bodies
 
-- **WebDev Committee:** Owns technical execution and implementation
-- **Contributors:** Own delivery within agreed scope
-- **Discord and LinkedIn:** Used for discussion, not final decisions
+- **WebDev Committee:** Owns technical execution and implementation  
+- **Contributors:** Own delivery within agreed scope  
+- **Discord:** Used for discussion, not final decisions  
 
 The Steering Committee coordinates across groups without replacing them.
 
@@ -190,8 +179,8 @@ Governance rules and finalized decisions live in the wiki.
 
 If a question requires Steering input:
 
-- Raise it in Discord or the LinkedIn Steering chat
-- Or open a GitHub issue and request Steering review
+- Raise it in Discord  
+- Or open a GitHub issue and request Steering review  
 
 Escalate early when direction is unclear.
 
