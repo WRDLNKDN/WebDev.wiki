@@ -11,11 +11,11 @@ Rules, structure, governance, and workflows are documented elsewhere and are
 
 ## TL;DR
 
-- Google Drive is where working files and records live
-- GitHub is where code, planning, and approved assets live
-- Agreements live in a dedicated repository and wiki
-- Discord is where coordination happens
-- Fundraising methods may vary and are linked here
+- Google Drive is where working files and records live  
+- GitHub is where code, planning, and approved assets live  
+- Agreements live in a dedicated repository and wiki  
+- Discord is where coordination happens  
+- Fundraising methods may vary and are linked here  
 
 If you need rules or policies, follow the links from this page.
 
@@ -23,16 +23,16 @@ If you need rules or policies, follow the links from this page.
 
 ## Google Drive
 
-Shared Google Drive (anyone with the link can access):  
+Shared Google Drive (access granted by link):  
 https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
 
 Used for:
 
-- Working files
-- Draft, Review, and Final assets
-- Committee working materials
-- Receipts and fundraising artifacts
-- Signed agreements and records
+- Working files  
+- Draft, Review, and Final assets  
+- Committee working materials  
+- Receipts and fundraising artifacts  
+- Signed agreements and records  
 
 Organization rules:  
 https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
@@ -51,17 +51,17 @@ Primary repository (WebDev):
 https://github.com/WRDLNKDN/WebDev
 
 Repository project board (primary backlog):  
-https://github.com/WRDLNKDN/WebDev/projects
+https://github.com/orgs/WRDLNKDN/projects/1
 
 WebDev wiki (project context and operations):  
 https://github.com/WRDLNKDN/WebDev/wiki
 
 GitHub contains:
 
-- Source code
-- Issues and planning
-- Project wiki documentation
-- Approved assets copied from Google Drive
+- Source code  
+- Issues and planning  
+- Project wiki documentation  
+- Approved assets copied from Google Drive  
 
 ---
 
@@ -78,8 +78,8 @@ https://github.com/WRDLNKDN/Agreements/wiki
 
 Includes:
 
-- Contributor Agreement
-- Expense Reimbursement Policy
+- Contributor Agreement  
+- Expense Reimbursement Policy  
 
 These documents apply wherever WRDLNKDN work occurs.
 
@@ -87,14 +87,19 @@ These documents apply wherever WRDLNKDN work occurs.
 
 ## Discord
 
-Primary coordination channel:  
-https://discord.gg/4REZ8XtM
+Discord is the primary coordination channel for WRDLNKDN.
 
-Used for:
+Because Discord invite links are **not perpetual** and may expire, invites are
+managed manually.
 
-- Discussion
-- Questions
-- Contributor coordination
+To request a Discord invite, email:  
+**wrdlnkdn@gmail.com**
+
+Discord is used for:
+
+- Discussion  
+- Questions  
+- Contributor coordination  
 
 Discord is not a system of record.
 
