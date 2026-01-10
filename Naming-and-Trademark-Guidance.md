@@ -1,14 +1,140 @@
-## Names, Handles, and Group Usage (Important)
+# Naming and Trademark Guidance
 
-To avoid trademark confusion and comply with third-party brand guidelines, the following rules apply to all WRDLNKDN-affiliated spaces, including GitHub, Discord, LinkedIn, and other platforms.
+This page documents how the WRDLNKDN project name is used, spoken, and described publicly.
+
+Its explicit purpose is to **avoid trademark confusion**, **prevent implied affiliation**, and **demonstrate good-faith separation** from existing commercial platforms. This guidance exists as a risk-reduction and clarity measure, not as marketing, comparison, or endorsement.
+
+This page is public by design.
+
+---
+
+## Intent and Good-Faith Use
+
+WRDLNKDN is an independent, community-driven project.
+
+The project intentionally avoids:
+- Using third-party trademarks as project identifiers or branding
+- Creating confusion about affiliation, endorsement, sponsorship, or official status
+- Positioning itself as a replacement for or alternative to any named service
+
+This page exists to make those boundaries explicit for contributors, users, and the public, and to align with third-party brand and trademark guidelines.
+
+---
+
+## Official Project Name
+
+**WRDLNKDN** is the sole official and canonical name of the project.
+
+It must be used as the primary written name in:
+- Documentation
+- Repositories
+- Social media
+- Presentations
+- Public references
+
+No alternate spellings, expansions, or derivatives should be used as brand identifiers.
+
+---
+
+## Spoken Name Guidance
+
+If a spoken form is needed, WRDLNKDN may be pronounced:
+
+**“Weird Link-uh-din”**
+
+This is an intentionally invented pronunciation. It is not derived from, intended to reference, or intended to sound identical to any existing platform name.
+
+Use of a spoken name is optional. When clarity is preferred, spell out:
+
+**W-R-D-L-N-K-D-N**
+
+For public-facing branding, marketing, and on-platform usage, contributors are encouraged to use **WRDLNKDN** or spell out the name rather than rely on pronunciation.
+
+Pronunciations that closely resemble third-party platform names should be avoided in public-facing contexts, particularly on those platforms themselves.
+
+---
+
+## Explicit Non-Affiliation
+
+WRDLNKDN is **not affiliated with, endorsed by, sponsored by, or connected to** any commercial professional networking platform or its operators.
+
+Where reference is necessary for clarity, the following disclaimer may be used:
+
+> WRDLNKDN is an independent project and is not affiliated with LinkedIn® or Microsoft.
+
+Any reference to LinkedIn® is nominative and descriptive only, and is not used as a branding element.
+
+---
+
+## What Is Explicitly Avoided
+
+To reduce trademark risk and prevent confusion, the following are **not permitted** in public or project-facing contexts:
+
+- “Weird LinkedIn”
+- “LinkedIn alternative” or similar comparative phrasing
+- “LinkedIn but …”
+- Any wording that frames WRDLNKDN primarily in relation to a named platform
+- Any implication of partnership, endorsement, sponsorship, or shared origin
+- Use of third-party logos, icons, or trade dress
+- Imitation of the look-and-feel, UI patterns, or branding of existing platforms
+
+These restrictions apply across:
+- Documentation
+- Marketing copy
+- Social posts
+- SEO metadata
+- Presentations and talks
+
+---
+
+## Names, Handles, and Group Usage (IMPORTANT)
+
+To comply with trademark guidelines and avoid confusingly similar usage, the following rules apply to **all WRDLNKDN-affiliated spaces**, including GitHub, Discord, LinkedIn, and any other platforms.
 
 The following are **not permitted** in account names, group names, handles, tags, or titles:
 
-- Use of “LinkedIn” or “LinkedIn®” as part of a name or handle
-- Phonetic or abbreviated variants (including “LNKDN,” “Linkdin,” or similar)
+- Use of “LinkedIn” or “LinkedIn®”
+- Phonetic, abbreviated, or look-alike variants (including “LNKDN,” “Linkdin,” or similar)
 - Names that make a third-party trademark the dominant or identifying element
 - Any naming that could reasonably be interpreted as official, affiliated, or endorsed
 
-WRDLNKDN must always be the primary and dominant identifier.
+**WRDLNKDN must always be the primary and dominant identifier.**
 
-These rules exist to prevent confusion and to ensure WRDLNKDN is clearly understood as an independent project.
+These rules exist to protect contributors and the project by preventing trademark confusion and unintended policy violations.
+
+---
+
+## Brand and Project Positioning
+
+WRDLNKDN should be described on its own terms.
+
+Appropriate positioning focuses on:
+- Independent community
+- Creative and authentic connection
+- Collaboration and contribution
+- Exploration beyond traditional professional norms
+
+WRDLNKDN may include commentary or critique of professional networking culture, but it does not use third-party trademarks as branding, identifiers, or legitimacy signals.
+
+---
+
+## Trademark Status (Current)
+
+At this time:
+- WRDLNKDN is not registered as a trademark at the state or federal level
+
+The project name and identifiers are used under common-law principles.
+
+As the project evolves, the operator may evaluate trademark registration to further protect the project and its community. Any change in trademark status will be documented and communicated transparently.
+
+---
+
+## Why This Page Is Public
+
+This guidance is public in order to:
+- Provide clarity to contributors and community members
+- Demonstrate good-faith efforts to avoid trademark confusion
+- Establish consistent language and expectations
+- Reduce legal and reputational risk as the project grows
+
+This page is a living document and may be updated as the project evolves.
