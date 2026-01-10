@@ -1,13 +1,13 @@
 # Google Drive Structure and Usage
 
-This page defines how the WRDLNKDN Google Drive is organized and where files belong while they are being worked on.
+This page defines how the WRDLNKDN Google Drive is organized and where files belong while they are actively being worked on.
 
 If you are unsure where a file goes, start here.
 
-For file lifecycle and GitHub publishing rules, see:  
+For file lifecycle rules and GitHub publishing guidance, see:  
 https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
 
-For a complete list of project links and tools, see:  
+For a complete index of project tools and links, see:  
 https://github.com/WRDLNKDN/WebDev/wiki/Resources
 
 ---
@@ -19,24 +19,22 @@ Google Drive is organized by **function**, not by file type or workflow stage.
 Files remain in Google Drive during Draft, Review, and Final.  
 Only explicitly approved files placed in **GitHub-Ready** are copied to GitHub.
 
-If you are unsure where something belongs, choose the folder based on **how it is used**.
+When in doubt, choose the folder based on **how the file is used**, not what it is.
 
 ---
 
 ## Google Drive Root
 
-Shared Google Drive (anyone with the link can access):  
+Shared Google Drive (access granted by link):  
 https://drive.google.com/drive/folders/1G8CrDH7P7VY7goEZviS-QqWgrvQRH_ir
 
 Top-level structure:
 
-```
-WRDLNKDN/
-├── Marketing/
-├── Engineering/
-├── Operations/
-└── Finance/
-```
+WRDLNKDN/  
+├── Marketing/  
+├── Engineering/  
+├── Operations/  
+└── Finance/  
 
 ---
 
@@ -46,31 +44,29 @@ Used for all outward-facing materials and campaigns.
 
 Structure:
 
-```
-Marketing/
-├── Social/
-│   ├── Canva/
-│   └── Exports/
-├── Campaigns/
-│   ├── Launches/
-│   └── Events/
-├── Branding/
-│   ├── Draft/
-│   ├── Review/
-│   ├── Final/
-│   ├── Colors-and-Typography/
-│   └── Brand-Guidelines/
-├── GitHub-Ready/
-└── WRDLNKDN Slogans
-```
+Marketing/  
+├── Social/  
+│   ├── Canva/  
+│   └── Exports/  
+├── Campaigns/  
+│   ├── Launches/  
+│   └── Events/  
+├── Branding/  
+│   ├── Draft/  
+│   ├── Review/  
+│   ├── Final/  
+│   ├── Colors-and-Typography/  
+│   └── Brand-Guidelines/  
+├── GitHub-Ready/  
+└── WRDLNKDN Slogans/  
 
 Notes:
 
-- `Social/Canva/` contains editable working files only  
-- `Social/Exports/` contains rendered assets for review or use  
-- Branding assets move through `Draft/`, `Review/`, and `Final/`  
-- `GitHub-Ready/` is an explicit intent gate for GitHub publication  
-- Files outside `GitHub-Ready/` do **not** belong in GitHub  
+- Social/Canva/ contains editable working files only  
+- Social/Exports/ contains rendered assets for review or use  
+- Branding assets move through Draft, Review, and Final  
+- GitHub-Ready/ is an explicit intent gate for GitHub publication  
+- Files outside GitHub-Ready/ do **not** belong in GitHub  
 
 ---
 
@@ -80,56 +76,50 @@ Used for technical working artifacts.
 
 Structure:
 
-```
-Engineering/
-└── Architecture Diagrams/
-```
+Engineering/  
+└── Architecture-Diagrams/  
 
 Notes:
 
 - Working diagrams only  
 - Authoritative architecture decisions live in the wiki  
-- Drive is not the long-term system of record for architecture  
+- Google Drive is not the long-term system of record for architecture  
 
 ---
 
 ## Operations
 
-Used for committee working materials and signed agreements.
+Used for committee working materials and executed agreements.
 
 Structure:
 
-```
-Operations/
-└── Committees/
-    ├── WebDev/
-    ├── Steering/
-    └── Contributor-Agreements/
-```
+Operations/  
+└── Committees/  
+    ├── WebDev/  
+    ├── Steering/  
+    └── Contributor-Agreements/  
 
 Notes:
 
-- Governance, decisions, and policy live in the wiki  
-- Drive holds drafts, working notes, and signed agreements only  
+- Governance, decisions, and policies live in the wiki  
+- Drive holds drafts, working notes, and signed documents only  
 
 ---
 
 ## Finance
 
-Used for financial evidence and fundraising materials.
+Used for financial records and fundraising materials.
 
 Structure:
 
-```
-Finance/
-├── Receipts/
-└── Fundraising/
-```
+Finance/  
+├── Receipts/  
+└── Fundraising/  
 
 Notes:
 
 - Receipts are stored flat with timestamped filenames  
-- No subfolders under `Receipts/`  
+- No subfolders under Receipts/  
 
 ---
 
@@ -137,5 +127,5 @@ Notes:
 
 - Wiki: rules, governance, onboarding, decisions  
 - Google Drive: working files and records  
-- GitHub: code and approved assets only  
-- Discord: discussion and coordination  
+- GitHub: code and explicitly approved assets  
+- Discord: discussion and coordination
