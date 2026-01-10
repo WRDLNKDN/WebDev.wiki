@@ -1,212 +1,79 @@
-# Access and Visibility Model
+# 👋 Welcome to the WRDLNKDN WebDev Wiki
 
-This page explains how access, visibility, and participation work for WRDLNKDN repositories **today**, and how they may evolve over time.
+This wiki is the high-level orientation space for the **WRDLNKDN** project across
+the **WRDLNKDN GitHub repositories**.
 
-WRDLNKDN is intentionally designed to be **open and transparent by default**, while still protecting coordination, planning, and governance as the project grows.
-
-All rules described here apply regardless of technical background. You do not need to understand GitHub internals to participate.
+It explains the *why*, the *shape*, and the *intent* behind what we’re building.
+It does **not** document day-to-day tasks.
 
 ---
 
 ## TL;DR
 
-- Most WRDLNKDN repositories are **public**
-- Anyone can **view** public repositories and their documentation
-- Anyone may be able to **participate** (for example by creating issues or commenting), depending on settings
-- Editing content, managing backlogs, or changing project structure requires explicit permission
-- Some repositories are **private by design**
-- Outside collaborator access is **not generally required today**
-- Additional access may be granted in the future when clearly needed
-- Governance and access decisions are intentional and documented
+This wiki explains **why WRDLNKDN exists**, **how it is structured**, and  
+**how decisions are made**.
+
+- New here? Start with the README.
+- Contributing? Read onboarding, governance, and naming guidance first.
+- Spending money? Read reimbursement rules before you do.
+
+This wiki provides context and direction, not task-level instructions.
 
 ---
 
-## How Visibility Works
+## 📚 Start Here
 
-### Public Repositories
+- **Project README**  
+  https://github.com/WRDLNKDN/WebDev/blob/main/README.md  
+  What the project is and how to get started.
 
-WRDLNKDN currently maintains public repositories, including:
+- **Resources**  
+  https://github.com/WRDLNKDN/WebDev/wiki/Resources  
+  Canonical links to official project locations (Google Drive, GitHub, Discord,
+  fundraising).
 
-- `WRDLNKDN/WebDev`
-- `WRDLNKDN/Agreements`
+- **Contributor Onboarding**  
+  https://github.com/WRDLNKDN/WebDev/wiki/Contributor-Onboarding  
+  When onboarding is required and how to complete it.
 
-Because these repositories are public, **anyone can view**:
+- **Naming and Trademark Guidance (IMPORTANT)**  
+  https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance  
+  Required guidance on how the project name is used and described publicly.
 
-- Repository contents
-- Repository wiki pages
-- Issues
-- Repository-level project boards (the backlog)
-
-This visibility applies to:
-- Anonymous visitors
-- Logged-in GitHub users
-- Contributors
-- Committee members
-
-This openness is intentional and supports transparency, trust, and community participation.
-
----
-
-### Participation in Public Repositories
-
-In addition to viewing content, **public repositories may allow participation**, depending on repository settings.
-
-This can include:
-
-- Creating issues
-- Commenting on issues or pull requests
-- Submitting pull requests through forks
-
-These actions allow people to contribute ideas, feedback, and proposed changes **without** granting control over the project.
+- **Structure and Governance**  
+  https://github.com/WRDLNKDN/WebDev/wiki/Structure-and-Governance  
+  How the project is structured legally and operationally, and how governance
+  works today.
 
 ---
 
-## What Requires Explicit Permission
+## 🧭 What This Wiki Is (and Isn’t)
 
-Even in public repositories, certain actions always require explicit permission.
+### This wiki **is**:
+- A home for high-level project context and intent
+- Where architectural overviews and design rationale live
+- Where we document *why* decisions were made
 
-Public visibility or participation does **not** grant permission to:
-
-- Edit repository files directly
-- Edit wiki pages directly
-- Move, prioritize, or manage backlog items
-- Change labels, milestones, or project configuration
-- Change repository settings or access rules
-- Make decisions on behalf of WRDLNKDN
-
-These activities are limited to trusted contributors with granted access.
+### This wiki **isn’t**:
+- A task tracker
+- A process manual
+- A replacement for issues, pull requests, or code comments
 
 ---
 
-## Private Repositories
+## 📁 Files, Assets, and Source of Truth
 
-WRDLNKDN also maintains **private repositories** for work that may involve:
+Before creating, moving, or publishing files, read:
 
-- Early-stage drafts or experiments
-- Sensitive coordination
-- Administrative or operational setup
-- Work not yet ready for public visibility
+- **Google Drive Structure and Usage**  
+  https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
 
-Private repositories are **not visible** to the public.
+- **File Management and Asset Lifecycle**  
+  https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
 
-Access is granted intentionally, based on need and scope.
-
----
-
-## Contribution Without Special Access
-
-Most people can participate in WRDLNKDN **without any special permissions**.
-
-You can:
-
-- Read documentation
-- Review the backlog
-- Share ideas in Discord
-- Open issues or comment where enabled
-- Provide feedback or ask questions
-
-This is sufficient for the majority of contributors and community members.
+These pages define where work lives and what constitutes an approved output.
 
 ---
 
-## Outside Collaborators
-
-### What Outside Collaborators Are
-
-Outside collaborators are individuals who are granted **access to a specific repository** without becoming organization members.
-
-They may be granted access to:
-- Public repositories
-- Private repositories (when appropriate)
-
-Outside collaborators:
-- Do not consume paid seats
-- Only see the repositories they are explicitly added to
-- Do not gain governance authority
-- Do not gain control over unrelated project areas
-
----
-
-### Why Outside Collaborators Are Not Commonly Needed Today
-
-At present:
-- Most context and planning is public
-- Coordination happens primarily in Discord
-- The project does not require many people to manage content directly
-
-Because of this, outside collaborator access is **not commonly required today**.
-
-This keeps participation simple and avoids unnecessary complexity.
-
----
-
-### When Outside Collaborators May Be Added
-
-Outside collaborator access may be granted in the future if someone needs to:
-
-- Maintain or update specific repository content
-- Manage issues or backlog items
-- Work on a defined execution area
-- Access a private repository for scoped work
-
-Access is granted based on **what is needed**, not seniority or title.
-
-Granting access does not imply governance authority.
-
----
-
-## Organization Membership (Future Consideration)
-
-WRDLNKDN does not currently rely on organization membership for daily operation.
-
-In the future, organization membership may be introduced if needed for:
-
-- Ongoing governance responsibilities
-- Cross-repository planning and stewardship
-- Long-term continuity roles
-- Administrative or financial oversight
-
-If this occurs, it will be documented clearly.
-
----
-
-## Requesting Additional Access
-
-If you believe you need additional access:
-
-- Ask in Discord  
-  https://discord.gg/RkenxynH
-
-- Or open a GitHub issue explaining:
-  - What you want to work on
-  - Which repository is involved
-  - Why additional access is needed
-
-Some access requests may require:
-- Completion of Contributor Onboarding
-- Acceptance of the Contributor Agreement
-
----
-
-## Guiding Principles
-
-- Open by default
-- Access granted intentionally
-- Participation without pressure
-- Governance separated from contribution
-- Complexity added only when justified
-
-This model keeps WRDLNKDN open, understandable, and adaptable as it grows.
-
----
-
-## Plain-Language Summary (Non-Technical)
-
-If you are not technical, here is the simplest way to think about it:
-
-- Anyone can **look**
-- Many people can **suggest or discuss**
-- Fewer people can **change or manage**
-- Even fewer people guide **direction and governance**
-
-That separation is intentional and protects both contributors and the project.
+This wiki is intentionally lightweight and evolving.  
+If something is unclear, ask early.
