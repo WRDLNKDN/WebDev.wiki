@@ -5,7 +5,7 @@ where required documentation must be stored.
 
 This page is procedural only.
 
-Eligibility, rules, and authority are defined by the **WRDLNKDN Expense
+Eligibility, authority, and rules are defined by the **WRDLNKDN Expense
 Reimbursement Policy**.
 
 ---
@@ -27,6 +27,7 @@ If there is a conflict between this page and the policy, the policy controls.
 - Expenses must be approved **before** they are incurred
 - Receipts must be uploaded to the designated Google Drive folder
 - Requests are submitted by **email with a direct Google Drive receipt link**
+- The reimbursement tracking spreadsheet must be updated
 
 No receipt link from the correct folder means no reimbursement.
 
@@ -37,7 +38,7 @@ No receipt link from the correct folder means no reimbursement.
 Reimbursement may be requested only by contributors who:
 
 - Have accepted the Contributor Agreement
-- Incur expenses explicitly related to WRDLNKDN work
+- Incur expenses explicitly related to approved WRDLNKDN work
 - Receive approval prior to payment
 
 Full eligibility rules are defined in the Expense Reimbursement Policy.
@@ -69,9 +70,60 @@ https://drive.google.com/drive/folders/19BiDS0leiFS6Au8MrsKhWkeCkZCbXdIt
 Rules:
 
 - Upload receipts **directly into this folder** (no subfolders)
-- Use timestamped filenames
+- Files must have a clear, human-readable name that reflects the expense
 - Digital receipts or screenshots are acceptable if legible
 - Ensure the file is accessible via link
 
-Filename format:
+Detailed metadata (date, amount, vendor, approver) is tracked in the
+reimbursement spreadsheet rather than enforced through filename structure.
 
+---
+
+## Reimbursement Tracking Spreadsheet (Required)
+
+Each reimbursement request **must** be recorded in the reimbursement tracking
+spreadsheet.
+
+The spreadsheet is the authoritative record for:
+- Expense details
+- Approval status
+- Payment tracking
+
+Failure to update the spreadsheet may delay or block reimbursement.
+
+---
+
+## How to Submit a Reimbursement Request
+
+Once the expense is approved, the receipt is uploaded, and the spreadsheet is
+updated:
+
+1. Copy the direct Google Drive link to the receipt file
+2. Send an email to **wrdlnkdn@gmail.com**
+3. Include:
+   - Your name
+   - Brief description of the expense
+   - Approval reference (issue, Discord thread, or approver)
+   - Direct link to the receipt file
+
+Requests without a valid receipt link or spreadsheet entry will not be
+processed.
+
+---
+
+## Processing Notes
+
+- Reimbursements are reviewed and processed by the operator
+- Timing may vary based on volume and availability
+- Submission does not guarantee reimbursement
+
+---
+
+## Questions
+
+If you are unsure whether an expense is reimbursable:
+
+- Ask **before** spending money
+- Clarify in Discord or via GitHub issue
+
+Clear approval first avoids awkward cleanup later.
