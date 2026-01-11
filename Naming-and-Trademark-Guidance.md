@@ -8,7 +8,24 @@ affiliation**, and **demonstrate good-faith separation** from existing commercia
 platforms. This guidance exists as a risk-reduction and clarity measure, not as
 marketing, comparison, or endorsement.
 
+This page focuses on **naming and trademark intent only**.
+
+Rules governing public copy, publications, tone, attribution, and use of visual
+assets are defined separately and are linked below.
+
 This page is public by design.
+
+---
+
+## TL;DR
+
+- WRDLNKDN is the sole official name of the project  
+- Do not imply endorsement, partnership, or affiliation  
+- Do not publish content under the WRDLNKDN name without approval  
+- Avoid comparative or derivative framing tied to named platforms  
+- Publishing and copy rules live in the Publications and Copy Guidelines  
+
+When in doubt, ask before publishing.
 
 ---
 
@@ -31,6 +48,26 @@ the public, and to align with third-party brand and trademark guidelines.
 
 ---
 
+## Required Reading for Publishing or Public Use
+
+If you are publishing, sharing, or distributing content that references
+WRDLNKDN, you **must** also follow the rules defined here:
+
+Publications and Copy Guidelines  
+https://github.com/WRDLNKDN/WebDev/wiki/Publications-and-Copy-Guidelines
+
+That page governs:
+- Public-facing copy and tone  
+- Attribution and disclaimers  
+- Where and how content may be published  
+- Use of logos, visual assets, and branding  
+- What constitutes an official publication  
+
+Failure to follow those guidelines may result in content being paused, revised,
+or removed.
+
+---
+
 ## Official Project Name
 
 **WRDLNKDN** is the sole official and canonical name of the project.
@@ -42,7 +79,7 @@ It must be used as the primary written name in:
 - Presentations
 - Public references
 
-No alternate spellings, expansions, or derivatives should be used as brand
+No alternate spellings, expansions, or derivatives may be used as brand
 identifiers.
 
 ---
@@ -75,7 +112,8 @@ avoided in public-facing contexts, particularly on those platforms themselves.
 WRDLNKDN is **not affiliated with, endorsed by, sponsored by, or connected to**
 any commercial professional networking platform or its operators.
 
-Where reference is necessary for clarity, the following disclaimer may be used:
+Where reference is necessary for clarity, the following disclaimer may be used
+when appropriate:
 
 > WRDLNKDN is an independent project and is not affiliated with LinkedIn® or
 > Microsoft.
@@ -98,12 +136,8 @@ permitted** in public or project-facing contexts:
 - Use of third-party logos, icons, or trade dress
 - Imitation of the look-and-feel, UI patterns, or branding of existing platforms
 
-These restrictions apply across:
-- Documentation
-- Marketing copy
-- Social posts
-- SEO metadata
-- Presentations and talks
+These restrictions apply across all public-facing contexts.  
+Detailed publishing rules are defined in the Publications and Copy Guidelines.
 
 ---
 
@@ -113,8 +147,8 @@ To comply with trademark guidelines and avoid confusingly similar usage, the
 following rules apply to **all WRDLNKDN-affiliated spaces**, including GitHub,
 Discord, and any other platforms.
 
-The following are **not permitted** in account names, group names, handles,
-tags, or titles:
+The following are **not permitted** in account names, group names, handles, tags,
+or titles:
 
 - Use of “LinkedIn” or “LinkedIn®”
 - Phonetic, abbreviated, or look-alike variants (including “LNKDN,” “Linkdin,”
@@ -124,9 +158,6 @@ tags, or titles:
   endorsed
 
 **WRDLNKDN must always be the primary and dominant identifier.**
-
-These rules exist to protect contributors and the project by preventing
-trademark confusion and unintended policy violations.
 
 ---
 
