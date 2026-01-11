@@ -12,9 +12,10 @@ Rules, structure, governance, and workflows are documented elsewhere and are
 ## TL;DR
 
 - Google Drive is where working files and records live  
-- GitHub is where code, planning, and approved assets live  
-- Agreements live in a dedicated repository and wiki  
-- Discord is where coordination happens  
+- GitHub is where code, planning, documentation, and approved assets live  
+- Agreements and policies live in a dedicated repository and wiki  
+- Discord is where coordination and discussion happen  
+- Publishing, naming, and onboarding rules are linked from here  
 - Fundraising methods may vary and are linked here  
 
 If you need rules or policies, follow the links from this page.
@@ -67,8 +68,8 @@ GitHub contains:
 
 ## Agreements and Policies
 
-Authoritative contributor agreements and policies live in a **separate
-repository and wiki**.
+Authoritative contributor agreements and policies live in a **separate repository
+and wiki**.
 
 Agreements repository:  
 https://github.com/WRDLNKDN/Agreements
@@ -82,6 +83,25 @@ Includes:
 - Expense Reimbursement Policy  
 
 These documents apply wherever WRDLNKDN work occurs.
+
+---
+
+## Governance and Participation Entry Points
+
+The following pages define **how people participate**, **how the project is
+represented publicly**, and **what rules apply in different contexts**.
+
+Contributor Onboarding:  
+https://github.com/WRDLNKDN/WebDev/wiki/Contributor-Onboarding
+
+Naming and Trademark Guidance:  
+https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance
+
+Publications and Copy Guidelines:  
+https://github.com/WRDLNKDN/WebDev/wiki/Publications-and-Copy-Guidelines
+
+These pages explain expectations, boundaries, and required reading depending on
+how you contribute or publish.
 
 ---
 
@@ -114,9 +134,11 @@ Current and historical fundraising links will be listed here while active.
 Example (not exclusive):  
 https://www.gofundme.com/f/support-the-future-of-weirdlinkedin
 
+Direct from website: https://weirdlinked.in
 ---
 
 ## Canonical Rule
 
-If a shared tool, folder, platform, repository, or external service is introduced
-and people might reasonably ask where it lives, it belongs on this page.
+If a shared tool, folder, platform, repository, policy, or external service is
+introduced and people might reasonably ask where it lives, it belongs on this
+page.
