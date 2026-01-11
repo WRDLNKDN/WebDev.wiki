@@ -1,11 +1,23 @@
+# Contributor Onboarding
+
+This page explains **when community onboarding is required** and **how GitHub
+contributions and access work**.
+
+Community onboarding and GitHub repository access are related but separate
+concepts. Most contributors will interact with one without needing the other.
+
+This page exists to reduce confusion and set clear expectations up front.
+
+---
+
 ## TL;DR
 
-These are two separate things:
+There are two different things covered here:
 
 1. Community onboarding rules  
-2. GitHub repository access and seats  
+2. GitHub contributions and repository access  
 
-They overlap sometimes, but they are not the same.
+They are not the same.
 
 ---
 
@@ -19,8 +31,8 @@ Community onboarding is about **governance, expectations, and responsibility**.
 - Do not represent WRDLNKDN publicly or operationally until onboarding is complete  
 - Do not take ownership of long-running or scoped execution work until onboarding is complete  
 
-Onboarding protects contributors and the project by making roles, authority,
-and boundaries explicit.
+Onboarding protects contributors and the project by making roles, authority, and
+boundaries explicit.
 
 Ideas, feedback, discussion, and exploration are always welcome without onboarding.
 
