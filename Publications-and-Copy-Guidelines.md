@@ -23,7 +23,7 @@ This page is public by design.
 - Do **not** use third-party platform names in headlines, hashtags, or metadata
 - Hashtags are branding. If they contain a trademark, do not use them
 - WRDLNKDN must always be the primary and dominant identifier
-- When unsure, link back to the Naming and Trademark Guidance
+- When unsure, follow **[Naming and Trademark Guidance](https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance)**
 
 If you remember nothing else:  
 **Posting on a platform is fine. Branding with a platform name is not.**
@@ -154,6 +154,9 @@ metadata.
 
 If a hashtag contains a third-party trademark, it should not be used.
 
+See:
+**[Naming and Trademark Guidance](https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance)**
+
 ---
 
 ## Platform Participation
@@ -172,14 +175,24 @@ However:
 - No language may imply endorsement, sponsorship, or official status
 - Platform logos, UI, or trade dress must not be used
 
+For naming, affiliation, and platform-reference rules, see:
+**[Naming and Trademark Guidance](https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance)**
+
 ---
 
 ## Applied Guidance
 
-The following example illustrates the difference between acceptable platform
-participation and prohibited branding signals.
+This section provides concrete, real-world examples to help contributors apply
+the rules consistently and avoid accidental trademark or policy violations.
 
-### Acceptable Example
+When in doubt, follow:
+**[Naming and Trademark Guidance](https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance)**
+
+---
+
+### Example 1: Platform Participation vs. Branding Signals
+
+#### Acceptable Example
 
 Posting WRDLNKDN content **in** a third-party group or channel is allowed.
 
@@ -193,7 +206,7 @@ For example:
 This is considered normal platform participation and does not imply affiliation,
 endorsement, or sponsorship.
 
-### Not Acceptable Example
+#### Not Acceptable Example
 
 Including hashtags, labels, or identifiers that incorporate a third-party
 platform name is **not permitted**, even if the surrounding copy is otherwise
@@ -208,6 +221,40 @@ Hashtags and metadata function as **branding and discovery mechanisms**.
 Including a third-party trademark in these contexts may imply association or
 affiliation and increases trademark risk.
 
+Governing rules:
+**[Naming and Trademark Guidance](https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance)**
+
+---
+
+### Example 2: Referencing WRDLNKDN in a Non-Promotional Post
+
+**Question:**  
+Is it acceptable to reference WRDLNKDN in a post where it is not the primary
+objective to promote it, while also using a hashtag such as `#weirdlinkedin`?
+
+**Answer:**  
+No.
+
+Even if WRDLNKDN is mentioned only briefly or incidentally, including a hashtag
+that contains a third-party trademark is **not permitted**.
+
+Hashtags are treated as public-facing identifiers and discovery signals. Using a
+hashtag such as `#weirdlinkedin` reintroduces the same trademark and implied
+affiliation risk, regardless of the post’s intent or primary focus.
+
+This applies even when:
+- WRDLNKDN is not the headline or call to action
+- The post is about values, culture, or adjacent topics
+- The reference to WRDLNKDN is minimal
+
+If a post references WRDLNKDN, it must **not** include any hashtag, label, or
+identifier containing a third-party platform name.
+
+Governing rules:
+**[Naming and Trademark Guidance](https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance)**
+
+---
+
 ### Guiding Distinction
 
 - Posting *on* a platform is acceptable
@@ -215,7 +262,7 @@ affiliation and increases trademark risk.
 
 WRDLNKDN must always be the primary and dominant identifier.
 
-For full naming, trademark, and non-affiliation rules, see:
+When uncertainty exists, follow:
 **[Naming and Trademark Guidance](https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance)**
 
 ---
@@ -255,7 +302,7 @@ Avoid:
 If you are unsure whether copy is appropriate:
 - Ask before publishing
 - Share a draft for review
-- Reference the Naming and Trademark Guidance
+- Reference **[Naming and Trademark Guidance](https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance)**
 
 Preventing confusion is always easier than correcting it later.
 
@@ -264,11 +311,11 @@ Preventing confusion is always easier than correcting it later.
 ## Relationship to Other Guidance
 
 This page works in conjunction with:
-- Naming and Trademark Guidance
+- **[Naming and Trademark Guidance](https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance)**
 - Structure and Governance
 - Contributor Onboarding
 
-If there is a conflict, the **Naming and Trademark Guidance** controls for naming,
+If there is a conflict, the **[Naming and Trademark Guidance](https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance)** controls for naming,
 trademark, and affiliation questions.
 
 ---
