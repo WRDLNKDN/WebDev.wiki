@@ -12,6 +12,14 @@ Its purpose is to ensure:
 These guidelines apply to **all public-facing copy**, regardless of where it is
 published.
 
+Legal notices, policies, and agreements governing WRDLNKDN are maintained
+separately and are published via the Legal index:
+
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
+
+This page governs **how content is written and presented**, not legal rights,
+obligations, or enforcement.
+
 This page is public by design.
 
 ---
@@ -190,71 +198,6 @@ When in doubt, follow:
 
 ---
 
-### Example 1: Platform Participation vs. Branding Signals
-
-#### Acceptable Example
-
-Posting WRDLNKDN content **in** a third-party group or channel is allowed.
-
-For example:
-- Posting a WRDLNKDN update in the *Fellowship of the Weird* group  
-  https://www.linkedin.com/groups/13192712/
-- Using WRDLNKDN as the project name
-- Framing the post around values, community, or contribution
-- Treating the platform as a distribution venue only
-
-This is considered normal platform participation and does not imply affiliation,
-endorsement, or sponsorship.
-
-#### Not Acceptable Example
-
-Including hashtags, labels, or identifiers that incorporate a third-party
-platform name is **not permitted**, even if the surrounding copy is otherwise
-compliant.
-
-For example:
-- Using hashtags such as `#weirdlinkedin`, `#weirdlinkedincommunity`, or similar
-- Using third-party platform names as discovery hooks
-- Embedding trademarked names in metadata, tags, or calls to action
-
-Hashtags and metadata function as **branding and discovery mechanisms**.
-Including a third-party trademark in these contexts may imply association or
-affiliation and increases trademark risk.
-
-Governing rules:
-**[Naming and Trademark Guidance](https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance)**
-
----
-
-### Example 2: Referencing WRDLNKDN in a Non-Promotional Post
-
-**Question:**  
-Is it acceptable to reference WRDLNKDN in a post where it is not the primary
-objective to promote it, while also using a hashtag such as `#weirdlinkedin`?
-
-**Answer:**  
-No.
-
-Even if WRDLNKDN is mentioned only briefly or incidentally, including a hashtag
-that contains a third-party trademark is **not permitted**.
-
-Hashtags are treated as public-facing identifiers and discovery signals. Using a
-hashtag such as `#weirdlinkedin` reintroduces the same trademark and implied
-affiliation risk, regardless of the post’s intent or primary focus.
-
-This applies even when:
-- WRDLNKDN is not the headline or call to action
-- The post is about values, culture, or adjacent topics
-- The reference to WRDLNKDN is minimal
-
-If a post references WRDLNKDN, it must **not** include any hashtag, label, or
-identifier containing a third-party platform name.
-
-Governing rules:
-**[Naming and Trademark Guidance](https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance)**
-
----
-
 ### Guiding Distinction
 
 - Posting *on* a platform is acceptable
@@ -315,8 +258,9 @@ This page works in conjunction with:
 - Structure and Governance
 - Contributor Onboarding
 
-If there is a conflict, the **[Naming and Trademark Guidance](https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance)** controls for naming,
-trademark, and affiliation questions.
+If there is a conflict:
+- Legal questions are governed by the **Legal index**
+- Naming, trademark, and affiliation questions are governed by **Naming and Trademark Guidance**
 
 ---
 
