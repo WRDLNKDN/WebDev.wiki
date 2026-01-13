@@ -1,13 +1,17 @@
 # Google Drive Structure and Usage
 
-This page defines how the WRDLNKDN Google Drive is organized and where files belong while they are actively being worked on.
+This page defines how the WRDLNKDN Google Drive is organized and where files
+belong while they are actively being worked on.
 
 If you are unsure where a file goes, start here.
+
+This page defines **operational organization**, not governance, legal authority,
+or publishing rules.
 
 For file lifecycle rules and GitHub publishing guidance, see:  
 https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
 
-For a complete index of project tools and links, see:  
+For a complete index of project tools and authoritative links, see:  
 https://github.com/WRDLNKDN/WebDev/wiki/Resources
 
 ---
@@ -16,7 +20,8 @@ https://github.com/WRDLNKDN/WebDev/wiki/Resources
 
 Google Drive is organized by **function**, not by file type or workflow stage.
 
-Files remain in Google Drive during Draft, Review, and Final.  
+Files remain in Google Drive during Draft, Review, and Final.
+
 Only explicitly approved files placed in **GitHub-Ready** are copied to GitHub.
 
 When in doubt, choose the folder based on **how the file is used**, not what it is.
@@ -36,11 +41,14 @@ WRDLNKDN/
 ├── Operations/  
 └── Finance/  
 
+The root contains **functional domains only**.  
+Active files and intake mechanisms do not live at the root.
+
 ---
 
 ## Marketing
 
-Used for all outward-facing materials and campaigns.
+Used for outward-facing materials, brand assets, and campaigns.
 
 Structure:
 
@@ -56,15 +64,16 @@ Marketing/
 │   ├── Review/  
 │   ├── Final/  
 │   ├── Colors-and-Typography/  
-│   └── Brand-Guidelines/  
+│   ├── Brand-Guidelines/  
+│   └── WRDLNKDN Slogans (file)  
 ├── GitHub-Ready/  
-└── WRDLNKDN Slogans/  
 
 Notes:
 
 - Social/Canva/ contains editable working files only  
 - Social/Exports/ contains rendered assets for review or use  
 - Branding assets move through Draft, Review, and Final  
+- WRDLNKDN Slogans is a **single canonical brand reference file**  
 - GitHub-Ready/ is an explicit intent gate for GitHub publication  
 - Files outside GitHub-Ready/ do **not** belong in GitHub  
 
@@ -83,26 +92,26 @@ Notes:
 
 - Working diagrams only  
 - Authoritative architecture decisions live in the wiki  
-- Google Drive is not the long-term system of record for architecture  
+- Google Drive is not the system of record for architecture  
 
 ---
 
 ## Operations
 
-Used for committee working materials and executed agreements.
+Used for governance execution, participation intake, and operational records.
 
 Structure:
 
 Operations/  
-└── Committees/  
-    ├── WebDev/  
-    ├── Steering/  
-    └── Contributor-Agreements/  
+├── Committees/  
+├── Stakeholder Signup (Form)  
+└── Stakeholders and Contributors (Sheet)  
 
 Notes:
 
-- Governance, decisions, and policies live in the wiki  
-- Drive holds drafts, working notes, and signed documents only  
+- Intake, participation, and governance records live here  
+- Policies, authority, and decisions are defined in the wiki  
+- Drive holds drafts, working notes, and executed records only  
 
 ---
 
