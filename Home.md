@@ -6,6 +6,9 @@ This wiki is the high-level context and orientation space for the
 It exists to explain the *why*, the *shape*, and the *intent* behind what we’re
 building, not to document day-to-day tasks.
 
+Operational rules, policies, and agreements are intentionally maintained
+elsewhere and linked from this wiki.
+
 ---
 
 ## TL;DR
@@ -15,6 +18,7 @@ This wiki explains **why WRDLNKDN exists**, **how it is structured**, and
 
 - New here? Start with the README.
 - Contributing? Read onboarding, governance, and naming guidance first.
+- Looking for rules, policies, or agreements? Follow the Legal links from Resources.
 - Spending money? Read reimbursement rules before you do.
 
 This wiki provides context and direction, not task-level instructions.
@@ -29,8 +33,8 @@ This wiki provides context and direction, not task-level instructions.
 
 - **Resources**  
   https://github.com/WRDLNKDN/WebDev/wiki/Resources  
-  The single index of official project locations (Google Drive, GitHub, Discord,
-  fundraising).
+  The single index of official WRDLNKDN project locations, including Google Drive,
+  GitHub, Discord, fundraising, and legal references.
 
 - **Contributor Onboarding**  
   https://github.com/WRDLNKDN/WebDev/wiki/Contributor-Onboarding  
@@ -38,8 +42,8 @@ This wiki provides context and direction, not task-level instructions.
 
 - **Naming and Trademark Guidance (IMPORTANT)**  
   https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance  
-  How the project name is used, spoken, and described publicly to avoid
-  trademark confusion or implied affiliation.
+  How the project name is used, spoken, and described publicly to avoid confusion,
+  misrepresentation, or implied affiliation.
 
 - **Structure and Governance**  
   https://github.com/WRDLNKDN/WebDev/wiki/Structure-and-Governance  
@@ -59,6 +63,7 @@ This wiki provides context and direction, not task-level instructions.
 - A task tracker
 - A process manual
 - A replacement for issues, pull requests, or code comments
+- A location for legal text or agreements
 
 ---
 
@@ -72,7 +77,27 @@ Before creating, moving, or publishing files, read:
 - **File Management and Asset Lifecycle**  
   https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
 
-These pages define where work lives and what constitutes an approved output.
+These pages define where work lives, how it moves, and what constitutes an
+approved output.
+
+---
+
+## ⚖️ Legal, Policies, and Agreements
+
+This wiki does **not** host legal notices, policies, or agreements.
+
+All authoritative legal content lives in a **separate repository and wiki** and
+is linked from the Resources page.
+
+If you are looking for:
+- Terms of Service
+- Privacy Policy
+- Community Guidelines
+- Contributor Agreement
+- Reimbursement Policy
+
+Start here:  
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
 ---
 
