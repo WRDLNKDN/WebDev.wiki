@@ -1,79 +1,182 @@
-# 👋 Welcome to the WRDLNKDN WebDev Wiki
+# Access and Visibility Model
 
-This wiki is the high-level orientation space for the **WRDLNKDN** project across
-the **WRDLNKDN GitHub repositories**.
+This page defines how access, visibility, and authority are structured across
+WRDLNKDN systems and platforms.
 
-It explains the *why*, the *shape*, and the *intent* behind what we’re building.
-It does **not** document day-to-day tasks.
+Its purpose is to clarify:
+- What is public vs restricted
+- Who can see or modify what
+- Which systems are sources of truth
+- How access is granted and revoked
 
----
-
-## TL;DR
-
-This wiki explains **why WRDLNKDN exists**, **how it is structured**, and  
-**how decisions are made**.
-
-- New here? Start with the README.
-- Contributing? Read onboarding, governance, and naming guidance first.
-- Spending money? Read reimbursement rules before you do.
-
-This wiki provides context and direction, not task-level instructions.
+This page describes **structure and intent**, not procedural steps.
 
 ---
 
-## 📚 Start Here
+## Guiding Principles
 
-- **Project README**  
-  https://github.com/WRDLNKDN/WebDev/blob/main/README.md  
-  What the project is and how to get started.
+WRDLNKDN follows these access principles:
 
-- **Resources**  
-  https://github.com/WRDLNKDN/WebDev/wiki/Resources  
-  Canonical links to official project locations (Google Drive, GitHub, Discord,
-  fundraising).
+- Default to transparency where safe and appropriate
+- Separate visibility from authority
+- Limit write access to protect integrity
+- Maintain clear sources of truth
+- Avoid duplicating records across systems
 
-- **Contributor Onboarding**  
-  https://github.com/WRDLNKDN/WebDev/wiki/Contributor-Onboarding  
-  When onboarding is required and how to complete it.
-
-- **Naming and Trademark Guidance (IMPORTANT)**  
-  https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance  
-  Required guidance on how the project name is used and described publicly.
-
-- **Structure and Governance**  
-  https://github.com/WRDLNKDN/WebDev/wiki/Structure-and-Governance  
-  How the project is structured legally and operationally, and how governance
-  works today.
+Not everyone needs access to everything.
 
 ---
 
-## 🧭 What This Wiki Is (and Isn’t)
+## Public vs Restricted Overview
 
-### This wiki **is**:
-- A home for high-level project context and intent
-- Where architectural overviews and design rationale live
-- Where we document *why* decisions were made
-
-### This wiki **isn’t**:
-- A task tracker
-- A process manual
-- A replacement for issues, pull requests, or code comments
-
----
-
-## 📁 Files, Assets, and Source of Truth
-
-Before creating, moving, or publishing files, read:
-
-- **Google Drive Structure and Usage**  
-  https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
-
-- **File Management and Asset Lifecycle**  
-  https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
-
-These pages define where work lives and what constitutes an approved output.
+| Area | Visibility | Write Access | Notes |
+|----|----|----|----|
+| Website (wrdlnkdn.com) | Public | Restricted | Public-facing information only |
+| GitHub repositories | Public | Restricted | Primary system of record |
+| GitHub wikis | Public | Restricted | Context, governance, documentation |
+| Legal and Agreements wiki | Public | Restricted | Authoritative legal notices |
+| Google Drive | Restricted | Restricted | Working files and records |
+| Discord | Restricted | Restricted | Coordination and discussion |
 
 ---
 
-This wiki is intentionally lightweight and evolving.  
-If something is unclear, ask early.
+## GitHub (Primary System of Record)
+
+GitHub is the authoritative system for:
+- Source code
+- Issues and planning
+- Governance documentation
+- Approved assets
+- Public-facing documentation
+
+### Visibility
+- Repositories and wikis are public by default
+- Issues and discussions are publicly visible unless otherwise noted
+
+### Write Access
+- Limited to approved contributors
+- Governed by repository permissions
+- Pull requests are required for changes to protected branches
+
+---
+
+## GitHub Projects
+
+GitHub Projects are used for planning and workflow visibility.
+
+### Visibility
+- Publicly visible to support transparency
+
+### Write Access
+- Limited to contributors with project permissions
+- Status changes may be automated via workflows
+
+---
+
+## Legal, Policies, and Agreements
+
+All legal notices, agreements, and policies live in a **separate repository and
+wiki**.
+
+### Visibility
+- Publicly accessible
+- No authentication required
+
+### Write Access
+- Restricted to project operator
+- Changes are intentional and versioned
+
+Canonical entry point:  
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
+
+---
+
+## Google Drive (Working Materials)
+
+Google Drive is used for:
+- Draft assets
+- Working documents
+- Committee materials
+- Receipts and records
+- Signed agreements
+
+### Visibility
+- Restricted by invitation
+- Not publicly indexed
+
+### Write Access
+- Granted based on role and need
+- Temporary access may be used for specific tasks
+
+Google Drive is **not** a publishing surface.
+
+---
+
+## Discord (Coordination)
+
+Discord is used for:
+- Discussion
+- Questions
+- Informal coordination
+
+### Visibility
+- Invite-only
+- Content is not considered authoritative
+
+### Write Access
+- Governed by Discord roles
+- Moderation applied as needed
+
+Discord is **not** a system of record.
+
+---
+
+## Website (wrdlnkdn.com)
+
+The website serves as the public-facing entry point.
+
+### Visibility
+- Fully public
+
+### Write Access
+- Restricted to authorized maintainers
+- Content reflects approved and published material only
+
+The website links to authoritative sources but does not replace them.
+
+---
+
+## Access Requests and Changes
+
+Access is granted intentionally and may be:
+- Role-based
+- Time-limited
+- Revoked when no longer required
+
+Requests for access should be made through established project channels.
+
+---
+
+## What This Page Is Not
+
+This page does not:
+- Grant access
+- Describe onboarding steps
+- Override repository permissions
+- Replace contributor agreements
+- Document enforcement procedures
+
+Those topics are defined elsewhere and linked from Resources.
+
+---
+
+## Why This Page Exists
+
+This model exists to:
+- Reduce confusion
+- Prevent accidental exposure
+- Protect project integrity
+- Set clear expectations
+- Scale participation safely
+
+As WRDLNKDN evolves, this model may be updated to reflect new systems or needs.
