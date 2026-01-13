@@ -1,13 +1,18 @@
 # File Management and Asset Lifecycle
 
-This page defines how files move from creation to publication across **Google Drive** and **GitHub**.
+This page defines how files move from creation to publication across
+**Google Drive** and **GitHub** within WRDLNKDN.
 
-Its purpose is to keep collaboration simple, repositories clean, and the **source of truth clear**.
+Its purpose is to keep collaboration simple, repositories clean, and the
+**source of truth clear**.
+
+This page defines an **operational model**, not legal requirements or governance
+authority.
 
 For Drive organization rules, see:  
 https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
 
-For all official project links, see:  
+For all official project links and systems of record, see:  
 https://github.com/WRDLNKDN/WebDev/wiki/Resources
 
 ---
@@ -45,6 +50,8 @@ https://github.com/WRDLNKDN/WebDev/wiki/Resources
 
 ## GitHub Intent Gate
 
+GitHub is a **publication surface**, not a working environment.
+
 Only files that meet **all** of the following criteria may be copied to GitHub:
 
 - Marked Final and approved in Google Drive  
@@ -54,8 +61,10 @@ Only files that meet **all** of the following criteria may be copied to GitHub:
 Marketing/  
 └── GitHub-Ready/
 
-GitHub repository:  
+Primary repository:  
 https://github.com/WRDLNKDN/WebDev
+
+Files copied to GitHub must be traceable back to an approved Drive source.
 
 ---
 
@@ -67,17 +76,21 @@ https://github.com/WRDLNKDN/WebDev
 - Experimental designs  
 - Working diagrams  
 
+GitHub should never be used as a substitute for Drive.
+
 ---
 
 ## Communication and Access Notes
 
-Some collaboration links, including **Discord invite links**, are time-limited and may expire.
+Some collaboration links, including **Discord invite links**, are time-limited
+and may expire.
 
-If you need access to the WRDLNKDN Discord and an invite link is unavailable or no longer valid, request an invite by emailing:
+If you need access to the WRDLNKDN Discord and an invite link is unavailable or
+no longer valid, request an invite by emailing:
 
 **wrdlnkdn@gmail.com**
 
-Access will be provided manually to ensure continuity and prevent broken links.
+Access is granted manually to ensure continuity and prevent broken links.
 
 ---
 
@@ -87,7 +100,8 @@ Google Drive is where work happens.
 
 GitHub is where approved outputs are published.
 
-If a file cannot be traced back to an approved source in Drive, it does not belong in GitHub.
+If a file cannot be traced back to an approved source in Drive, it does not
+belong in GitHub.
 
 ---
 
