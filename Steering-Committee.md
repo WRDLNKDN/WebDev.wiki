@@ -8,6 +8,14 @@ guardrails** without slowing execution.
 
 It does **not** manage day-to-day work.
 
+Legal authority, policies, and agreements governing WRDLNKDN are maintained
+separately and are published via the Legal index:
+
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
+
+This page describes **governance intent and operating norms**, not legal rights
+or obligations.
+
 ---
 
 ## TL;DR
@@ -45,6 +53,9 @@ The Steering Committee may:
 - Approve reimbursement categories or exceptions  
 - Establish or amend governance rules  
 - Delegate authority to working groups or committees  
+
+All Steering decisions must operate within the constraints of published legal
+notices, policies, and agreements.
 
 Decisions with lasting impact should be documented in the wiki or a linked
 GitHub issue.
