@@ -3,10 +3,15 @@
 This page explains **how to submit a reimbursement request** for WRDLNKDN and
 where required documentation must be stored.
 
-This page is procedural only.
+This page is **procedural only**.
 
-Eligibility, authority, and rules are defined by the **WRDLNKDN Expense
-Reimbursement Policy**.
+Legal authority, eligibility, and reimbursement rules are defined by the
+WRDLNKDN Expense Reimbursement Policy and the broader Legal framework.
+
+Legal notices, policies, and agreements governing WRDLNKDN are published via the
+Legal index:
+
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
 ---
 
@@ -16,7 +21,7 @@ The authoritative Expense Reimbursement Policy lives here:
 
 https://github.com/WRDLNKDN/Agreements/wiki/Reimbursement-Policy
 
-If there is a conflict between this page and the policy, the policy controls.
+If there is a conflict between this page and the policy, **the policy controls**.
 
 ---
 
