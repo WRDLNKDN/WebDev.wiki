@@ -13,7 +13,7 @@ Rules, structure, governance, and workflows are documented elsewhere and are
 
 - Google Drive is where working files and records live  
 - GitHub is where code, planning, documentation, and approved assets live  
-- Agreements and policies live in a dedicated repository and wiki  
+- Legal notices, agreements, and policies live in a dedicated repository and wiki  
 - Discord is where coordination and discussion happen  
 - Publishing, naming, and onboarding rules are linked from here  
 - Fundraising methods may vary and are linked here  
@@ -66,10 +66,13 @@ GitHub contains:
 
 ---
 
-## Agreements and Policies
+## Legal, Agreements, and Policies
 
-Authoritative contributor agreements and policies live in a **separate repository
-and wiki**.
+All WRDLNKDN legal notices, agreements, and policies are maintained in a **separate
+repository and wiki** to ensure clarity, version history, and public accessibility.
+
+**Legal index (canonical entry point):**  
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
 Agreements repository:  
 https://github.com/WRDLNKDN/Agreements
@@ -77,12 +80,15 @@ https://github.com/WRDLNKDN/Agreements
 Agreements wiki (source of truth):  
 https://github.com/WRDLNKDN/Agreements/wiki
 
-Includes:
+Includes, but is not limited to:
 
+- Terms of Service (Public Notice)  
+- Privacy Policy (Public Notice)  
+- Community Guidelines  
 - Contributor Agreement  
 - Expense Reimbursement Policy  
 
-These documents apply wherever WRDLNKDN work occurs.
+These documents apply wherever WRDLNKDN work or representation occurs.
 
 ---
 
@@ -131,10 +137,9 @@ Fundraising may occur through one or more platforms depending on the campaign.
 
 Current and historical fundraising links will be listed here while active.
 
-Example (not exclusive):  
-https://www.gofundme.com/f/support-the-future-of-weirdlinkedin
+Direct from website:  
+https://wrdlnkdn.com
 
-Direct from website: https://weirdlinked.in
 ---
 
 ## Canonical Rule
