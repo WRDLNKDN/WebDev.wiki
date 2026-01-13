@@ -5,6 +5,14 @@ today, and how both may evolve over time.
 
 The goal is transparency without unnecessary complexity.
 
+Legal authority, policies, and agreements governing WRDLNKDN are maintained
+separately and are published via the Legal index:
+
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
+
+This page describes **organizational structure and governance intent**, not
+legal rights or obligations.
+
 ---
 
 ## TL;DR
@@ -114,7 +122,7 @@ only.
 
 As WRDLNKDN grows, the operator may evaluate registering trademarks at the state
 or federal level to protect the project and its community. Any such action will
-be documented and communicated clearly.
+be documented and communicated transparently via the Legal index.
 
 Guidance on project naming, pronunciation, and brand usage is maintained
 separately to reduce trademark risk and avoid confusion.
@@ -136,15 +144,11 @@ This means:
   worldwide license to use, modify, display, distribute, and maintain their
   contributions for project purposes  
 
-These terms are defined in the **WRDLNKDN Contributor Agreement**.
+These terms are defined in the **WRDLNKDN Contributor Agreement**, which is
+published via the Legal index.
 
 Contributor rights and expectations are preserved while enabling collaboration
 and continuity.
-
-Authoritative agreement text lives in the Agreements wiki:
-
-- **WRDLNKDN Agreements Wiki**  
-  https://github.com/WRDLNKDN/Agreements/wiki
 
 ---
 
@@ -169,7 +173,7 @@ No governance changes occur silently.
 ## Why Signed Agreements Are Not Public
 
 WRDLNKDN publishes the full text and version history of all agreements and
-policies for transparency.
+policies for transparency via the Legal index.
 
 Signed agreements are **not stored in GitHub** because they contain personal
 information such as names, email addresses, and signatures. GitHub repositories
@@ -187,5 +191,5 @@ or shared publicly**.
 - **[Steering Committee](Steering-Committee)**  
 - **[Contributor Onboarding](Contributor-Onboarding)**  
 - **[Reimbursement Request](Reimbursement-Request)**  
-- **WRDLNKDN Agreements Wiki**  
-  https://github.com/WRDLNKDN/Agreements/wiki
+- **Legal index**  
+  https://github.com/WRDLNKDN/Agreements/wiki/Legal
