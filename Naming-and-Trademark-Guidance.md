@@ -10,8 +10,8 @@ marketing, comparison, or endorsement.
 
 This page focuses on **naming and trademark intent only**.
 
-Rules governing public copy, publications, tone, attribution, and use of visual
-assets are defined separately and are linked below.
+Legal notices, policies, and agreements governing WRDLNKDN are maintained
+separately and are linked from the Resources page and the Legal index.
 
 This page is public by design.
 
@@ -19,7 +19,7 @@ This page is public by design.
 
 ## TL;DR
 
-- WRDLNKDN is the sole official name of the project  
+- **WRDLNKDN** is the sole official name of the project  
 - Do not imply endorsement, partnership, or affiliation  
 - Do not publish content under the WRDLNKDN name without approval  
 - Avoid comparative or derivative framing tied to named platforms  
@@ -53,7 +53,7 @@ the public, and to align with third-party brand and trademark guidelines.
 If you are publishing, sharing, or distributing content that references
 WRDLNKDN, you **must** also follow the rules defined here:
 
-Publications and Copy Guidelines  
+**Publications and Copy Guidelines**  
 https://github.com/WRDLNKDN/WebDev/wiki/Publications-and-Copy-Guidelines
 
 That page governs:
@@ -180,13 +180,13 @@ legitimacy signals.
 ## Trademark Status (Current)
 
 At this time:
-- WRDLNKDN is not registered as a trademark at the state or federal level
+- **WRDLNKDN is not registered as a trademark** at the state or federal level
 
 The project name and identifiers are used under common-law principles.
 
 As the project evolves, the operator may evaluate trademark registration to
 further protect the project and its community. Any change in trademark status
-will be documented and communicated transparently.
+will be documented and communicated transparently via the Legal index.
 
 ---
 
