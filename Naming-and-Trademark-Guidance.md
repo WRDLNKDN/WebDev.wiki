@@ -11,7 +11,9 @@ marketing, comparison, or endorsement.
 This page focuses on **naming and trademark intent only**.
 
 Legal notices, policies, and agreements governing WRDLNKDN are maintained
-separately and are linked from the Resources page and the Legal index.
+separately and are published via the Legal index:
+
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
 This page is public by design.
 
