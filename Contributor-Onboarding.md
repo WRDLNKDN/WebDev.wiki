@@ -6,10 +6,11 @@ contributions and access work** within WRDLNKDN.
 Community onboarding, GitHub access, and visibility are related but separate
 concepts. Most contributors will interact with one without needing the others.
 
-This page exists to reduce confusion and set clear expectations up front.
+This page sets clear expectations around **authority, responsibility, and
+representation**.
 
-Authoritative legal notices, policies, and agreements governing WRDLNKDN are
-published via the Legal index:
+Authoritative agreements and policies governing WRDLNKDN are published via the
+Legal index:
 
 https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
@@ -19,17 +20,17 @@ https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
 There are two distinct concepts covered here:
 
-1. Community onboarding (governance, responsibility, and authority)  
-2. GitHub contributions and repository access (technical permissions)  
+1. Community onboarding governs **people, responsibility, and authority**  
+2. GitHub access governs **technical permissions only**  
 
-They are not the same and should not be conflated.
+They are related, but not interchangeable.
 
 ---
 
 ## Community Onboarding Rules
 
-Community onboarding is about **governance, expectations, responsibility, and
-representation**.
+Community onboarding establishes **governance, expectations, and delegated
+authority**.
 
 Onboarding is required before someone:
 
@@ -46,16 +47,15 @@ Until onboarding is complete, contributors **must not**:
 - Publish content under the WRDLNKDN name  
 - Take ownership of long running initiatives  
 
-Onboarding includes acceptance of the **Contributor Agreement**, which defines
+Onboarding requires acceptance of the **Contributor Agreement**, which defines
 legal obligations, protections, and expectations for contributors.
 
-Authoritative contributor agreements are published via the Legal index:
+The authoritative Contributor Agreement is published in the Legal index:
 
 https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
-Any contributor who may incur expenses **must comply with the Expense
-Reimbursement Policy**, which defines eligibility, approval requirements, and
-submission rules:
+Any contributor who may incur expenses **must also comply with the Expense
+Reimbursement Policy**, which defines eligibility and approval requirements:
 
 https://github.com/WRDLNKDN/Agreements/wiki/Reimbursement-Policy
 
@@ -67,21 +67,20 @@ Casual participation does **not** require onboarding.
 Ideas, feedback, discussion, exploration, and pull requests are always welcome
 without onboarding.
 
-Onboarding protects both contributors and the project by making roles,
-boundaries, and authority explicit.
+Onboarding protects contributors and the project by making authority and
+responsibility explicit.
 
 ---
 
 ## GitHub Contributions and Repository Access
 
-GitHub access is about **technical permissions**, not status, authority, or
-governance role.
+GitHub access is about **technical capability**, not governance or authority.
 
 ### Pull Requests and Issues (No Seat Required)
 
-You do **not** need onboarding or a GitHub seat to contribute code or ideas.
+You do **not** need onboarding or a GitHub seat to contribute.
 
-Anyone can:
+Anyone may:
 
 - Fork repositories  
 - Submit pull requests  
@@ -89,23 +88,23 @@ Anyone can:
 - Comment on discussions  
 - Participate in reviews and planning  
 
-This follows standard open source contribution practices and is encouraged.
+This follows standard open source practices and is encouraged.
 
 ---
 
 ### Official GitHub Seats (Limited and Intentional)
 
-An official GitHub seat is required only when someone needs **direct write or
-administrative access**.
+An official GitHub seat is required only for **direct write or administrative
+access**.
 
 Seats may be granted when a contributor:
 
-- Maintains or owns a core repository or system  
-- Requires ongoing direct write access for execution  
+- Maintains a core repository or system  
+- Requires ongoing write access for execution  
 - Performs operational or administrative tasks  
 - Needs elevated permissions for automation or tooling  
 
-Most contributors will never need a GitHub seat, and that is expected.
+Most contributors will never need a GitHub seat.
 
 GitHub seats:
 
@@ -113,25 +112,23 @@ GitHub seats:
 - Are requested, reviewed, and approved  
 - May be scoped, temporary, or revoked  
 - Do not grant governance authority  
-- Do not replace or override onboarding requirements  
+- Do not replace onboarding requirements  
 
-Having a GitHub seat does not imply ownership, leadership, or public
-representation rights.
+A GitHub seat does not imply ownership, leadership, or public representation
+rights.
 
 ---
 
-## Relationship to Access and Legal Models
+## Relationship to Legal and Policy Frameworks
 
-Contributor onboarding aligns with the broader **Access and Visibility Model**
-and the **Legal and Agreements framework**.
+Contributor onboarding aligns with the WRDLNKDN **legal and governance
+framework**.
 
-- Access models define who can see or modify systems  
 - Onboarding defines responsibility and authority  
-- Financial activity is governed by the Expense Reimbursement Policy  
 - Legal obligations are defined by accepted agreements  
+- Financial activity is governed by the Expense Reimbursement Policy  
 
-Authoritative legal notices, policies, and agreements are maintained in the
-Legal index:
+The Legal index is the authoritative source for all agreements and policies:
 
 https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
@@ -139,7 +136,8 @@ https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
 ## Key Takeaways
 
-- Community onboarding governs **people, responsibility, and representation**  
+- Onboarding governs **authority and responsibility**  
 - GitHub access governs **technical permissions only**  
-- You can submit pull requests without onboarding and without a GitHub seat  
-- You cannot represent the project, spend money, or take responsibility without onboarding  
+- You may contribute code without onboarding  
+- You may not represent the project, incur expenses, or act with authority
+  without onboarding  
