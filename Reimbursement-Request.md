@@ -1,108 +1,61 @@
-# 💸 Reimbursement Request
+# 💸 Reimbursement Request (Procedure)
 
 This page explains **how to submit a reimbursement request** for WRDLNKDN and
 where required documentation must be stored.
 
 This page is **procedural only**.
 
-Legal authority, eligibility, and reimbursement rules are defined by the
-WRDLNKDN Expense Reimbursement Policy and the broader legal framework.
+Eligibility rules, approval authority, reimbursement conditions, and dispute
+resolution are defined by the **Expense Reimbursement Policy**.
 
-Legal notices, policies, and agreements governing WRDLNKDN are published via the
-Legal index:
-
-https://github.com/WRDLNKDN/Agreements/wiki/Legal
+If there is any conflict between this page and the policy, **the policy
+controls**.
 
 ---
 
-## Source of Truth
+## Authoritative Policy and Legal References
 
-The authoritative Expense Reimbursement Policy lives here:
-
+**Expense Reimbursement Policy (Authoritative):**  
 https://github.com/WRDLNKDN/Agreements/wiki/Reimbursement-Policy
 
-If there is a conflict between this page and the policy, **the policy controls**.
+All legal notices, agreements, and governance documents for WRDLNKDN are
+published via the Legal index:
+
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
 ---
 
 ## Relationship to Contributor Onboarding and Agreements
 
-Reimbursement eligibility is tied to **Contributor Onboarding status** and
-acceptance of the **Contributor Agreement**.
+Reimbursement is permitted **only after**:
 
-Only contributors who have:
-- Completed community onboarding, and
-- Accepted the Contributor Agreement
+- Community onboarding is complete, and
+- The Contributor Agreement has been accepted
 
-may incur expenses or request reimbursement on behalf of WRDLNKDN.
-
-Contributor onboarding defines authority and responsibility.  
+Contributor onboarding defines responsibility and authority.  
 The Contributor Agreement defines legal obligations and protections.  
-The Expense Reimbursement Policy defines financial eligibility and process.
+The Expense Reimbursement Policy defines reimbursement eligibility and rules.
+
+If onboarding has not been completed or the Contributor Agreement has not been
+accepted, expenses must **not** be incurred and will not be reimbursed.
 
 Contributor onboarding requirements are documented here:
 
 https://github.com/WRDLNKDN/WebDev/wiki/Contributor-Onboarding
 
-Authoritative legal notices, policies, and agreements are published via the
-Legal index:
-
-https://github.com/WRDLNKDN/Agreements/wiki/Legal
-
-If onboarding has not been completed or the Contributor Agreement has not been
-accepted, expenses must **not** be incurred and will not be reimbursed.
-
 ---
 
 ## TL;DR
 
-- Reimbursement is **not automatic**
-- Acceptance of the **Contributor Agreement is required**
-- Community onboarding is required before incurring expenses
+- This page explains **how** to submit a request, not **whether** it qualifies
+- Acceptance of the Contributor Agreement is required
 - Expenses must be approved **before** they are incurred
-- The expense must support **WRDLNKDN activity at least 50% of the time**
 - Receipts must be uploaded to the designated Google Drive folder
-- Requests are submitted by **email with a direct Google Drive receipt link**
+- Requests are submitted via **email or Discord**, not GitHub
 - Requests are reviewed **during the last week of each month**
 - The reimbursement tracking spreadsheet must be updated
 
-No receipt link, no onboarding, or no Contributor Agreement means no
-reimbursement.
-
----
-
-## Eligibility (Summary)
-
-Reimbursement may be requested only by contributors who:
-
-- Have accepted the **Contributor Agreement**
-- Have completed community onboarding
-- Incur expenses explicitly related to approved WRDLNKDN work
-- Receive approval prior to payment
-- Use the tool, service, or resource **primarily for WRDLNKDN work**
-
-**Primary use requirement:**  
-The tool or service must be used for WRDLNKDN activity **at least 50% of the
-time**.  
-General purpose subscriptions or tools used only occasionally for WRDLNKDN do
-not qualify.
-
-Full eligibility rules are defined in the Expense Reimbursement Policy.
-
----
-
-## Approved Expense Types (Examples)
-
-Examples may include:
-
-- Software or tooling required for approved project work and primarily used for
-  WRDLNKDN
-- Domain or hosting costs approved in advance
-- Materials or services explicitly authorized by the Steering Committee or
-  WebDev leads
-
-If an expense is not explicitly approved in advance, assume it is **not
-reimbursable**.
+No receipt link, no onboarding, or no accepted agreement means no reimbursement.
 
 ---
 
@@ -124,8 +77,8 @@ Rules:
 - Digital receipts or screenshots are acceptable if legible
 - Ensure the file is accessible via link
 
-Detailed metadata (date, amount, vendor, approver) is tracked in the
-reimbursement spreadsheet rather than enforced through filename structure.
+Expense metadata such as date, amount, vendor, and approval status is tracked
+in the reimbursement spreadsheet, not enforced through file naming.
 
 ---
 
@@ -134,10 +87,11 @@ reimbursement spreadsheet rather than enforced through filename structure.
 Each reimbursement request **must** be recorded in the reimbursement tracking
 spreadsheet.
 
-The spreadsheet is the authoritative record for:
+The spreadsheet is the operational system of record for:
+
 - Expense details
-- Approval status
-- Payment tracking
+- Approval confirmation
+- Processing and payment status
 
 Failure to update the spreadsheet may delay or block reimbursement.
 
@@ -145,30 +99,40 @@ Failure to update the spreadsheet may delay or block reimbursement.
 
 ## How to Submit a Reimbursement Request
 
+Reimbursement requests are **not handled through GitHub**.
+
 Once the expense is approved, the receipt is uploaded, the spreadsheet is
-updated, and onboarding requirements are met:
+updated, and onboarding requirements are met, submit the request using **one
+of the following methods**.
 
-1. Confirm you have completed community onboarding and accepted the
-   Contributor Agreement
-2. Copy the direct Google Drive link to the receipt file
-3. Send an email to **wrdlnkdn@gmail.com**
-4. Include:
-   - Your name
-   - Brief description of the expense
-   - Approval reference (issue, Discord thread, or approver)
-   - Confirmation that the tool or service is used **at least 50%** for
-     WRDLNKDN
-   - Direct link to the receipt file
+### Option 1: Email
 
-Requests without onboarding, an accepted Contributor Agreement, a valid receipt
-link, or a spreadsheet entry will not be processed.
+Send an email to **wrdlnkdn@gmail.com** including:
+
+- Your name
+- Brief description of the expense
+- Confirmation that approval was obtained prior to purchase
+- Direct Google Drive link to the receipt file
+
+### Option 2: Discord Treasury Channel
+
+Send a message in the **Discord Treasury** channel including the same
+information:
+
+- Your name
+- Brief description of the expense
+- Confirmation that approval was obtained prior to purchase
+- Direct Google Drive receipt link
+
+GitHub issues, pull requests, comments, or discussions are **not** a submission
+path for reimbursement requests.
 
 ---
 
-## Processing Notes
+## Review and Processing
 
 - Reimbursement requests are reviewed **during the last week of each month**
-- Reimbursements are processed by the operator
+- Requests are processed by the operator
 - Timing may vary based on volume and availability
 - Submission does not guarantee reimbursement
 
@@ -176,9 +140,9 @@ link, or a spreadsheet entry will not be processed.
 
 ## Questions
 
-If you are unsure whether an expense is reimbursable:
+If you are unsure whether an expense is eligible:
 
 - Ask **before** spending money
-- Clarify in Discord or via GitHub issue
+- Clarify via email or in the Discord Treasury channel
 
-Clear approval first avoids awkward cleanup later.
+Clear approval first avoids cleanup later.
