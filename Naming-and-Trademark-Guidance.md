@@ -114,11 +114,19 @@ avoided in public-facing contexts, particularly on those platforms themselves.
 WRDLNKDN is **not affiliated with, endorsed by, sponsored by, or connected to**
 any commercial professional networking platform or its operators.
 
-Where reference is necessary for clarity, the following disclaimer may be used
+Where reference is necessary for clarity, the following footer disclaimer may be used
 when appropriate:
+----------------
+© WRDLNKDN. All rights reserved.
 
-> WRDLNKDN is an independent project and is not affiliated with LinkedIn® or
-> Microsoft.
+WRDLNKDN is an independent, community led initiative exploring new approaches to professional connection, collaboration, and digital identity. It is not affiliated with, endorsed by, or sponsored by LinkedIn® or its parent companies.
+
+LinkedIn® is a registered trademark of LinkedIn Corporation. All related trademarks and copyrights © remain the property of their respective owners.
+
+-----------------
+Legal notices and disclosures for WRDLNKDN can be found here:
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
+
 
 Any reference to LinkedIn® is nominative and descriptive only and is not used as
 a branding element.
