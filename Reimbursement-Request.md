@@ -25,6 +25,25 @@ If there is a conflict between this page and the policy, **the policy controls**
 
 ---
 
+## Relationship to Contributor Onboarding
+
+Reimbursement eligibility is tied to **Contributor Onboarding status**.
+
+Only contributors who have completed community onboarding may incur expenses
+or request reimbursement on behalf of WRDLNKDN.
+
+Contributor onboarding defines authority and responsibility.  
+The Expense Reimbursement Policy defines financial eligibility and process.
+
+Contributor onboarding requirements are documented here:
+
+https://github.com/WRDLNKDN/WebDev/wiki/Contributor-Onboarding
+
+If onboarding has not been completed, expenses must **not** be incurred and
+will not be reimbursed.
+
+---
+
 ## TL;DR
 
 - Reimbursement is **not automatic**
@@ -45,6 +64,7 @@ No receipt link from the correct folder means no reimbursement.
 Reimbursement may be requested only by contributors who:
 
 - Have accepted the Contributor Agreement
+- Have completed community onboarding
 - Incur expenses explicitly related to approved WRDLNKDN work
 - Receive approval prior to payment
 - Use the tool, service, or resource **primarily for WRDLNKDN work**
