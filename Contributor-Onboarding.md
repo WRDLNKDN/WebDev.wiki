@@ -41,6 +41,12 @@ Until onboarding is complete, contributors **must not**:
 - Publish content under the WRDLNKDN name  
 - Take ownership of long-running initiatives  
 
+Any contributor who may incur expenses **must comply with the Expense
+Reimbursement Policy**, which defines eligibility, approval requirements, and
+submission rules:
+
+https://github.com/WRDLNKDN/Agreements/wiki/Reimbursement-Policy
+
 Casual participation does **not** require onboarding.
 
 Ideas, feedback, discussion, exploration, and pull requests are always welcome
@@ -106,10 +112,11 @@ and the **Legal and Agreements framework**.
 
 - Access models define who can see or modify systems  
 - Onboarding defines responsibility and authority  
+- Financial activity is governed by the Expense Reimbursement Policy  
 - Legal agreements apply when explicitly invoked  
 
 Authoritative legal notices and agreements are maintained separately and are
-linked from the Resources page.
+linked from the Legal index.
 
 ---
 
