@@ -25,29 +25,40 @@ If there is a conflict between this page and the policy, **the policy controls**
 
 ---
 
-## Relationship to Contributor Onboarding
+## Relationship to Contributor Onboarding and Agreements
 
-Reimbursement eligibility is tied to **Contributor Onboarding status**.
+Reimbursement eligibility is tied to **Contributor Onboarding status** and
+acceptance of the **Contributor Agreement**.
 
-Only contributors who have completed community onboarding may incur expenses
-or request reimbursement on behalf of WRDLNKDN.
+Only contributors who have:
+- Completed community onboarding, and
+- Accepted the Contributor Agreement
+
+may incur expenses or request reimbursement on behalf of WRDLNKDN.
 
 Contributor onboarding defines authority and responsibility.  
+The Contributor Agreement defines legal obligations and protections.  
 The Expense Reimbursement Policy defines financial eligibility and process.
 
 Contributor onboarding requirements are documented here:
 
 https://github.com/WRDLNKDN/WebDev/wiki/Contributor-Onboarding
 
-If onboarding has not been completed, expenses must **not** be incurred and
-will not be reimbursed.
+Authoritative legal notices, policies, and agreements are published via the
+Legal index:
+
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
+
+If onboarding has not been completed or the Contributor Agreement has not been
+accepted, expenses must **not** be incurred and will not be reimbursed.
 
 ---
 
 ## TL;DR
 
 - Reimbursement is **not automatic**
-- Acceptance of the Contributor Agreement is required
+- Acceptance of the **Contributor Agreement is required**
+- Community onboarding is required before incurring expenses
 - Expenses must be approved **before** they are incurred
 - The expense must support **WRDLNKDN activity at least 50% of the time**
 - Receipts must be uploaded to the designated Google Drive folder
@@ -55,7 +66,8 @@ will not be reimbursed.
 - Requests are reviewed **during the last week of each month**
 - The reimbursement tracking spreadsheet must be updated
 
-No receipt link from the correct folder means no reimbursement.
+No receipt link, no onboarding, or no Contributor Agreement means no
+reimbursement.
 
 ---
 
@@ -63,15 +75,16 @@ No receipt link from the correct folder means no reimbursement.
 
 Reimbursement may be requested only by contributors who:
 
-- Have accepted the Contributor Agreement
+- Have accepted the **Contributor Agreement**
 - Have completed community onboarding
 - Incur expenses explicitly related to approved WRDLNKDN work
 - Receive approval prior to payment
 - Use the tool, service, or resource **primarily for WRDLNKDN work**
 
 **Primary use requirement:**  
-The tool or service must be used for WRDLNKDN activity **at least 50% of the time**.  
-General-purpose subscriptions or tools used only occasionally for WRDLNKDN do
+The tool or service must be used for WRDLNKDN activity **at least 50% of the
+time**.  
+General purpose subscriptions or tools used only occasionally for WRDLNKDN do
 not qualify.
 
 Full eligibility rules are defined in the Expense Reimbursement Policy.
@@ -82,7 +95,8 @@ Full eligibility rules are defined in the Expense Reimbursement Policy.
 
 Examples may include:
 
-- Software or tooling required for approved project work and primarily used for WRDLNKDN
+- Software or tooling required for approved project work and primarily used for
+  WRDLNKDN
 - Domain or hosting costs approved in advance
 - Materials or services explicitly authorized by the Steering Committee or
   WebDev leads
@@ -98,17 +112,15 @@ All receipts **must** be uploaded to the official Receipts folder in Google
 Drive.
 
 **Receipts Root Folder:**  
-https://drive.google.com/drive/folders/19BiDS0leiFS6Au8MrsKhWkeCkZCbXdIt
-
-For contributors copying or moving files, use this direct Drive link to ensure
-you are placing receipts in the correct folder:
-
 https://drive.google.com/drive/folders/19BiDS0leiFS6Au8MrsKhWkeCkZCbXdIt?usp=drive_link
+
+Use this link when uploading, copying, or moving files to ensure receipts are
+placed in the correct folder.
 
 Rules:
 
 - Upload receipts **directly into this folder** (no subfolders)
-- Files must have a clear, human-readable name that reflects the expense
+- Files must have a clear, human readable name that reflects the expense
 - Digital receipts or screenshots are acceptable if legible
 - Ensure the file is accessible via link
 
@@ -133,20 +145,23 @@ Failure to update the spreadsheet may delay or block reimbursement.
 
 ## How to Submit a Reimbursement Request
 
-Once the expense is approved, the receipt is uploaded, and the spreadsheet is
-updated:
+Once the expense is approved, the receipt is uploaded, the spreadsheet is
+updated, and onboarding requirements are met:
 
-1. Copy the direct Google Drive link to the receipt file
-2. Send an email to **wrdlnkdn@gmail.com**
-3. Include:
+1. Confirm you have completed community onboarding and accepted the
+   Contributor Agreement
+2. Copy the direct Google Drive link to the receipt file
+3. Send an email to **wrdlnkdn@gmail.com**
+4. Include:
    - Your name
    - Brief description of the expense
    - Approval reference (issue, Discord thread, or approver)
-   - Confirmation that the tool or service is used **at least 50%** for WRDLNKDN
+   - Confirmation that the tool or service is used **at least 50%** for
+     WRDLNKDN
    - Direct link to the receipt file
 
-Requests without a valid receipt link or spreadsheet entry will not be
-processed.
+Requests without onboarding, an accepted Contributor Agreement, a valid receipt
+link, or a spreadsheet entry will not be processed.
 
 ---
 
