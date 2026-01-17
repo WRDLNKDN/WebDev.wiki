@@ -100,6 +100,11 @@ Drive.
 **Receipts Root Folder:**  
 https://drive.google.com/drive/folders/19BiDS0leiFS6Au8MrsKhWkeCkZCbXdIt
 
+For contributors copying or moving files, use this direct Drive link to ensure
+you are placing receipts in the correct folder:
+
+https://drive.google.com/drive/folders/19BiDS0leiFS6Au8MrsKhWkeCkZCbXdIt?usp=drive_link
+
 Rules:
 
 - Upload receipts **directly into this folder** (no subfolders)
