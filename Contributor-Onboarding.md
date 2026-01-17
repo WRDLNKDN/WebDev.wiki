@@ -8,13 +8,18 @@ concepts. Most contributors will interact with one without needing the others.
 
 This page exists to reduce confusion and set clear expectations up front.
 
+Authoritative legal notices, policies, and agreements governing WRDLNKDN are
+published via the Legal index:
+
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
+
 ---
 
 ## TL;DR
 
 There are two distinct concepts covered here:
 
-1. Community onboarding (governance and responsibility)  
+1. Community onboarding (governance, responsibility, and authority)  
 2. GitHub contributions and repository access (technical permissions)  
 
 They are not the same and should not be conflated.
@@ -39,13 +44,23 @@ Until onboarding is complete, contributors **must not**:
 - Spend money on behalf of the project  
 - Represent WRDLNKDN as an official voice  
 - Publish content under the WRDLNKDN name  
-- Take ownership of long-running initiatives  
+- Take ownership of long running initiatives  
+
+Onboarding includes acceptance of the **Contributor Agreement**, which defines
+legal obligations, protections, and expectations for contributors.
+
+Authoritative contributor agreements are published via the Legal index:
+
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
 Any contributor who may incur expenses **must comply with the Expense
 Reimbursement Policy**, which defines eligibility, approval requirements, and
 submission rules:
 
 https://github.com/WRDLNKDN/Agreements/wiki/Reimbursement-Policy
+
+If onboarding has not been completed or the Contributor Agreement has not been
+accepted, expenses must **not** be incurred and will not be reimbursed.
 
 Casual participation does **not** require onboarding.
 
@@ -113,10 +128,12 @@ and the **Legal and Agreements framework**.
 - Access models define who can see or modify systems  
 - Onboarding defines responsibility and authority  
 - Financial activity is governed by the Expense Reimbursement Policy  
-- Legal agreements apply when explicitly invoked  
+- Legal obligations are defined by accepted agreements  
 
-Authoritative legal notices and agreements are maintained separately and are
-linked from the Legal index.
+Authoritative legal notices, policies, and agreements are maintained in the
+Legal index:
+
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
 ---
 
