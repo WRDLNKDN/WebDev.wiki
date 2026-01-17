@@ -6,7 +6,7 @@ where required documentation must be stored.
 This page is **procedural only**.
 
 Legal authority, eligibility, and reimbursement rules are defined by the
-WRDLNKDN Expense Reimbursement Policy and the broader Legal framework.
+WRDLNKDN Expense Reimbursement Policy and the broader legal framework.
 
 Legal notices, policies, and agreements governing WRDLNKDN are published via the
 Legal index:
@@ -30,8 +30,10 @@ If there is a conflict between this page and the policy, **the policy controls**
 - Reimbursement is **not automatic**
 - Acceptance of the Contributor Agreement is required
 - Expenses must be approved **before** they are incurred
+- The expense must support **WRDLNKDN activity at least 50% of the time**
 - Receipts must be uploaded to the designated Google Drive folder
 - Requests are submitted by **email with a direct Google Drive receipt link**
+- Requests are reviewed **during the last week of each month**
 - The reimbursement tracking spreadsheet must be updated
 
 No receipt link from the correct folder means no reimbursement.
@@ -45,6 +47,12 @@ Reimbursement may be requested only by contributors who:
 - Have accepted the Contributor Agreement
 - Incur expenses explicitly related to approved WRDLNKDN work
 - Receive approval prior to payment
+- Use the tool, service, or resource **primarily for WRDLNKDN work**
+
+**Primary use requirement:**  
+The tool or service must be used for WRDLNKDN activity **at least 50% of the time**.  
+General-purpose subscriptions or tools used only occasionally for WRDLNKDN do
+not qualify.
 
 Full eligibility rules are defined in the Expense Reimbursement Policy.
 
@@ -54,7 +62,7 @@ Full eligibility rules are defined in the Expense Reimbursement Policy.
 
 Examples may include:
 
-- Software or tooling required for approved project work
+- Software or tooling required for approved project work and primarily used for WRDLNKDN
 - Domain or hosting costs approved in advance
 - Materials or services explicitly authorized by the Steering Committee or
   WebDev leads
@@ -109,6 +117,7 @@ updated:
    - Your name
    - Brief description of the expense
    - Approval reference (issue, Discord thread, or approver)
+   - Confirmation that the tool or service is used **at least 50%** for WRDLNKDN
    - Direct link to the receipt file
 
 Requests without a valid receipt link or spreadsheet entry will not be
@@ -118,7 +127,8 @@ processed.
 
 ## Processing Notes
 
-- Reimbursements are reviewed and processed by the operator
+- Reimbursement requests are reviewed **during the last week of each month**
+- Reimbursements are processed by the operator
 - Timing may vary based on volume and availability
 - Submission does not guarantee reimbursement
 
