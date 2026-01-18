@@ -122,13 +122,12 @@ Used for financial records and fundraising materials.
 Structure:
 
 Finance/  
-├── Receipts/  
-└── Fundraising/  
+├── <year>/ <type>
+└── Fundraising/ <campaign>
 
 Notes:
 
-- Receipts are stored flat with timestamped filenames  
-- No subfolders under Receipts/  
+- Receipts are stored flat with timestamped filenames
 
 ---
 
