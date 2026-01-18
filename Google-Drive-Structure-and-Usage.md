@@ -127,7 +127,7 @@ Finance/
 
 Notes:
 
-- Receipts are stored flat with timestamped filenames
+- Receipts are stored according to https://github.com/WRDLNKDN/WebDev/wiki/Reimbursement-Request
 
 ---
 
