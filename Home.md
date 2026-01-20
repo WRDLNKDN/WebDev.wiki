@@ -1,84 +1,97 @@
 # 👋 Welcome to the WRDLNKDN WebDev Wiki
 
-This wiki is the high-level context and orientation space for the  
-**WRDLNKDN** project, living across the **WRDLNKDN GitHub repositories**.
+This wiki is the high-level orientation and context space for the **WRDLNKDN** project.
 
-It exists to explain the *why*, the *shape*, and the *intent* behind what we’re
-building, not to document day-to-day tasks.
+WRDLNKDN spans multiple repositories, tools, and forms of participation.  
+This wiki exists to explain the *why*, the *shape*, and the *intent* behind the project — not to document day-to-day tasks.
 
-Operational rules, policies, and agreements are intentionally maintained
-elsewhere and linked from this wiki.
+Operational rules, policies, and agreements are intentionally maintained elsewhere and linked from here.
 
 ---
 
 ## TL;DR
 
-This wiki explains **why WRDLNKDN exists**, **how it is structured**, and  
-**how decisions are made**.
+This wiki explains:
 
-- New here? Start with the README.
-- Contributing? Read onboarding, governance, and naming guidance first.
-- Looking for rules, policies, or agreements? Follow the Legal links from Resources.
-- Spending money? Read reimbursement rules before you do.
+- Why WRDLNKDN exists  
+- How the project is structured  
+- How participation and decision-making work  
 
-This wiki provides context and direction, not task-level instructions.
+**New here? Start with Contributor Onboarding (Participation and Access).**
+
+This wiki provides orientation and direction, not task-level instructions.
 
 ---
 
-## 📚 Start Here
+## 🚪 New Here? Start Here
 
-- **Project README**  
-  https://github.com/WRDLNKDN/WebDev/blob/main/README.md  
-  What the project is, how it works, and how to get rolling.
+### Contributor Onboarding (Participation and Access)
 
-- **Resources**  
-  https://github.com/WRDLNKDN/WebDev/wiki/Resources  
-  The single index of official WRDLNKDN project locations, including Google Drive,
-  GitHub, Discord, fundraising, and legal references.
+https://github.com/WRDLNKDN/WebDev/wiki/Contributor-Onboarding
 
-- **Contributor Onboarding**  
-  https://github.com/WRDLNKDN/WebDev/wiki/Contributor-Onboarding  
-  When onboarding is required, what it involves, and how to get started.
+This is the primary entry point for **all contributors and participants**.
+
+It explains:
+
+- How people participate in WRDLNKDN  
+- What is required at different levels of contribution  
+- When registration, access, or agreements apply  
+- How to get started safely and correctly  
+
+If you read only one page in this wiki, read that one.
+
+---
+
+## 🗺️ Project Map and Locations
+
+WRDLNKDN uses multiple platforms (GitHub, Google Drive, Discord, fundraising tools, and legal repositories).
+
+Rather than duplicating locations across pages, all official project locations are indexed in one place.
+
+### Resources (Canonical Index)
+
+https://github.com/WRDLNKDN/WebDev/wiki/Resources
+
+If you are asking “where does X live?”, the answer should be on that page.
+
+---
+
+## 📖 Project Context
+
+### Project README
+
+https://github.com/WRDLNKDN/WebDev/blob/main/README.md
+
+The README explains what the project is and how the technical pieces fit together at a high level.  
+It is **not** the participation entry point.
+
+---
+
+## 🧭 Governance, Naming, and Boundaries
+
+These pages define how the project is represented and governed:
 
 - **Naming and Trademark Guidance (IMPORTANT)**  
   https://github.com/WRDLNKDN/WebDev/wiki/Naming-and-Trademark-Guidance  
-  How the project name is used, spoken, and described publicly to avoid confusion,
-  misrepresentation, or implied affiliation.
 
 - **Structure and Governance**  
   https://github.com/WRDLNKDN/WebDev/wiki/Structure-and-Governance  
-  How the project is structured legally and operationally, and how governance
-  works today.
+
+Read these before publishing content, representing the project, or assuming authority.
 
 ---
 
-## 🧭 What This Wiki Is (and Isn’t)
-
-### This wiki **is**:
-- The place for high-level project context and intent
-- Where architectural overviews and design rationale live
-- Where we document *why* decisions were made
-
-### This wiki **isn’t**:
-- A task tracker
-- A process manual
-- A replacement for issues, pull requests, or code comments
-- A location for legal text or agreements
-
----
-
-## 📁 Files, Assets, and Source of Truth
+## 🧾 Files, Assets, and Source of Truth
 
 Before creating, moving, or publishing files, read:
 
 - **Google Drive Structure and Usage**  
-  https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage
+  https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage  
 
 - **File Management and Asset Lifecycle**  
-  https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
+  https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle  
 
-These pages define where work lives, how it moves, and what constitutes an
-approved output.
+These pages define where work lives, how it moves, and what constitutes approved output.
 
 ---
 
@@ -86,20 +99,35 @@ approved output.
 
 This wiki does **not** host legal notices, policies, or agreements.
 
-All authoritative legal content lives in a **separate repository and wiki** and
-is linked from the Resources page.
+All authoritative legal content lives in a **separate repository and wiki** and is linked from Resources.
 
 If you are looking for:
-- Terms of Service
-- Privacy Policy
-- Community Guidelines
-- Contributor Agreement
-- Reimbursement Policy
+
+- Terms of Service  
+- Privacy Policy  
+- Community Guidelines  
+- Contributor Agreement  
+- Reimbursement Policy  
 
 Start here:  
 https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
 ---
 
-This wiki is intentionally lightweight, directional, and evolving.  
-If something is unclear, ask early.
+## What This Wiki Is (and Isn’t)
+
+### This wiki **is**:
+- A navigation and orientation layer  
+- A place for project context and intent  
+- A record of *why* decisions were made  
+
+### This wiki **isn’t**:
+- A task tracker  
+- A process manual  
+- A replacement for repository documentation  
+- A place to host legal text  
+
+---
+
+If something feels unclear, that’s a signal the documentation should improve.  
+Ask early.
