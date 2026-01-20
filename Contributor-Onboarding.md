@@ -16,13 +16,13 @@ https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
 There are two distinct concepts covered here:
 
-1. **Stakeholder registration is required to contribute in any capacity**  
-2. **GitHub access governs technical permissions only**
+1. Stakeholder registration is required to contribute in any capacity  
+2. GitHub access governs technical permissions only  
 
 In practice:
 
-- Anyone contributing in any way must register via the Stakeholder and Contributor Intake Form  
-- Contributing with an **official GitHub seat** requires acceptance of the **Contributor Agreement**  
+- Anyone contributing in any way must register via the Stakeholder Intake Form  
+- Contributing with an official GitHub seat requires acceptance of the Contributor Agreement  
 - You may submit pull requests without a GitHub seat  
 - Authority, representation, and financial activity require onboarding and accepted agreements  
 
@@ -32,12 +32,17 @@ In practice:
 
 If you want to contribute, start with the repository you are interested in.
 
-WRDLNKDN is organized as multiple repositories. Each repository documents its own scope, expectations, and technical details.
+WRDLNKDN is organized as multiple repositories. Each repository is responsible for documenting its own scope, expectations, and technical details.
 
-Repository specific information lives in that repository’s documentation, including:
+At a minimum, repository level documentation will include:
 
-- README.md for purpose, tech stack, setup, and contribution flow  
-- CONTRIBUTORS.md (when present) for repo specific contribution guidelines, norms, or maintainers  
+- README.md  
+  Purpose, high level architecture or tech stack, setup instructions, and how the repository fits into the broader project
+
+- CONTRIBUTING.md or CONTRIBUTORS.md (when present)  
+  Repository specific contribution guidelines, workflows, norms, maintainers, or review expectations
+
+Repository documentation may include additional files where appropriate. Repository documentation is the authoritative source for repository specific behavior.
 
 Before contributing, you should:
 
@@ -46,11 +51,11 @@ Before contributing, you should:
 
 2. Open the repository you are interested in
 
-3. Read the README.md and CONTRIBUTORS.md (if present)
+3. Read the README.md and any CONTRIBUTING.md or CONTRIBUTORS.md files
 
-4. Register as a stakeholder before contributing
+4. Register via the Stakeholder Intake Form before contributing in any capacity
 
-You do not need onboarding or a GitHub seat to explore repositories or submit pull requests.
+You do not need onboarding or a GitHub seat to explore repositories, open issues, or submit pull requests.
 
 ---
 
@@ -96,7 +101,7 @@ Both documents are published and maintained in the Legal index.
 
 If onboarding has not been completed or agreements have not been accepted, expenses must not be incurred and will not be reimbursed.
 
-Casual participation does not require onboarding but **does require stakeholder registration**.
+Casual participation does not require onboarding but does require stakeholder registration.
 
 Ideas, feedback, discussion, exploration, and pull requests are always welcome once registered.
 
@@ -170,13 +175,15 @@ This includes contributors in any role, including but not limited to:
 - Operational helpers  
 - One off or scoped contributors  
 
-### Stakeholder and Contributor Intake Form
+---
 
-If you are contributing in any capacity, you must complete the contributor intake form.
+### Stakeholder Intake Form
+
+If you are contributing in any capacity, you must complete the Stakeholder Intake Form.
 
 This establishes visibility, coordination, and traceability across the project.
 
-Contributor intake form:  
+Stakeholder Intake Form:  
 https://docs.google.com/forms/d/e/1FAIpQLSezRIhc7pvsQqEY0KnSIUI-PYXxLil4c7MPwPTalcKX9P-MQg/viewform?usp=sharing&ouid=113408318770074166535
 
 Submitting the form:
