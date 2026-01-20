@@ -17,6 +17,8 @@ This wiki explains:
 - How the project is structured  
 - How participation and decision-making work  
 
+**New here? Start with Contributor Onboarding (Participation and Access).**
+
 This wiki provides orientation and direction, not task-level instructions.
 
 ---
@@ -56,12 +58,16 @@ If you are asking “where does X live?”, the answer should be on that page.
 
 ## 📖 Project Context
 
-### Project README
+WRDLNKDN work is organized across multiple repositories.
 
-https://github.com/WRDLNKDN/WebDev/blob/main/README.md
+Each repository includes its own `README.md`, which explains:
 
-The README explains what the project is and how the technical pieces fit together at a high level.  
-It is **not** the participation entry point.
+- What that repository is responsible for  
+- How it fits into the broader WRDLNKDN project  
+- High-level technical or functional context  
+
+Repository READMEs provide **context**, not participation rules.  
+They are not the starting point for contributors.
 
 ---
 
