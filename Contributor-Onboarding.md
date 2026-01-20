@@ -16,10 +16,15 @@ https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
 There are two distinct concepts covered here:
 
-1. Community onboarding governs people, responsibility, and authority  
-2. GitHub access governs technical permissions only  
+1. **Stakeholder registration is required to contribute in any capacity**  
+2. **GitHub access governs technical permissions only**
 
-They are related, but not interchangeable.
+In practice:
+
+- Anyone contributing in any way must register via the Stakeholder and Contributor Intake Form  
+- Contributing with an **official GitHub seat** requires acceptance of the **Contributor Agreement**  
+- You may submit pull requests without a GitHub seat  
+- Authority, representation, and financial activity require onboarding and accepted agreements  
 
 ---
 
@@ -43,9 +48,9 @@ Before contributing, you should:
 
 3. Read the README.md and CONTRIBUTORS.md (if present)
 
-4. Open an issue or pull request if you want to contribute
+4. Register as a stakeholder before contributing
 
-You do not need onboarding to explore, ask questions, open issues, or submit pull requests.
+You do not need onboarding or a GitHub seat to explore repositories or submit pull requests.
 
 ---
 
@@ -91,9 +96,9 @@ Both documents are published and maintained in the Legal index.
 
 If onboarding has not been completed or agreements have not been accepted, expenses must not be incurred and will not be reimbursed.
 
-Casual participation does not require onboarding.
+Casual participation does not require onboarding but **does require stakeholder registration**.
 
-Ideas, feedback, discussion, exploration, and pull requests are always welcome without onboarding.
+Ideas, feedback, discussion, exploration, and pull requests are always welcome once registered.
 
 Onboarding exists to protect contributors and the project by making authority and responsibility explicit.
 
@@ -105,7 +110,7 @@ GitHub access is about technical capability, not governance or authority.
 
 ### Pull Requests and Issues (No Seat Required)
 
-You do not need onboarding or a GitHub seat to contribute.
+You do not need a GitHub seat to contribute code.
 
 Anyone may:
 
@@ -115,7 +120,7 @@ Anyone may:
 - Comment on discussions  
 - Participate in reviews and planning  
 
-This follows standard open source practices and is encouraged.
+All contributors must still be registered via the Stakeholder Intake Form.
 
 ---
 
@@ -129,6 +134,12 @@ Seats may be granted when a contributor:
 - Requires ongoing write access for execution  
 - Performs operational or administrative tasks  
 - Needs elevated permissions for automation or tooling  
+
+To hold an official GitHub seat, a contributor must:
+
+- Be registered as a stakeholder  
+- Complete onboarding  
+- Accept the Contributor Agreement as published in the Legal index  
 
 Most contributors will never need a GitHub seat.
 
@@ -161,14 +172,19 @@ This includes contributors in any role, including but not limited to:
 
 ### Stakeholder and Contributor Intake Form
 
-If you are contributing in any way, you should complete the contributor intake form.
+If you are contributing in any capacity, you must complete the contributor intake form.
 
-This ensures visibility, coordination, and appropriate access as the project evolves.
+This establishes visibility, coordination, and traceability across the project.
 
 Contributor intake form:  
 https://docs.google.com/forms/d/e/1FAIpQLSezRIhc7pvsQqEY0KnSIUI-PYXxLil4c7MPwPTalcKX9P-MQg/viewform?usp=sharing&ouid=113408318770074166535
 
-Submitting the form does not automatically grant onboarding, authority, or GitHub access. It establishes awareness and traceability.
+Submitting the form:
+
+- Is required for all contributors  
+- Does not automatically grant onboarding  
+- Does not grant GitHub access  
+- Does not confer authority or representation rights  
 
 ---
 
@@ -191,21 +207,17 @@ This register:
 
 ### Relationship to Onboarding and GitHub Access
 
-Submitting the intake form:
-
-- Does not replace onboarding requirements  
-- Does not grant GitHub write access  
-- Does not confer authority or representation rights  
-
-Onboarding requires acceptance of the Contributor Agreement as published in the Legal index.
-
-GitHub access is granted separately and governs technical permissions only.
+- Stakeholder registration is required for all contributors  
+- Onboarding is required for authority, representation, or financial activity  
+- Acceptance of the Contributor Agreement is required for official GitHub seats  
+- GitHub access governs technical permissions only  
 
 ---
 
 ## Key Takeaways
 
+- Registering as a stakeholder is required to contribute in any capacity  
 - Onboarding governs authority and responsibility  
 - GitHub access governs technical permissions only  
-- You may contribute code without onboarding  
+- Official GitHub seats require acceptance of the Contributor Agreement  
 - You may not represent the project, incur expenses, or act with authority without onboarding  
