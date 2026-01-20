@@ -1,27 +1,11 @@
 # Contributor Onboarding (Participation and Access)
 
-## Start Here: Project Resources Index
-
-WRDLNKDN maintains a single, canonical index of project locations, repositories, documentation, and systems of record.
-
-If you are looking for where something lives or what applies to you, start with the Resources page:
-
-Resources (canonical index):  
-https://github.com/WRDLNKDN/WebDev/wiki/Resources
-
-This page links to all official wiki content, repositories, policies, governance materials, and participation guidance across the project.
-
----
-
-This page explains how people participate in WRDLNKDN and what is required at each level of contribution.
+This page explains how people participate in WRDLNKDN and what is required at different levels of contribution.
 
 WRDLNKDN supports many forms of participation, including technical, creative, operational, and governance work.  
-Not every participant requires the same access, authority, or obligations.
+Not everyone needs the same access, responsibility, or commitments.
 
-This page exists so anyone, from a one time helper to a Steering Committee member, knows exactly what to do.
-
-The authoritative source for all WRDLNKDN legal agreements and policies is the Legal index:  
-https://github.com/WRDLNKDN/Agreements/wiki/Legal
+This page exists so anyone, from a curious newcomer to a Steering Committee member, knows what applies to them and what to do next.
 
 ---
 
@@ -29,27 +13,20 @@ https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
 - **Registering as a stakeholder is required to participate in any capacity**
 - **Most participation does not require agreements**
-- **Contributor Agreements are required only for official GitHub seats**
-- **Repository specific rules live in repository documentation**
-- **Project locations and systems are indexed in Resources**
+- **Contributor Agreements are required when access, cost, or liability is involved**
+- **Repository-specific rules live in repository documentation**
 
 ---
 
-## Step 1: Register as a Stakeholder (Required)
+## Stakeholder Registration (Required for All Contributors)
 
-Participation in WRDLNKDN requires registration as a stakeholder.
+Participation in WRDLNKDN starts with visibility.
 
-This applies to all roles, including:
+Anyone contributing in any capacity must register as a stakeholder.  
+This applies to all roles, including code, content, operations, governance, and advisory work.
 
-- Code contributors  
-- Designers and content creators  
-- Moderators and community helpers  
-- Operational and administrative contributors  
-- Committee members and advisors  
+### Stakeholder Intake Form
 
-Stakeholder registration establishes visibility, coordination, and traceability across the project.
-
-Stakeholder Intake Form:  
 https://docs.google.com/forms/d/e/1FAIpQLSezRIhc7pvsQqEY0KnSIUI-PYXxLil4c7MPwPTalcKX9P-MQg/viewform?usp=sharing
 
 Registering as a stakeholder:
@@ -60,117 +37,82 @@ Registering as a stakeholder:
 
 ---
 
-## Step 2: Choose How You Participate
+## Stakeholders and Contributors (System of Record)
+
+All registered stakeholders and contributors are tracked in a single, project-wide system of record:
+
+https://docs.google.com/spreadsheets/d/1cZCn5OZLiO7s1oRL5d9zkjlYf6bLdQs4WaudxdI78ZE/edit?usp=drive_link
+
+This register supports coordination and transparency.  
+It does not imply access, authority, or agreement acceptance.
+
+---
+
+## How You Participate
 
 ### Code and Repository Participation
 
-WRDLNKDN is organized as multiple repositories.
+WRDLNKDN work is organized across multiple repositories.
 
-Each repository documents its own scope, expectations, and technical details.  
-Repository documentation is the authoritative source for repository specific behavior.
+Each repository documents its own scope, expectations, and contribution details.  
+Repository documentation is authoritative for repository-specific behavior.
 
-At a minimum, repositories document:
-
-- README.md  
-  Purpose, architecture or tech stack, setup instructions, and how the repository fits into the broader project
-
-- CONTRIBUTING.md or CONTRIBUTORS.md (when present)  
-  Repository specific workflows, norms, maintainers, or review expectations
-
-To participate in code contributions:
-
-1. Browse the WRDLNKDN GitHub organization  
-   https://github.com/WRDLNKDN
-
-2. Open the repository you are interested in
-
-3. Read the README.md and any CONTRIBUTING.md or CONTRIBUTORS.md files
-
-4. Open an issue or submit a pull request
-
-You do not need an official GitHub seat to submit pull requests.
+You may submit pull requests and issues without special access or agreements, provided no elevated access or cost is involved.
 
 ---
 
 ### Non-Code Participation
 
-Not all participation happens in GitHub repositories.
+Many contributions do not happen in code repositories.
 
-For non-code participation, including content, design, moderation, operations, governance, or support work:
+This includes content creation, design, moderation, operations, governance, and advisory work.
 
-- Register as a stakeholder  
-- Use the Resources index to find the relevant tools, locations, or workflows  
-- Follow any role specific guidance provided by maintainers or committees  
+Most non-code participation does **not** require agreements unless one of the conditions below applies.
 
 ---
 
-## GitHub Access and Contributor Agreements
+## When a Contributor Agreement Is Required
 
-GitHub access governs technical permissions only.
+A **Contributor Agreement is required whenever participation introduces access, cost, or liability**.
 
-### Pull Requests and Issues (No Agreement Required)
+This includes (but is not limited to):
 
-Anyone may:
+- Holding an **official GitHub seat** with write or administrative access  
+- Submitting **reimbursement requests**, including tools or licenses used at least 50% for WRDLNKDN work  
+- Using or being granted access to **project-paid tools or services**, such as Google Workspace or licensed assets  
+- Incurring expenses on behalf of the project  
+- Acting with delegated operational or financial authority  
 
-- Fork repositories  
-- Submit pull requests  
-- Open issues  
-- Comment on discussions  
+Contributor Agreements are **not required** for:
 
-Stakeholder registration is required.  
-No Contributor Agreement is required.
+- Casual participation  
+- Pull requests without elevated access  
+- Volunteer contributions that do not incur cost or access  
 
----
-
-### Official GitHub Seats (Agreement Required)
-
-An official GitHub seat is required only for direct write or administrative access.
-
-Official GitHub seats:
-
-- Are limited and intentional  
-- Are granted by request and approval  
-- May be scoped, temporary, or revoked  
-- Do not grant governance authority  
-
-Holding an official GitHub seat requires:
-
-- Stakeholder registration  
-- Approval for the seat  
-- Acceptance of the Contributor Agreement  
-
-The Contributor Agreement is published in the Legal index and is required only when a GitHub seat is granted.
+Contributor Agreement (authoritative):  
+https://github.com/WRDLNKDN/Agreements/wiki/Contributor-Agreement
 
 ---
 
-## Stakeholders and Contributors (System of Record)
+## Reimbursements and Paid Tools
 
-WRDLNKDN maintains a single living system of record for all stakeholders and contributors across the project.
+Reimbursement eligibility, approval rules, and tool usage thresholds are defined separately.
 
-This register:
+Before spending money or requesting reimbursement, review:
 
-- Covers all roles and repositories  
-- Is project wide, not repo specific  
-- Supports governance, coordination, and transparency  
-- Does not imply authority, GitHub access, or agreement acceptance  
+Reimbursement Policy (authoritative):  
+https://github.com/WRDLNKDN/Agreements/wiki/Reimbursement-Policy
 
-Stakeholder and contributor register:  
-https://docs.google.com/spreadsheets/d/1cZCn5OZLiO7s1oRL5d9zkjlYf6bLdQs4WaudxdI78ZE/edit?usp=drive_link
+Submitting reimbursement requests without an accepted Contributor Agreement will result in denial.
 
 ---
 
-## Core Principles
+## Project Resources and Legal References
 
-- Participation starts with visibility  
-- Access is intentional and scoped  
-- Agreements are used only when required  
-- Repository documentation governs repository behavior  
-- The Resources index is the navigation hub for the project  
+If you are looking for where something lives (tools, repositories, policies, governance pages, or legal documents), use the Resources index:
 
----
+Resources (canonical index):  
+https://github.com/WRDLNKDN/WebDev/wiki/Resources
 
-## If You’re Unsure Where You Fit
-
-Register as a stakeholder and start with the Resources index.
-
-If elevated access or agreements are required later, a maintainer or Steering Committee member will guide you through it.
+The authoritative source for all WRDLNKDN legal agreements and policies is the Legal index:  
+https://github.com/WRDLNKDN/Agreements/wiki/Legal
