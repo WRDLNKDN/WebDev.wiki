@@ -12,6 +12,17 @@ https://github.com/WRDLNKDN/Agreements/wiki/Legal
 
 ---
 
+## TL;DR
+
+There are two distinct concepts covered here:
+
+1. Community onboarding governs people, responsibility, and authority  
+2. GitHub access governs technical permissions only  
+
+They are related, but not interchangeable.
+
+---
+
 ## Getting Started
 
 If you want to contribute, start with the repository you are interested in.
@@ -50,17 +61,6 @@ https://github.com/WRDLNKDN/WebDev/wiki/Resources
 This page intentionally does not duplicate resource listings, workflows, or platform details.
 
 Rules, structure, governance, onboarding requirements, and legal obligations are linked from the Resources page.
-
----
-
-## TL;DR
-
-There are two distinct concepts covered here:
-
-1. Community onboarding governs people, responsibility, and authority  
-2. GitHub access governs technical permissions only  
-
-They are related, but not interchangeable.
 
 ---
 
