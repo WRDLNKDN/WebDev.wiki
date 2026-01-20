@@ -19,6 +19,8 @@ This wiki explains:
 
 **New here? Start with Contributor Onboarding (Participation and Access).**
 
+If you are looking for active work, priorities, or what is in flight, use the **Project Dashboard**.
+
 This wiki provides orientation and direction, not task-level instructions.
 
 ---
@@ -39,6 +41,25 @@ It explains:
 - How to get started safely and correctly  
 
 If you read only one page in this wiki, read that one.
+
+---
+
+## 📊 Project Dashboard (Work and Priorities)
+
+All active work, planning, and prioritization for WRDLNKDN is tracked in a single, canonical project dashboard.
+
+### WRDLNKDN Project Dashboard
+
+https://github.com/orgs/WRDLNKDN/projects/1
+
+Use the Project Dashboard to:
+
+- See what is currently being worked on  
+- Understand priorities and sequencing  
+- Track work across repositories  
+- Follow progress from idea to completion  
+
+The Project Dashboard is the **system of record for work items**, not this wiki.
 
 ---
 
@@ -90,48 +111,4 @@ Read these before publishing content, representing the project, or assuming auth
 Before creating, moving, or publishing files, read:
 
 - **Google Drive Structure and Usage**  
-  https://github.com/WRDLNKDN/WebDev/wiki/Google-Drive-Structure-and-Usage  
-
-- **File Management and Asset Lifecycle**  
-  https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle  
-
-These pages define where work lives, how it moves, and what constitutes approved output.
-
----
-
-## ⚖️ Legal, Policies, and Agreements
-
-This wiki does **not** host legal notices, policies, or agreements.
-
-All authoritative legal content lives in a **separate repository and wiki** and is linked from Resources.
-
-If you are looking for:
-
-- Terms of Service  
-- Privacy Policy  
-- Community Guidelines  
-- Contributor Agreement  
-- Reimbursement Policy  
-
-Start here:  
-https://github.com/WRDLNKDN/Agreements/wiki/Legal
-
----
-
-## What This Wiki Is (and Isn’t)
-
-### This wiki **is**:
-- A navigation and orientation layer  
-- A place for project context and intent  
-- A record of *why* decisions were made  
-
-### This wiki **isn’t**:
-- A task tracker  
-- A process manual  
-- A replacement for repository documentation  
-- A place to host legal text  
-
----
-
-If something feels unclear, that’s a signal the documentation should improve.  
-Ask early.
+  https://github.com/WRDLNKDN/WebDev/wi
