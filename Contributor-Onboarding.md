@@ -1,143 +1,55 @@
-# Contributor Onboarding
+## Stakeholders and Contributors (Living Source of Truth)
 
-This page explains **when community onboarding is required** and **how GitHub
-contributions and access work** within WRDLNKDN.
+WRDLNKDN maintains a single living source of truth for all contributors and stakeholders across the entire project.
 
-Community onboarding, GitHub access, and visibility are related but separate
-concepts. Most contributors will interact with one without needing the others.
+This includes contributors in any role, including but not limited to:
 
-This page sets clear expectations around **authority, responsibility, and
-representation**.
+• Code contributors  
+• Content creators  
+• Designers  
+• Moderators  
+• Committee members  
+• Advisors  
+• Operational helpers  
+• One off or scoped contributors  
 
-Authoritative agreements and policies governing WRDLNKDN are published via the
-Legal index:
+### Stakeholder and Contributor Intake Form
 
-https://github.com/WRDLNKDN/Agreements/wiki/Legal
+If you are contributing in any way, you should complete the contributor intake form.
 
----
+This ensures visibility, coordination, and appropriate access as the project evolves.
 
-## TL;DR
+Contributor intake form:
 
-There are two distinct concepts covered here:
+https://docs.google.com/forms/d/e/1FAIpQLSezRIhc7pvsQqEY0KnSIUI-PYXxLil4c7MPwPTalcKX9P-MQg/viewform?usp=sharing&ouid=113408318770074166535
 
-1. Community onboarding governs **people, responsibility, and authority**  
-2. GitHub access governs **technical permissions only**  
-
-They are related, but not interchangeable.
-
----
-
-## Community Onboarding Rules
-
-Community onboarding establishes **governance, expectations, and delegated
-authority**.
-
-Onboarding is required before someone:
-
-- Takes on ongoing or scoped execution work  
-- Serves on a committee or governance group  
-- Incurs expenses on behalf of the project  
-- Represents WRDLNKDN publicly or operationally  
-- Acts with delegated authority  
-
-Until onboarding is complete, contributors **must not**:
-
-- Spend money on behalf of the project  
-- Represent WRDLNKDN as an official voice  
-- Publish content under the WRDLNKDN name  
-- Take ownership of long running initiatives  
-
-Onboarding requires acceptance of the **Contributor Agreement**, which defines
-legal obligations, protections, and expectations for contributors.
-
-The authoritative Contributor Agreement is published in the Legal index:
-
-https://github.com/WRDLNKDN/Agreements/wiki/Legal
-
-Any contributor who may incur expenses **must also comply with the Expense
-Reimbursement Policy**, which defines eligibility and approval requirements:
-
-https://github.com/WRDLNKDN/Agreements/wiki/Reimbursement-Policy
-
-If onboarding has not been completed or the Contributor Agreement has not been
-accepted, expenses must **not** be incurred and will not be reimbursed.
-
-Casual participation does **not** require onboarding.
-
-Ideas, feedback, discussion, exploration, and pull requests are always welcome
-without onboarding.
-
-Onboarding protects contributors and the project by making authority and
-responsibility explicit.
+Submitting the form does not automatically grant onboarding, authority, or GitHub access. It establishes awareness and traceability.
 
 ---
 
-## GitHub Contributions and Repository Access
+### Living Source of Truth for Stakeholders and Contributors
 
-GitHub access is about **technical capability**, not governance or authority.
+All contributors across all roles and repositories are tracked in a single authoritative register.
 
-### Pull Requests and Issues (No Seat Required)
+This register is the system of record for contributor visibility across WRDLNKDN:
 
-You do **not** need onboarding or a GitHub seat to contribute.
+https://docs.google.com/spreadsheets/d/1cZCn5OZLiO7s1oRL5d9zkjlYf6bLdQs4WaudxdI78ZE/edit?usp=drive_link
 
-Anyone may:
+This register:
 
-- Fork repositories  
-- Submit pull requests  
-- Open issues  
-- Comment on discussions  
-- Participate in reviews and planning  
-
-This follows standard open source practices and is encouraged.
+• Is project wide, not repo specific  
+• Supports governance, coordination, and transparency  
+• Does not imply authority, onboarding completion, or GitHub access  
+• Is maintained as a living document  
 
 ---
 
-### Official GitHub Seats (Limited and Intentional)
+### Relationship to Onboarding and GitHub Access
 
-An official GitHub seat is required only for **direct write or administrative
-access**.
+Submitting the intake form:
 
-Seats may be granted when a contributor:
+• Does not replace onboarding requirements  
+• Does not grant GitHub write access  
+• Does not confer authority or representation rights  
 
-- Maintains a core repository or system  
-- Requires ongoing write access for execution  
-- Performs operational or administrative tasks  
-- Needs elevated permissions for automation or tooling  
-
-Most contributors will never need a GitHub seat.
-
-GitHub seats:
-
-- Are limited and intentional  
-- Are requested, reviewed, and approved  
-- May be scoped, temporary, or revoked  
-- Do not grant governance authority  
-- Do not replace onboarding requirements  
-
-A GitHub seat does not imply ownership, leadership, or public representation
-rights.
-
----
-
-## Relationship to Legal and Policy Frameworks
-
-Contributor onboarding aligns with the WRDLNKDN **legal and governance
-framework**.
-
-- Onboarding defines responsibility and authority  
-- Legal obligations are defined by accepted agreements  
-- Financial activity is governed by the Expense Reimbursement Policy  
-
-The Legal index is the authoritative source for all agreements and policies:
-
-https://github.com/WRDLNKDN/Agreements/wiki/Legal
-
----
-
-## Key Takeaways
-
-- Onboarding governs **authority and responsibility**  
-- GitHub access governs **technical permissions only**  
-- You may contribute code without onboarding  
-- You may not represent the project, incur expenses, or act with authority
-  without onboarding  
+It ensures contributors are known, reachable, and properly aligned as the project grows.
