@@ -17,8 +17,6 @@ This wiki explains:
 - How the project is structured  
 - How participation and decision-making work  
 
-**New here? Start with Contributor Onboarding (Participation and Access).**
-
 This wiki provides orientation and direction, not task-level instructions.
 
 ---
