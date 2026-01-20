@@ -1,4 +1,4 @@
-# Contributor Participation and Access
+# Contributor Onboarding (Participation and Access)
 
 This page explains how people participate in WRDLNKDN and what is required at each level of contribution.
 
