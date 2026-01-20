@@ -1,12 +1,11 @@
 # Google Drive Structure and Usage
 
-This page defines how the WRDLNKDN Google Drive is organized and where files
-belong while they are actively being worked on.
+This page defines how the WRDLNKDN Google Drive is organized and where files belong while they are actively being worked on.
 
 If you are unsure where a file goes, start here.
 
-This page defines **operational organization**, not governance, legal authority,
-or publishing rules.
+This page defines **operational organization only**.  
+It does not define governance, authority, approval, or publishing rules.
 
 For file lifecycle rules and GitHub publishing guidance, see:  
 https://github.com/WRDLNKDN/WebDev/wiki/File-Management-and-Asset-Lifecycle
@@ -18,13 +17,10 @@ https://github.com/WRDLNKDN/WebDev/wiki/Resources
 
 ## TL;DR
 
-Google Drive is organized by **function**, not by file type or workflow stage.
-
-Files remain in Google Drive during Draft, Review, and Final.
-
-Only explicitly approved files placed in **GitHub-Ready** are copied to GitHub.
-
-When in doubt, choose the folder based on **how the file is used**, not what it is.
+- Google Drive is organized by **function**, not by file type or workflow stage  
+- Files remain in Google Drive during Draft, Review, and Final  
+- Only explicitly approved files placed in **GitHub-Ready** are copied to GitHub  
+- When in doubt, choose the folder based on **how the file is used**, not what it is  
 
 ---
 
@@ -42,7 +38,7 @@ WRDLNKDN/
 └── Finance/  
 
 The root contains **functional domains only**.  
-Active files and intake mechanisms do not live at the root.
+Active files, drafts, and intake mechanisms do not live at the root.
 
 ---
 
@@ -60,9 +56,7 @@ Marketing/
 │   ├── Launches/  
 │   └── Events/  
 ├── Branding/  
-│   ├── Draft/  
-│   ├── Review/  
-│   ├── Final/  
+│   ├── <project>/ <Draft, Review, Final>  
 │   ├── Colors-and-Typography/  
 │   ├── Brand-Guidelines/  
 │   └── WRDLNKDN Slogans (file)  
@@ -72,7 +66,7 @@ Notes:
 
 - Social/Canva/ contains editable working files only  
 - Social/Exports/ contains rendered assets for review or use  
-- Branding assets move through Draft, Review, and Final  
+- Branding assets move through Draft, Review, and Final within their project folder  
 - WRDLNKDN Slogans is a **single canonical brand reference file**  
 - GitHub-Ready/ is an explicit intent gate for GitHub publication  
 - Files outside GitHub-Ready/ do **not** belong in GitHub  
@@ -90,7 +84,7 @@ Engineering/
 
 Notes:
 
-- Working diagrams only  
+- Working diagrams and drafts only  
 - Authoritative architecture decisions live in the wiki  
 - Google Drive is not the system of record for architecture  
 
@@ -122,18 +116,21 @@ Used for financial records and fundraising materials.
 Structure:
 
 Finance/  
-├── <year>/ <type>
-└── Fundraising/ <campaign>
+├── <year>/ <type>  
+└── Fundraising/ <campaign>  
 
 Notes:
 
-- Receipts are stored according to https://github.com/WRDLNKDN/WebDev/wiki/Reimbursement-Request
+- Financial records are organized by year and category  
+- Fundraising materials are grouped by campaign  
+- Receipts and reimbursement handling follow:  
+  https://github.com/WRDLNKDN/WebDev/wiki/Reimbursement-Request  
 
 ---
 
 ## Source of Truth Summary
 
 - Wiki: rules, governance, onboarding, decisions  
-- Google Drive: working files and records  
+- Google Drive: working files and executed records  
 - GitHub: code and explicitly approved assets  
-- Discord: discussion and coordination
+- Discord: discussion and coordination  
