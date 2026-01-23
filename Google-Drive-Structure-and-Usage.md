@@ -50,8 +50,6 @@ Structure:
 
 Marketing/  
 ├── Social/  
-│   ├── Canva/  
-│   └── Exports/  
 ├── Campaigns/  
 │   ├── Launches/  
 │   └── Events/  
@@ -64,9 +62,7 @@ Marketing/
 
 Notes:
 
-- Social/Canva/ contains editable working files only  
-- Social/Exports/ contains rendered assets for review or use  
-- Branding assets move through Draft, Review, and Final within their project folder  
+- Assets sometimes move through Draft, Review, and Final within their project folder
 - WRDLNKDN Slogans is a **single canonical brand reference file**  
 - GitHub-Ready/ is an explicit intent gate for GitHub publication  
 - Files outside GitHub-Ready/ do **not** belong in GitHub  
