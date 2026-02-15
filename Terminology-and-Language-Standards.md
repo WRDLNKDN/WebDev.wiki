@@ -31,6 +31,21 @@ Community
 Refers to WRDLNKDN as a whole.  
 Not used as a feature label.
 
+Avatar  
+The visual image displayed for a Member in the UI.  
+An Avatar may be:
+- A profile photo  
+- A Weirdling  
+- Another approved image type  
+
+Avatar refers only to the display layer.
+
+Weirdling  
+A WRDLNKDN-generated identity creature that represents a Member’s tone, role, and self-expression.  
+A Weirdling is a type of Avatar, but not all Avatars are Weirdlings.  
+Weirdlings are identity artifacts, not just profile pictures.  
+They function as symbolic self-representations unique to WRDLNKDN.
+
 Link  
 A URL or external reference added to a Profile.  
 Used only to describe external resources.  
