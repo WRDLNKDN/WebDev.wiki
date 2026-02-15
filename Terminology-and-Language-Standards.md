@@ -31,6 +31,11 @@ Community
 Refers to WRDLNKDN as a whole.  
 Not used as a feature label.
 
+Link  
+A URL or external reference added to a Profile.  
+Used only to describe external resources.  
+Not interchangeable with Connection.
+
 ---
 
 ## 2. Relationship Terms
@@ -100,9 +105,11 @@ Do not use the following terms in product UI or documentation:
 
 User  
 Contact  
-Link  
 Unfriend  
 Guild  
+
+Do not use “Link” to describe Member relationships.  
+Use Connection instead.
 
 ---
 
