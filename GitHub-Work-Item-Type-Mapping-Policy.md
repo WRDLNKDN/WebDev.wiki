@@ -34,7 +34,7 @@ Use the mapping table below to determine the correct GitHub type and title prefi
 
 | Internal Concept | What It Represents | GitHub Type | Required Title Prefix | Example |
 |------------------|-------------------|-------------|----------------------|---------|
-| Functional Feature | New or changed system behavior | Feature | None (optional FEAT:) | Create Guild Directory Filter Panel |
+| Functional Feature | New or changed system behavior | Feature | FEAT: | Create Guild Directory Filter Panel |
 | UXUE | User experience or interaction improvement | Feature | UXUE: | UXUE: Rename Edit Signal to Edit Profile |
 | Bug | Behavior does not match intended design | Bug | BUG: | BUG: Profile Save Fails on Mobile |
 | NFR | System quality attribute improvement | Task | NFR: | NFR: Enforce 6MB Attachment Limit |
