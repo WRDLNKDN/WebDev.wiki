@@ -287,6 +287,8 @@ Rules:
 - Epics are not sized.
 - Spikes are sized but must remain time-boxed.
 - Size reflects engineering effort and system impact, not urgency.
+- Epics must not carry story points used for velocity tracking.
+- Only implementable work items are sized.
 
 Full sizing definitions live in the separate "Story Point Sizing Model" document.
 
