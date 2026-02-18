@@ -1,4 +1,4 @@
-# Work Item Type Mapping Policy
+# Work Item Governance Policy
 
 ## Purpose
 
@@ -8,9 +8,17 @@ GitHub supports three native issue types:
 - Bug
 - Task
 
-WRDLNKDN uses additional internal concepts such as Epics, NFRs, UXUE, Spikes, Infrastructure, Refactor, Documentation, and Information Architecture (IA).
+WRDLNKDN uses additional internal concepts such as Epics, NFRs, UXUE, IA, Spikes, Refactor, Infrastructure, Documentation, and QA.
 
-This document defines how those internal concepts map into GitHub’s available types to ensure consistency, clarity, scalability, and clean reporting across all repositories.
+This document defines how internal concepts map to GitHub’s native issue types and how work is governed across repositories.
+
+This policy ensures:
+
+- Consistent classification
+- Clear title prefix usage
+- Clean filtering and reporting
+- Scalable backlog structure
+- Contributor onboarding clarity
 
 This policy applies to all contributors.
 
@@ -24,7 +32,7 @@ Ask:
 
 1. Does this change what the system does?
 2. Does this change how users navigate or understand the system?
-3. Does this change how well the system performs?
+3. Does this improve system quality or structure?
 4. Or is something broken?
 
 Use the mapping table below to determine the correct GitHub type and required title prefix.
@@ -45,6 +53,7 @@ Use the mapping table below to determine the correct GitHub type and required ti
 | Refactor | Internal cleanup without behavior change | Task | REFACTOR: | REFACTOR: Normalize Avatar Service Layer |
 | Infrastructure | Deployment, CI/CD, hosting, environments | Task | INFRA: | INFRA: Configure Vercel Production Environment |
 | Documentation | Governance, wiki, contributor docs | Task | DOCS: | DOCS: Update Legal Footer Links |
+| QA | Structured test validation work | Task | QA: | QA: Join Flow Baseline |
 
 ---
 
@@ -52,7 +61,7 @@ Use the mapping table below to determine the correct GitHub type and required ti
 
 ## Feature
 
-Use Feature when the work delivers new or modified system behavior OR changes how users navigate or experience the system.
+Use Feature when work delivers new or modified system behavior OR changes how users navigate or experience the system.
 
 Includes:
 
@@ -60,7 +69,7 @@ Includes:
 - Business logic changes
 - API additions
 - UX improvements
-- Copy changes that affect interaction
+- Copy changes affecting interaction
 - Information Architecture updates
 - Route changes
 - Navigation changes
@@ -81,6 +90,7 @@ Includes:
 - Rendering defects
 - Authentication failures
 - Data corruption
+- Redirect loops
 
 A Bug restores intended behavior. It does not introduce new behavior.
 
@@ -99,6 +109,7 @@ This includes:
 - Infrastructure work
 - Governance updates
 - Documentation updates
+- QA validation work
 
 ---
 
@@ -114,8 +125,11 @@ Mapping:
 - Type: Task
 - Title Prefix: EPIC:
 
-Epics must link to all child issues.
-Epics do not contain implementation details. Those belong in child issues.
+Rules:
+- Epics must link to all child issues.
+- Epics do not contain implementation details.
+- Epics are not sized.
+- Epics remain open until all child issues are complete.
 
 ---
 
@@ -143,13 +157,13 @@ NFRs improve how well the system operates.
 
 ## UXUE (User Experience / User Engineering)
 
-UXUE issues improve user experience without introducing new core business functionality.
+UXUE issues improve user interaction, clarity, and consistency.
 
 Mapping:
 - Type: Feature
 - Title Prefix: UXUE:
 
-UXUE changes user interaction and is therefore classified as Feature.
+UXUE changes user experience and is therefore classified as Feature.
 
 ---
 
@@ -167,7 +181,9 @@ Mapping:
 - Type: Feature
 - Title Prefix: IA:
 
-If navigation structure or route architecture changes, it is IA and classified as Feature.
+If navigation structure or route architecture changes, it is IA.
+
+Canonical IA definitions live in the separate "Canonical Information Architecture" document.
 
 ---
 
@@ -180,7 +196,6 @@ Mapping:
 - Title Prefix: SPIKE:
 
 A Spike must define:
-
 - The question being investigated
 - The expected outcome
 - The time boundary
@@ -221,10 +236,94 @@ Mapping:
 
 ---
 
+## QA
+
+QA issues define structured validation of implemented behavior.
+
+Mapping:
+- Type: Task
+- Title Prefix: QA:
+
+QA issues do not introduce functionality.  
+They verify correctness against specification.
+
+---
+
 # Decision Guide
 
 If the work:
 
-Adds new capability → Feature
+Adds new capability → Feature  
+Changes navigation or routes → Feature with IA prefix  
+Improves user interaction → Feature with UXUE prefix  
+Improves system quality → Task with NFR prefix  
+Fixes broken behavior → Bug  
+Groups related work → Task with EPIC prefix  
+Investigates feasibility → Task with SPIKE prefix  
+Improves internal code only → Task with REFACTOR prefix  
+Updates hosting or deployment → Task with INFRA prefix  
+Updates governance or wiki → Task with DOCS prefix  
+Validates behavior → Task with QA prefix  
 
-Changes navigation or routes → F
+---
+
+# Story Point Sizing Model
+
+Effort estimation follows a modified Fibonacci scale.
+
+1 point = 2 hours of focused engineering time.
+
+Sizes:
+
+XS = 1 point = 2 hours  
+S  = 3 points = 6 hours  
+M  = 8 points = 16 hours  
+L  = 21 points = 42 hours  
+XL = 32 points = 64 hours  
+
+Rules:
+
+- If work exceeds 32 points, it must be broken down.
+- Epics are not sized.
+- Spikes are sized but must remain time-boxed.
+- Size reflects engineering effort and system impact, not urgency.
+
+Full sizing definitions live in the separate "Story Point Sizing Model" document.
+
+---
+
+# Governance Rules
+
+1. The GitHub Type field must contain only:
+   - Feature
+   - Bug
+   - Task
+
+2. Title prefixes are mandatory for:
+   - EPIC
+   - NFR
+   - UXUE
+   - IA
+   - SPIKE
+   - REFACTOR
+   - INFRA
+   - DOCS
+   - QA
+
+3. Do not invent new GitHub types.
+
+4. Do not duplicate prefix meaning inside the Type field.
+
+5. If classification is unclear:
+   - Default to Feature for behavior
+   - Default to Task for quality or structure
+   - Default to Bug for defects
+
+---
+
+# Related Governance Documents
+
+- Canonical Information Architecture
+- Story Point Sizing Model
+
+Operational clarity is part of platform integrity.
