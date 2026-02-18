@@ -8,7 +8,7 @@ GitHub supports three native issue types:
 - Bug
 - Task
 
-WRDLNKDN uses additional internal concepts such as Epics, NFRs, UXUE, Spikes, and Infrastructure work.
+WRDLNKDN uses additional internal concepts such as Epics, NFRs, UXUE, Spikes, Infrastructure, Refactor, Documentation, and Information Architecture (IA).
 
 This document defines how those internal concepts map into GitHub’s available types to ensure consistency, clarity, scalability, and clean reporting across all repositories.
 
@@ -23,10 +23,11 @@ Classify work based on the nature of the change.
 Ask:
 
 1. Does this change what the system does?
-2. Or does this change how well the system does it?
-3. Or is something broken?
+2. Does this change how users navigate or understand the system?
+3. Does this change how well the system performs?
+4. Or is something broken?
 
-Use the mapping table below to determine the correct GitHub type and title prefix.
+Use the mapping table below to determine the correct GitHub type and required title prefix.
 
 ---
 
@@ -34,8 +35,9 @@ Use the mapping table below to determine the correct GitHub type and title prefi
 
 | Internal Concept | What It Represents | GitHub Type | Required Title Prefix | Example |
 |------------------|-------------------|-------------|----------------------|---------|
-| Functional Feature | New or changed system behavior | Feature | FEAT: | Create Guild Directory Filter Panel |
+| Functional Feature | New or changed system behavior | Feature | FEAT: | FEAT: Create Guild Directory Filter Panel |
 | UXUE | User experience or interaction improvement | Feature | UXUE: | UXUE: Rename Edit Signal to Edit Profile |
+| IA | Structural navigation or route changes | Feature | IA: | IA: Add Directory as Canonical Surface |
 | Bug | Behavior does not match intended design | Bug | BUG: | BUG: Profile Save Fails on Mobile |
 | NFR | System quality attribute improvement | Task | NFR: | NFR: Enforce 6MB Attachment Limit |
 | Epic | Container for related work | Task | EPIC: | EPIC: MVP Chat |
@@ -50,7 +52,7 @@ Use the mapping table below to determine the correct GitHub type and title prefi
 
 ## Feature
 
-Use Feature when the work delivers new or modified system behavior.
+Use Feature when the work delivers new or modified system behavior OR changes how users navigate or experience the system.
 
 Includes:
 
@@ -58,10 +60,12 @@ Includes:
 - Business logic changes
 - API additions
 - UX improvements
-- Copy changes that affect user interaction
-- Information architecture updates
+- Copy changes that affect interaction
+- Information Architecture updates
+- Route changes
+- Navigation changes
 
-If a user can do something new or differently because of this issue, it is a Feature.
+If a user can do something new, differently, or more clearly because of this issue, it is a Feature.
 
 ---
 
@@ -111,7 +115,6 @@ Mapping:
 - Title Prefix: EPIC:
 
 Epics must link to all child issues.
-
 Epics do not contain implementation details. Those belong in child issues.
 
 ---
@@ -142,19 +145,29 @@ NFRs improve how well the system operates.
 
 UXUE issues improve user experience without introducing new core business functionality.
 
-Examples:
-
-- Wording changes
-- Layout refinements
-- Modal renaming
-- Flow simplification
-- UI consistency updates
-
 Mapping:
 - Type: Feature
 - Title Prefix: UXUE:
 
-UXUE changes user interaction, so it is classified as Feature.
+UXUE changes user interaction and is therefore classified as Feature.
+
+---
+
+## IA (Information Architecture)
+
+IA issues define or modify:
+
+- Canonical routes
+- Surface naming
+- Navigation structure
+- Public vs authenticated boundaries
+- Mental model clarity
+
+Mapping:
+- Type: Feature
+- Title Prefix: IA:
+
+If navigation structure or route architecture changes, it is IA and classified as Feature.
 
 ---
 
@@ -214,55 +227,4 @@ If the work:
 
 Adds new capability → Feature
 
-Improves system quality → Task with NFR prefix
-
-Fixes broken behavior → Bug
-
-Groups related work → Task with EPIC prefix
-
-Investigates feasibility → Task with SPIKE prefix
-
-Improves layout or wording → Feature with UXUE prefix
-
-Cleans up internal code only → Task with REFACTOR prefix
-
----
-
-# Governance Rules
-
-1. The GitHub Type field must contain only:
-   - Feature
-   - Bug
-   - Task
-
-2. Title prefixes are mandatory for:
-   - EPIC
-   - NFR
-   - UXUE
-   - SPIKE
-   - REFACTOR
-   - INFRA
-   - DOCS
-
-3. Do not invent new GitHub types.
-
-4. Do not duplicate prefix meaning inside the Type field.
-
-5. If classification is unclear, default to:
-   - Feature for behavior
-   - Task for quality or structure
-   - Bug for defects
-
----
-
-# Why This Matters
-
-Consistent classification:
-
-- Enables clean filtering and reporting
-- Prevents taxonomy sprawl
-- Improves contributor onboarding
-- Supports long-term architectural governance
-- Keeps WRDLNKDN scalable
-
-Operational clarity is part of platform integrity.
+Changes navigation or routes → F
