@@ -1,3 +1,4 @@
+
 # Information Architecture
 
 ## Purpose
@@ -18,6 +19,8 @@ This is the single source of truth for routing and navigation.
 
 All Epics and work items must align with this document.
 
+No new surface may be implemented without updating this document.
+
 ---
 
 # Core Surfaces
@@ -33,9 +36,10 @@ WRDLNKDN consists of the following first-class surfaces:
 - Profile (Public identity surface)
 - Dashboard (Private control surface)
 
-Notifications exist within Dashboard as a private control surface component.
+Notifications exist within Dashboard as a private control component.
 
 No surface may collapse into another.
+No surface may duplicate another surface’s responsibility.
 
 ---
 
