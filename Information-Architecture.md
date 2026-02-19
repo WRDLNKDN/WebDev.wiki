@@ -1,8 +1,8 @@
-# Information Architecture – Canonical Baseline
+# Information Architecture
 
 ## Purpose
 
-This document defines the canonical Information Architecture (IA) for WRDLNKDN.
+This document defines the Information Architecture (IA) for WRDLNKDN.
 
 It establishes:
 
