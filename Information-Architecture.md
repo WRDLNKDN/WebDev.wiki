@@ -32,6 +32,8 @@ WRDLNKDN consists of the following first-class surfaces:
 - Profile (Public identity surface)
 - Dashboard (Private control surface)
 
+Notifications exist within Dashboard as a private control surface component.
+
 No surface may collapse into another.
 
 ---
@@ -52,7 +54,7 @@ No surface may collapse into another.
 │   └── route: /directory
 │
 ├── events (Authenticated)
-│   └── route: /events
+│   ├── route: /events
 │   └── route: /events/:id
 │
 ├── profile (Public)
@@ -95,6 +97,11 @@ Private control surface.
 Never public.  
 Used for settings, notifications, private controls.
 
+Notifications  
+Private, in-app activity signals.  
+Accessible only via `/dashboard/notifications`.  
+Not a standalone primary surface.
+
 ---
 
 # Surface Responsibilities
@@ -134,6 +141,7 @@ Feed must not:
 - Render people list
 - Replace Directory
 - Include algorithmic ranking
+- Surface private notification logic
 
 ## Directory
 
@@ -183,6 +191,8 @@ Profile is expressive and portfolio-first.
 
 Private control surface.
 
+Includes:
+
 - Notifications
 - Settings
 - Intent
@@ -190,6 +200,26 @@ Private control surface.
 - Account management
 
 Dashboard is not public identity.
+
+## Notifications
+
+Private, contextual activity signals for the authenticated member.
+
+- Reaction received
+- Comment received
+- Mention
+- Event-related activity
+- Chat-related activity (if applicable)
+
+Notifications must:
+
+- Be deterministic
+- Be ordered by created timestamp
+- Not use engagement ranking
+- Not be exposed publicly
+- Not replace Feed
+
+Unread indicators may appear in navigation, but do not create a new primary surface.
 
 ---
 
@@ -206,6 +236,8 @@ Dashboard is not public identity.
 - Directory
 - Events
 - Dashboard
+
+Notifications are accessed through Dashboard.
 
 Profile is accessed via:
 - Avatar click
@@ -224,6 +256,8 @@ Profile is accessed via:
 - `/profile/:handle` → No primary nav highlight
 - `/join` → Join highlighted (logged-out only)
 
+Notifications follow Dashboard active state.
+
 ---
 
 # Governance Constraints
@@ -236,7 +270,8 @@ Profile is accessed via:
 6. Legacy terms must not appear:
    - "Signup" replaced with "Join"
    - "Directory" must not be renamed to "Feed"
-7. All new surfaces require IA update before implementation.
+7. Notifications remain a private Dashboard surface.
+8. All new surfaces require IA update before implementation.
 
 ---
 
@@ -248,6 +283,7 @@ Feed → EPIC: Feed (Content & Activity Surface)
 Directory → EPIC: Directory (Member Discovery Surface)  
 Events → EPIC: Events (Community Gathering Surface)  
 Profile/Dashboard → EPIC: Home Dashboard (Profile-Centric Landing Experience)  
+Notifications → EPIC: Notifications (In-App Activity Signals)  
 Chat → EPIC: MVP Chat  
 
 ---
