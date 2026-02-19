@@ -40,7 +40,7 @@ No surface may collapse into another.
 
 # Canonical Route Tree
 
-/
+
 ├── home (Public)
 │   └── route: /
 │
