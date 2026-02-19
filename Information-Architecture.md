@@ -1,25 +1,26 @@
-
 # Information Architecture
 
 ## Purpose
 
-This document defines the Information Architecture (IA) for WRDLNKDN.
+This document defines the canonical Information Architecture (IA) for WRDLNKDN.
 
-It establishes:
+It governs:
 
-- Official surfaces
+- Surface definitions
 - Canonical routes
 - Public vs authenticated boundaries
 - Navigation model
-- Active state rules
-- Surface responsibilities
+- Active state behavior
+- Cross-surface interaction rules
+- Data ownership and access boundaries
+- Deterministic ordering rules
+- URL behavior rules
+- Error boundary philosophy
 - Governance constraints
 
-This is the single source of truth for routing and navigation.
+This document is the architectural authority for routing and surface separation.
 
-All Epics and work items must align with this document.
-
-No new surface may be implemented without updating this document.
+No new surface, route, or navigation pattern may be introduced without updating this document.
 
 ---
 
@@ -38,8 +39,9 @@ WRDLNKDN consists of the following first-class surfaces:
 
 Notifications exist within Dashboard as a private control component.
 
-No surface may collapse into another.
-No surface may duplicate another surface’s responsibility.
+Each surface has a distinct responsibility.  
+No surface may collapse into another.  
+No surface may duplicate another surface’s primary responsibility.
 
 ---
 
