@@ -29,6 +29,7 @@ WRDLNKDN consists of the following first-class surfaces:
 - Feed (Authenticated)
 - Directory (Authenticated)
 - Events (Authenticated)
+- Chat (Authenticated)
 - Profile (Public identity surface)
 - Dashboard (Private control surface)
 
@@ -57,6 +58,10 @@ No surface may collapse into another.
 ├── events (Authenticated)
 │   ├── route: /events
 │   └── route: /events/:id
+│
+├── chat (Authenticated)
+│   ├── route: /chat
+│   └── route: /chat/:roomId
 │
 ├── profile (Public)
 │   └── route: /profile/:handle
