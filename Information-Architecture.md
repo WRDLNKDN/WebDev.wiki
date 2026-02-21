@@ -47,38 +47,40 @@ No surface may duplicate another surface’s primary responsibility.
 
 # Canonical Route Tree
 
+```text
 WRDLNKDN
 
-├── home (Public)
-│   └── route: /
-│
-├── join (Public)
-│   └── route: /join
-│
-├── feed (Authenticated)
-│   └── route: /feed
-│
-├── directory (Authenticated)
-│   └── route: /directory
-│
-├── events (Authenticated)
-│   ├── route: /events
-│   └── route: /events/:id
-│
-├── chat (Authenticated)
-│   ├── route: /chat
-│   └── route: /chat/:roomId
-│
-├── profile (Public)
-│   └── route: /profile/:handle
-│
-└── dashboard (Authenticated)
-    ├── route: /dashboard
-    ├── route: /dashboard/profile
-    ├── route: /dashboard/activity
-    ├── route: /dashboard/intent
-    ├── route: /dashboard/notifications
-    └── route: /dashboard/settings
+|-- home (Public)
+|   `-- route: /
+|
+|-- join (Public)
+|   `-- route: /join
+|
+|-- feed (Authenticated)
+|   `-- route: /feed
+|
+|-- directory (Authenticated)
+|   `-- route: /directory
+|
+|-- events (Authenticated)
+|   |-- route: /events
+|   `-- route: /events/:id
+|
+|-- chat (Authenticated)
+|   |-- route: /chat
+|   `-- route: /chat/:roomId
+|
+|-- profile (Public)
+|   `-- route: /profile/:handle
+|
+`-- dashboard (Authenticated)
+    |-- route: /dashboard
+    |-- route: /dashboard/profile
+    |-- route: /dashboard/activity
+    |-- route: /dashboard/intent
+    |-- route: /dashboard/notifications
+    `-- route: /dashboard/settings
+```
 
 Routes must match navigation labels exactly.
 
