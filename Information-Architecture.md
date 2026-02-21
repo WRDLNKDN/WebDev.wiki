@@ -47,7 +47,7 @@ No surface may duplicate another surface’s primary responsibility.
 
 # Canonical Route Tree
 
-/
+
 ├── home (Public)
 │   └── route: /
 │
