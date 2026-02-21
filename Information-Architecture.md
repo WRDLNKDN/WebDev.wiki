@@ -47,6 +47,7 @@ No surface may duplicate another surface’s primary responsibility.
 
 # Canonical Route Tree
 
+WRDLNKDN
 
 ├── home (Public)
 │   └── route: /
@@ -73,11 +74,11 @@ No surface may duplicate another surface’s primary responsibility.
 │
 └── dashboard (Authenticated)
     ├── route: /dashboard
-    ├── /dashboard/profile
-    ├── /dashboard/activity
-    ├── /dashboard/intent
-    ├── /dashboard/notifications
-    └── /dashboard/settings
+    ├── route: /dashboard/profile
+    ├── route: /dashboard/activity
+    ├── route: /dashboard/intent
+    ├── route: /dashboard/notifications
+    └── route: /dashboard/settings
 
 Routes must match navigation labels exactly.
 
@@ -85,17 +86,17 @@ Routes must match navigation labels exactly.
 
 # Access Boundary Matrix
 
-Surface | Public | Auth Required | Owner-Scoped | Role-Scoped
-------- | ------ | ------------- | ------------ | ----------
-Home | Yes | No | No | No
-Join | Yes | Partial | No | No
-Feed | No | Yes | No | No
-Directory | No | Yes | No | No
-Events | No | Yes | Partial | No
-Chat | No | Yes | Room-Scoped | Yes
-Profile | Yes | No | Yes | No
-Dashboard | No | Yes | Yes | No
-Notifications | No | Yes | Yes | No
+Surface        | Public | Auth Required | Owner-Scoped | Role-Scoped
+---------------|--------|---------------|--------------|-------------
+Home           | Yes    | No            | No           | No
+Join           | Yes    | Partial       | No           | No
+Feed           | No     | Yes           | No           | No
+Directory      | No     | Yes           | No           | No
+Events         | No     | Yes           | Partial      | No
+Chat           | No     | Yes           | Room-Scoped  | Yes
+Profile        | Yes    | No            | Yes          | No
+Dashboard      | No     | Yes           | Yes          | No
+Notifications  | No     | Yes           | Yes          | No
 
 ---
 
@@ -259,14 +260,14 @@ Unread indicators may appear in navigation but do not create a new surface.
 
 # Cross-Surface Interaction Rules
 
-- Feed → Profile allowed.
-- Feed → Chat allowed (if connection exists).
-- Directory → Profile allowed.
-- Directory → Chat allowed (if connection exists).
-- Events → Chat allowed where contextually relevant.
-- Notifications → Source surface allowed.
-- Chat → Profile allowed.
-- Chat → Feed not allowed.
+- Feed → Profile allowed
+- Feed → Chat allowed if connection exists
+- Directory → Profile allowed
+- Directory → Chat allowed if connection exists
+- Events → Chat allowed where contextually relevant
+- Notifications → Source surface allowed
+- Chat → Profile allowed
+- Chat → Feed not allowed
 
 No surface may embed another surface’s primary function.
 
@@ -275,25 +276,30 @@ No surface may embed another surface’s primary function.
 # Data Ownership Model
 
 Public Data:
+
 - Profile identity fields
-- Public posts (if applicable)
-- Public event metadata (if applicable)
+- Public posts if applicable
+- Public event metadata if applicable
 
 Authenticated Data:
+
 - Feed content
 - Directory membership visibility
 - Events participation
 
 Private Data:
+
 - Dashboard settings
 - Notifications
-- Chat messages (room-scoped)
+- Chat messages room-scoped
 
 Room-Scoped Data:
+
 - Chat messages
 - Room membership list
 
 Owner-Scoped Data:
+
 - Profile editing
 - Dashboard configuration
 
@@ -322,48 +328,48 @@ Applies to:
 
 # URL Behavior Rules
 
-- /join redirects authenticated users appropriately.
-- /dashboard may redirect to a default dashboard sub-route.
-- /chat may redirect to the last active room.
-- /profile/:handle never auto-redirects to Dashboard.
-- Unauthorized access returns a deterministic 403 state.
+- /join redirects authenticated users appropriately
+- /dashboard may redirect to a default dashboard sub-route
+- /chat may redirect to the last active room
+- /profile/:handle never auto-redirects to Dashboard
+- Unauthorized access returns a deterministic 403 state
 
 ---
 
 # Error Boundary Philosophy
 
-403: Auth required or access denied.
-404: Resource not found.
-Deleted content renders a safe placeholder.
-Suspended users lose access immediately.
-Deleted accounts are anonymized but data integrity is preserved.
-No surface may expose raw database errors.
+403: Auth required or access denied
+404: Resource not found
+Deleted content renders a safe placeholder
+Suspended users lose access immediately
+Deleted accounts are anonymized but data integrity is preserved
+No surface may expose raw database errors
 
 ---
 
 # Governance Constraints
 
-1. No surface duplication.
-2. OAuth entry occurs only at /join.
-3. Deterministic ordering must be enforced at the data layer.
-4. Chat is membership-scoped and not publicly discoverable.
-5. Notifications remain private under Dashboard.
-6. No engagement amplification is permitted.
-7. No new surface may be introduced without IA update.
-8. Role-based enforcement must be consistent across all surfaces.
+1. No surface duplication
+2. OAuth entry occurs only at /join
+3. Deterministic ordering must be enforced at the data layer
+4. Chat is membership-scoped and not publicly discoverable
+5. Notifications remain private under Dashboard
+6. No engagement amplification permitted
+7. No new surface may be introduced without IA update
+8. Role-based enforcement must be consistent across all surfaces
 
 ---
 
 # Surface-to-Epic Mapping
 
-Home → EPIC: Home
-Join → EPIC: Join
-Feed → EPIC: Feed
-Directory → EPIC: Directory
-Events → EPIC: Events
-Chat → EPIC: MVP Chat
+Home              → EPIC: Home
+Join              → EPIC: Join
+Feed              → EPIC: Feed
+Directory         → EPIC: Directory
+Events            → EPIC: Events
+Chat              → EPIC: MVP Chat
 Profile/Dashboard → EPIC: Home Dashboard
-Notifications → EPIC: Notifications
+Notifications     → EPIC: Notifications
 
 ---
 
