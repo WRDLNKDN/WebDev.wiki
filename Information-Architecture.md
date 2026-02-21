@@ -47,7 +47,7 @@ No surface may duplicate another surface’s primary responsibility.
 
 # Canonical Route Tree
 
-```text
+<pre>
 WRDLNKDN
 
 |-- home (Public)
@@ -80,7 +80,7 @@ WRDLNKDN
     |-- route: /dashboard/intent
     |-- route: /dashboard/notifications
     `-- route: /dashboard/settings
-```
+</pre>
 
 Routes must match navigation labels exactly.
 
