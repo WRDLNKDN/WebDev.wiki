@@ -275,11 +275,10 @@ Effort estimation follows a modified Fibonacci scale.
 
 Sizes:
 
-XS = 1 point = 2 hours  
-S  = 3 points = 6 hours  
-M  = 8 points = 16 hours  
-L  = 21 points = 42 hours  
-XL = 32 points = 64 hours  
+We observe a 1 to 1 mapping of story points to man-hours.
+XS = 1 point = 1 hours  
+etc.
+
 
 Rules:
 
