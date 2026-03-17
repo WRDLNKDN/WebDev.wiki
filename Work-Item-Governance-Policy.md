@@ -184,22 +184,41 @@ Priority must always be interpreted within context:
 
 Order of interpretation:
 
-1. Milestone (Phase)  
-2. Labels  
-3. Priority  
+1. Milestone (Phase)
+2. Demo label
+3. Priority label
+4. Priority number
 
 Priority does not stand alone.
 
 Examples:
 
-- Phase 1 + Demo + Priority 0  
-  = Beta demo-related work, completed after demo-critical items  
+- Phase 1 + Demo + Pri:Must + Priority 0  
+  = first work to do for the Beta demo within that milestone context
 
-- Phase 2 + Pri:Must  
-  = MVP must-have work  
+- Phase 1 + Demo + Pri:Should + Priority 0  
+  = should-have Beta demo work, sequenced after Demo Must items
 
-- Phase Future + Pri:Could  
-  = Future optional work  
+- Phase 1 + Demo + Pri:Could + Priority 0  
+  = could-have Beta demo work, sequenced after Demo Must and Demo Should items
+
+- Phase 2 + Pri:Must + Priority 0  
+  = first must-have MVP work within that milestone context
+
+- Phase Future + Pri:Could + Priority 0  
+  = highest-priority could item within Future, but still lower than active milestone work
+
+Interpretation rule:
+
+- Milestone sets the planning bucket
+- Demo label indicates upcoming demo relevance
+- Priority label sets importance within that bucket:
+  - Pri:Must
+  - Pri:Should
+  - Pri:Could
+- Priority number orders items within the same milestone + demo/label grouping
+
+This means Priority 0 is not globally highest or lowest on its own. It is read only within its milestone and label context.
 
 ---
 
