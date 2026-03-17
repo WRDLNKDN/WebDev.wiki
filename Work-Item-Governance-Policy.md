@@ -273,9 +273,9 @@ Rules:
 
 - Always assign a Parent (Epic)  
 - Determine Parent by:
-  - Identifying the **surface name** (e.g., Profile, Chat, Directory, Feed)  
+  - Identifying the surface name  
   - Searching GitHub for that surface  
-  - Selecting the corresponding **EPIC**  
+  - Selecting the Epic that matches that surface  
 
 ---
 
@@ -288,8 +288,7 @@ Rules:
 
 ## Status
 
-- Set Status = **Ready** when the issue is fully defined and ready for development  
-- Do not set to Ready if requirements are unclear  
+- Set Status = Ready when the issue is fully defined and ready for development  
 
 ---
 
@@ -301,6 +300,54 @@ Rules:
 Examples:  
 - SPIKE: FEATURE: Evaluate Repost Strategy  
 - UXUE: BUG: Fix Comment Overflow  
+
+---
+
+# Phase, Milestone, Label, and Priority Model
+
+## Phases
+
+- Phase 1 = Beta  
+- Phase 2 = MVP  
+- Phase Future = any work beyond MVP  
+
+Phases are transient planning constructs and may shift as priorities evolve.
+
+---
+
+## Demo Labeling
+
+- Any work needed for an upcoming demo should be labeled:  
+  **demo**
+
+This label is transient and should be used to reflect near-term presentation or demo needs.
+
+---
+
+## Priority Interpretation
+
+Priority must be read **within the context of Milestones first, then Labels, and Priority last**.
+
+Priority does not stand alone and should not be interpreted globally without its milestone and label context.
+
+Order of interpretation:
+
+1. Milestone  
+2. Labels  
+3. Priority  
+
+Examples:
+
+- **Phase 1 + label demo + Priority 0**  
+  means Beta work that is demo-related, but should be completed **after the immediate demo musts**
+
+- **Phase 2 + no demo label + Priority 0**  
+  means MVP work with lower sequencing priority within that milestone/label context
+
+- **Phase Future + Priority 0**  
+  does not outrank Phase 1 or Phase 2 work simply because it has a 0 priority
+
+Priority is relative within the planning bucket it belongs to.
 
 ---
 
