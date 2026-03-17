@@ -43,7 +43,7 @@ Ask:
 |------------------|-------------------|-------------|----------------------|---------|
 | Bug | Behavior does not match intended design | Bug | BUG: | BUG: Profile Save Fails on Mobile |
 | Documentation | Governance, wiki, contributor docs | Task | DOCS: | DOCS: Update Legal Footer Links |
-| Epic | Container for related work | Task | EPIC: | EPIC: MVP Chat |
+| Epic | Container for related work | Task | EPIC: | EPIC: Chat |
 | Functional Feature | New or changed system behavior | Feature | FEAT: | FEAT: Create Guild Directory Filter Panel |
 | IA | Structural navigation or route changes | Feature | IA: | IA: Add Directory as Canonical Surface |
 | Infrastructure | Deployment, CI/CD, hosting, environments | Task | INFRA: | INFRA: Configure Vercel Production Environment |
