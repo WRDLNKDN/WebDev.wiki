@@ -55,6 +55,26 @@ Ask:
 
 ---
 
+# Type Definitions
+
+## Feature
+
+Use Feature when work delivers new or modified system behavior OR changes how users navigate or experience the system.
+
+---
+
+## Bug
+
+Use Bug when behavior does not match intended design or specification.
+
+---
+
+## Task
+
+Use Task for work that does not directly introduce new user-facing functionality.
+
+---
+
 # Sizing Model
 
 Sizing is predefined and should be selected, not estimated.
@@ -73,7 +93,7 @@ Sizing is predefined and should be selected, not estimated.
 
 - Always assign a Parent (Epic)  
 - Determine Parent by:
-  - Identifying the surface name  
+  - Identifying the surface name (e.g., Profile, Chat, Feed, Directory)  
   - Searching GitHub for that surface  
   - Selecting the Epic that matches that surface  
 
@@ -88,14 +108,20 @@ Sizing is predefined and should be selected, not estimated.
 
 ## Status
 
-- Set Status = Ready when the issue is fully defined and ready for development  
+Status must follow these definitions:
+
+- Backlog = not ready for development  
+- Ready = ready to be picked up by the respective team  
+- In Progress = actively being worked by the respective team  
+- In Review = ready for review and assigned back to the opener  
+- Done = completed and will automatically be Closed once review is finalized  
 
 ---
 
 ## Title Prefix Rules
 
 - Prefixes are mandatory  
-- Multiple prefixes are allowed  
+- Multiple prefixes are allowed and stackable  
 
 Examples:  
 - SPIKE: FEATURE: Evaluate Repost Strategy  
@@ -103,7 +129,9 @@ Examples:
 
 ### Security Prefix
 
-- Use prefix: **SECURITY:** for any work item requiring special security review  
+- SECURITY: is a prefix (not a label)  
+- Must be used for any work item requiring special security review  
+- Can be combined with other prefixes  
 
 Examples:  
 - SECURITY: FEAT: Add Auth Rate Limiting  
@@ -123,7 +151,7 @@ Examples:
 
 ## Labels (Strict Enforcement)
 
-The following are the **ONLY allowed labels**:
+The following are the ONLY allowed labels:
 
 - Demo  
 - Pri:Must  
@@ -136,25 +164,26 @@ No additional labels should be created or used.
 
 ## Demo Labeling
 
-- Any work needed for an upcoming demo should be labeled: **Demo**  
-- This label is transient  
+- Any work required for an upcoming demo must be labeled: Demo  
 
 ---
 
 ## Priority Interpretation
 
-Priority must be read **within the context of Milestones first, then Labels, and Priority last**.
+Priority must always be interpreted within context:
 
 Order of interpretation:
 
-1. Milestone  
+1. Milestone (Phase)  
 2. Labels  
 3. Priority  
+
+Priority does not stand alone.
 
 Examples:
 
 - Phase 1 + Demo + Priority 0  
-  = Beta demo-related work, completed after demo musts  
+  = Beta demo-related work, completed after demo-critical items  
 
 - Phase 2 + Pri:Must  
   = MVP must-have work  
@@ -162,34 +191,38 @@ Examples:
 - Phase Future + Pri:Could  
   = Future optional work  
 
-Priority is always relative to its milestone and label context.
-
 ---
 
 # Governance Rules
 
-1. GitHub Type must be:
+1. GitHub Type must contain only one native type:
    - Feature  
    - Bug  
    - Task  
 
-2. Title prefixes are required  
+2. Title prefixes must follow the canonical mapping  
 
-3. Multiple prefixes allowed  
+3. Multiple prefixes may be used when appropriate  
 
 4. Do not invent new GitHub types  
 
 5. Do not use labels outside the approved set  
 
-6. If classification is unclear:  
-   - Feature = behavior  
-   - Task = structure/quality  
-   - Bug = defect  
+6. Parent must always be assigned using the surface → Epic mapping approach  
+
+7. Set Assignee if known  
+
+8. Set Status according to defined lifecycle rules  
+
+9. Epics are not sized; all implementable work must use the standard size field  
+
+10. Priority must be interpreted within milestone and label context  
 
 ---
 
 # Related Governance Documents
 
-- Canonical Information Architecture  https://github.com/WRDLNKDN/WebDev/wiki/Information-Architecture
+- Canonical Information Architecture  
+  https://github.com/WRDLNKDN/WebDev/wiki/Information-Architecture  
 
 Operational clarity is part of platform integrity.
