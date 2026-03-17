@@ -41,18 +41,18 @@ Ask:
 
 | Internal Concept | What It Represents | GitHub Type | Required Title Prefix | Example |
 |------------------|-------------------|-------------|----------------------|---------|
-| Functional Feature | New or changed system behavior | Feature | FEAT: | FEAT: Create Guild Directory Filter Panel |
-| UXUE | User experience or interaction improvement | Feature | UXUE: | UXUE: Rename Edit Signal to Edit Profile |
-| IA | Structural navigation or route changes | Feature | IA: | IA: Add Directory as Canonical Surface |
 | Bug | Behavior does not match intended design | Bug | BUG: | BUG: Profile Save Fails on Mobile |
-| NFR | System quality attribute improvement | Task | NFR: | NFR: Enforce 6MB Attachment Limit |
-| Epic | Container for related work | Task | EPIC: | EPIC: MVP Chat |
-| Spike | Time-boxed research or investigation | Task | SPIKE: | SPIKE: Evaluate Supabase RLS Strategy |
-| Refactor | Internal cleanup without behavior change | Task | REFACTOR: | REFACTOR: Normalize Avatar Service Layer |
-| Infrastructure | Deployment, CI/CD, hosting, environments | Task | INFRA: | INFRA: Configure Vercel Production Environment |
 | Documentation | Governance, wiki, contributor docs | Task | DOCS: | DOCS: Update Legal Footer Links |
+| Epic | Container for related work | Task | EPIC: | EPIC: MVP Chat |
+| Functional Feature | New or changed system behavior | Feature | FEAT: | FEAT: Create Guild Directory Filter Panel |
+| IA | Structural navigation or route changes | Feature | IA: | IA: Add Directory as Canonical Surface |
+| Infrastructure | Deployment, CI/CD, hosting, environments | Task | INFRA: | INFRA: Configure Vercel Production Environment |
+| NFR | System quality attribute improvement | Task | NFR: | NFR: Enforce 6MB Attachment Limit |
 | QA | Structured test validation work | Task | QA: | QA: Join Flow Baseline |
-
+| Refactor | Internal cleanup without behavior change | Task | REFACTOR: | REFACTOR: Normalize Avatar Service Layer |
+| Security | Work requiring security review, hardening, or risk mitigation | Task | SECURITY: | SECURITY: FEAT: Add Auth Rate Limiting |
+| Spike | Time-boxed research or investigation | Task | SPIKE: | SPIKE: Evaluate Supabase RLS Strategy |
+| UXUE | User experience or interaction improvement | Feature | UXUE: | UXUE: Rename Edit Signal to Edit Profile |
 ---
 
 # Type Definitions
