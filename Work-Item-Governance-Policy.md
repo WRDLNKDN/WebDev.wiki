@@ -190,6 +190,6 @@ Priority is always relative to its milestone and label context.
 
 # Related Governance Documents
 
-- Canonical Information Architecture  
+- Canonical Information Architecture  https://github.com/WRDLNKDN/WebDev/wiki/Information-Architecture
 
 Operational clarity is part of platform integrity.
