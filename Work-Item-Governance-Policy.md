@@ -116,6 +116,16 @@ Status must follow these definitions:
 - In Review = ready for review and assigned back to the opener  
 - Done = completed and will automatically be Closed once review is finalized  
 
+### Review Flow Behavior
+
+Once an item is set to **In Review** and reassigned:
+
+- The reviewing team member may:
+  - Move the item directly to **Done** (skipping additional review states), OR  
+  - Move the item back to **Ready** and reassign it to the original team for rework  
+
+- The reviewer may move the item through any valid status transitions as needed, except re-entering Review  
+
 ---
 
 ## Title Prefix Rules
