@@ -14,11 +14,11 @@ This document defines how internal concepts map to GitHub’s native issue types
 
 This policy ensures:
 
-- Consistent classification
-- Clear title prefix usage
-- Clean filtering and reporting
-- Scalable backlog structure
-- Contributor onboarding clarity
+- Consistent classification  
+- Clear title prefix usage  
+- Clean filtering and reporting  
+- Scalable backlog structure  
+- Contributor onboarding clarity  
 
 This policy applies to all contributors.
 
@@ -30,10 +30,10 @@ Classify work based on the nature of the change.
 
 Ask:
 
-1. Does this change what the system does?
-2. Does this change how users navigate or understand the system?
-3. Does this improve system quality or structure?
-4. Or is something broken?
+1. Does this change what the system does?  
+2. Does this change how users navigate or understand the system?  
+3. Does this improve system quality or structure?  
+4. Or is something broken?  
 
 Use the mapping table below to determine the correct GitHub type and required title prefix.
 
@@ -65,14 +65,14 @@ Use Feature when work delivers new or modified system behavior OR changes how us
 
 Includes:
 
-- New user capabilities
-- Business logic changes
-- API additions
-- UX improvements
-- Copy changes affecting interaction
-- Information Architecture updates
-- Route changes
-- Navigation changes
+- New user capabilities  
+- Business logic changes  
+- API additions  
+- UX improvements  
+- Copy changes affecting interaction  
+- Information Architecture updates  
+- Route changes  
+- Navigation changes  
 
 If a user can do something new, differently, or more clearly because of this issue, it is a Feature.
 
@@ -84,13 +84,13 @@ Use Bug when behavior does not match intended design or specification.
 
 Includes:
 
-- Runtime errors
-- Broken flows
-- Incorrect logic
-- Rendering defects
-- Authentication failures
-- Data corruption
-- Redirect loops
+- Runtime errors  
+- Broken flows  
+- Incorrect logic  
+- Rendering defects  
+- Authentication failures  
+- Data corruption  
+- Redirect loops  
 
 A Bug restores intended behavior. It does not introduce new behavior.
 
@@ -102,14 +102,14 @@ Use Task for work that does not directly introduce new user-facing functionality
 
 This includes:
 
-- Non-Functional Requirements
-- Epics
-- Spikes
-- Refactors
-- Infrastructure work
-- Governance updates
-- Documentation updates
-- QA validation work
+- Non-Functional Requirements  
+- Epics  
+- Spikes  
+- Refactors  
+- Infrastructure work  
+- Governance updates  
+- Documentation updates  
+- QA validation work  
 
 ---
 
@@ -119,17 +119,15 @@ This includes:
 
 Epics are containers for related issues.
 
-GitHub does not have a native Epic type.
+Mapping:  
+- Type: Task  
+- Title Prefix: EPIC:  
 
-Mapping:
-- Type: Task
-- Title Prefix: EPIC:
-
-Rules:
-- Epics must link to all child issues.
-- Epics do not contain implementation details.
-- Epics are not sized.
-- Epics remain open until all child issues are complete.
+Rules:  
+- Epics must link to all child issues  
+- Epics do not contain implementation details  
+- Epics are not sized  
+- Epics remain open until all child issues are complete  
 
 ---
 
@@ -137,21 +135,19 @@ Rules:
 
 NFRs define system quality attributes such as:
 
-- Performance
-- Security
-- Accessibility
-- Scalability
-- Observability
-- Logging
-- Compliance
-- Rate limiting
-- Data retention
+- Performance  
+- Security  
+- Accessibility  
+- Scalability  
+- Observability  
+- Logging  
+- Compliance  
+- Rate limiting  
+- Data retention  
 
-Mapping:
-- Type: Task
-- Title Prefix: NFR:
-
-NFRs improve how well the system operates.
+Mapping:  
+- Type: Task  
+- Title Prefix: NFR:  
 
 ---
 
@@ -159,11 +155,9 @@ NFRs improve how well the system operates.
 
 UXUE issues improve user interaction, clarity, and consistency.
 
-Mapping:
-- Type: Feature
-- Title Prefix: UXUE:
-
-UXUE changes user experience and is therefore classified as Feature.
+Mapping:  
+- Type: Feature  
+- Title Prefix: UXUE:  
 
 ---
 
@@ -171,19 +165,15 @@ UXUE changes user experience and is therefore classified as Feature.
 
 IA issues define or modify:
 
-- Canonical routes
-- Surface naming
-- Navigation structure
-- Public vs authenticated boundaries
-- Mental model clarity
+- Canonical routes  
+- Surface naming  
+- Navigation structure  
+- Public vs authenticated boundaries  
+- Mental model clarity  
 
-Mapping:
-- Type: Feature
-- Title Prefix: IA:
-
-If navigation structure or route architecture changes, it is IA.
-
-Canonical IA definitions live in the separate "Canonical Information Architecture" document.
+Mapping:  
+- Type: Feature  
+- Title Prefix: IA:  
 
 ---
 
@@ -191,16 +181,12 @@ Canonical IA definitions live in the separate "Canonical Information Architectur
 
 Spikes are time-boxed research or evaluation efforts.
 
-Mapping:
-- Type: Task
-- Title Prefix: SPIKE:
+Mapping:  
+- Type: Task  
+- Title Prefix: SPIKE:  
 
-A Spike must define:
-- The question being investigated
-- The expected outcome
-- The time boundary
-
-Spikes do not deliver production behavior.
+Rules:  
+- Must define question, expected outcome, and time boundary  
 
 ---
 
@@ -208,11 +194,9 @@ Spikes do not deliver production behavior.
 
 Refactors improve internal structure without changing behavior.
 
-Mapping:
-- Type: Task
-- Title Prefix: REFACTOR:
-
-If behavior changes, it is not a refactor.
+Mapping:  
+- Type: Task  
+- Title Prefix: REFACTOR:  
 
 ---
 
@@ -220,9 +204,9 @@ If behavior changes, it is not a refactor.
 
 Infrastructure issues relate to hosting, CI/CD, deployment, environment configuration, or operational setup.
 
-Mapping:
-- Type: Task
-- Title Prefix: INFRA:
+Mapping:  
+- Type: Task  
+- Title Prefix: INFRA:  
 
 ---
 
@@ -230,9 +214,9 @@ Mapping:
 
 Documentation issues update governance, policies, wiki content, or contributor instructions.
 
-Mapping:
-- Type: Task
-- Title Prefix: DOCS:
+Mapping:  
+- Type: Task  
+- Title Prefix: DOCS:  
 
 ---
 
@@ -240,18 +224,13 @@ Mapping:
 
 QA issues define structured validation of implemented behavior.
 
-Mapping:
-- Type: Task
-- Title Prefix: QA:
-
-QA issues do not introduce functionality.  
-They verify correctness against specification.
+Mapping:  
+- Type: Task  
+- Title Prefix: QA:  
 
 ---
 
 # Decision Guide
-
-If the work:
 
 Adds new capability → Feature  
 Changes navigation or routes → Feature with IA prefix  
@@ -267,64 +246,89 @@ Validates behavior → Task with QA prefix
 
 ---
 
-# Story Point Sizing Model
+# Sizing Model
 
-Effort estimation follows a modified Fibonacci scale.
+Sizing is predefined and should be selected, not estimated.
 
-1 point = 2 hours of focused engineering time.
+Mapping:
 
-Sizes:
-
-We observe a 1 to 1 mapping of story points to man-hours.
-XS = 1 point = 1 hours  
-etc.
-
+- XS = 1 point (1 hour)  
+- S = 2 points (2 hours)  
+- M = 3 points (3 hours)  
+- L = 5 points (5 hours)  
+- XL = 8 points (8 hours)  
 
 Rules:
 
-- If work exceeds 32 points, it must be broken down.
-- Epics are not sized.
-- Spikes are sized but must remain time-boxed.
-- Size reflects engineering effort and system impact, not urgency.
-- Epics must not carry story points used for velocity tracking.
-- Only implementable work items are sized.
+- Select the closest size based on effort  
+- Epics are not sized  
+- Spikes must remain time-boxed  
+- Only implementable work is sized  
 
-Full sizing definitions live in the separate "Story Point Sizing Model" document.
+---
+
+# Work Item Configuration Rules
+
+## Parent
+
+- Always assign a Parent (Epic)  
+- Determine Parent by:
+  - Identifying the **surface name** (e.g., Profile, Chat, Directory, Feed)  
+  - Searching GitHub for that surface  
+  - Selecting the corresponding **EPIC**  
+
+---
+
+## Assignee
+
+- Set Assignee if known  
+- If unknown, leave unassigned  
+
+---
+
+## Status
+
+- Set Status = **Ready** when the issue is fully defined and ready for development  
+- Do not set to Ready if requirements are unclear  
+
+---
+
+## Title Prefix Rules
+
+- Prefixes are mandatory  
+- Multiple prefixes are allowed when appropriate  
+
+Examples:  
+- SPIKE: FEATURE: Evaluate Repost Strategy  
+- UXUE: BUG: Fix Comment Overflow  
 
 ---
 
 # Governance Rules
 
-1. The GitHub Type field must contain only:
-   - Feature
-   - Bug
-   - Task
+1. The GitHub Type field must contain only:  
+   - Feature  
+   - Bug  
+   - Task  
 
-2. Title prefixes are mandatory for:
-   - EPIC
-   - NFR
-   - UXUE
-   - IA
-   - SPIKE
-   - REFACTOR
-   - INFRA
-   - DOCS
-   - QA
+2. Title prefixes are required and must follow canonical definitions  
 
-3. Do not invent new GitHub types.
+3. Multiple prefixes may be used when needed  
 
-4. Do not duplicate prefix meaning inside the Type field.
+4. Do not invent new GitHub types  
 
-5. If classification is unclear:
-   - Default to Feature for behavior
-   - Default to Task for quality or structure
-   - Default to Bug for defects
+5. Do not duplicate prefix meaning inside the Type field  
+
+6. If classification is unclear:  
+   - Default to Feature for behavior  
+   - Default to Task for quality or structure  
+   - Default to Bug for defects  
 
 ---
 
 # Related Governance Documents
 
-- Canonical Information Architecture
-- Story Point Sizing Model
+- Canonical Information Architecture  
+- Story Point Sizing Model  
 
 Operational clarity is part of platform integrity.
