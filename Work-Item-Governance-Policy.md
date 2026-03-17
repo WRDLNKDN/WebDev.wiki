@@ -43,16 +43,30 @@ Ask:
 |------------------|-------------------|-------------|----------------------|---------|
 | Bug | Behavior does not match intended design | Bug | BUG: | BUG: Profile Save Fails on Mobile |
 | Documentation | Governance, wiki, contributor docs | Task | DOCS: | DOCS: Update Legal Footer Links |
-| Epic | Container for related work | Task | EPIC: | EPIC: Chat |
-| Functional Feature | New or changed system behavior | Feature | FEAT: | FEAT: Create Guild Directory Filter Panel |
+| Epic | Container for related work | Task | EPIC: | EPIC: MVP Chat |
+| Functional Feature | New or changed system behavior | Feature | FEATURE: | FEATURE: Create Guild Directory Filter Panel |
 | IA | Structural navigation or route changes | Feature | IA: | IA: Add Directory as Canonical Surface |
 | Infrastructure | Deployment, CI/CD, hosting, environments | Task | INFRA: | INFRA: Configure Vercel Production Environment |
 | NFR | System quality attribute improvement | Task | NFR: | NFR: Enforce 6MB Attachment Limit |
 | QA | Structured test validation work | Task | QA: | QA: Join Flow Baseline |
 | Refactor | Internal cleanup without behavior change | Task | REFACTOR: | REFACTOR: Normalize Avatar Service Layer |
-| Security | Work requiring security review, hardening, or risk mitigation | Task | SECURITY: | SECURITY: FEAT: Add Auth Rate Limiting |
+| Security | Security-related work | Task | SECURITY: | SECURITY: FEATURE: Add Auth Rate Limiting |
 | Spike | Time-boxed research or investigation | Task | SPIKE: | SPIKE: Evaluate Supabase RLS Strategy |
 | UXUE | User experience or interaction improvement | Feature | UXUE: | UXUE: Rename Edit Signal to Edit Profile |
+
+---
+
+# Prefix Stacking
+
+- Prefix stacking is allowed for all prefixes  
+- Combine prefixes to reflect multiple aspects of the work  
+
+Examples:
+
+- SECURITY: FEATURE: Add Auth Rate Limiting  
+- UXUE: BUG: Fix Comment Overflow  
+- SPIKE: FEATURE: Evaluate Repost Strategy  
+
 ---
 
 # Type Definitions
@@ -61,17 +75,23 @@ Ask:
 
 Use Feature when work delivers new or modified system behavior OR changes how users navigate or experience the system.
 
+If a user can do something new, differently, or more clearly because of this issue, it is a Feature.
+
 ---
 
 ## Bug
 
 Use Bug when behavior does not match intended design or specification.
 
+A Bug restores intended behavior. It does not introduce new behavior.
+
 ---
 
 ## Task
 
 Use Task for work that does not directly introduce new user-facing functionality.
+
+This includes structural, quality, governance, and operational work.
 
 ---
 
@@ -84,6 +104,12 @@ Sizing is predefined and should be selected, not estimated.
 - M = 3 points (3 hours)  
 - L = 5 points (5 hours)  
 - XL = 8 points (8 hours)  
+
+Rules:
+
+- Epics are not sized  
+- Spikes must remain time-boxed  
+- Only implementable work is sized  
 
 ---
 
@@ -121,31 +147,10 @@ Status must follow these definitions:
 Once an item is set to **In Review** and reassigned:
 
 - The reviewing team member may:
-  - Move the item directly to **Done** (skipping additional review states), OR  
+  - Move the item directly to **Done**, OR  
   - Move the item back to **Ready** and reassign it to the original team for rework  
 
-- The reviewer may move the item through any valid status transitions as needed, except re-entering Review  
-
----
-
-## Title Prefix Rules
-
-- Prefixes are mandatory  
-- Multiple prefixes are allowed and stackable  
-
-Examples:  
-- SPIKE: FEATURE: Evaluate Repost Strategy  
-- UXUE: BUG: Fix Comment Overflow  
-
-### Security Prefix
-
-- SECURITY: is a prefix (not a label)  
-- Must be used for any work item requiring special security review  
-- Can be combined with other prefixes  
-
-Examples:  
-- SECURITY: FEAT: Add Auth Rate Limiting  
-- SECURITY: BUG: Fix Token Exposure  
+- The reviewer may move the item through valid status transitions as needed, except re-entering Review  
 
 ---
 
@@ -184,41 +189,29 @@ Priority must always be interpreted within context:
 
 Order of interpretation:
 
-1. Milestone (Phase)
-2. Demo label
-3. Priority label
-4. Priority number
+1. Milestone (Phase)  
+2. Demo label  
+3. Priority label  
+4. Priority number  
 
 Priority does not stand alone.
 
 Examples:
 
 - Phase 1 + Demo + Pri:Must + Priority 0  
-  = first work to do for the Beta demo within that milestone context
+  = first work to complete for the Beta demo  
 
 - Phase 1 + Demo + Pri:Should + Priority 0  
-  = should-have Beta demo work, sequenced after Demo Must items
+  = should-have demo work after must items  
 
 - Phase 1 + Demo + Pri:Could + Priority 0  
-  = could-have Beta demo work, sequenced after Demo Must and Demo Should items
+  = optional demo work after must and should items  
 
 - Phase 2 + Pri:Must + Priority 0  
-  = first must-have MVP work within that milestone context
+  = first MVP must-have work  
 
 - Phase Future + Pri:Could + Priority 0  
-  = highest-priority could item within Future, but still lower than active milestone work
-
-Interpretation rule:
-
-- Milestone sets the planning bucket
-- Demo label indicates upcoming demo relevance
-- Priority label sets importance within that bucket:
-  - Pri:Must
-  - Pri:Should
-  - Pri:Could
-- Priority number orders items within the same milestone + demo/label grouping
-
-This means Priority 0 is not globally highest or lowest on its own. It is read only within its milestone and label context.
+  = highest-priority future optional work  
 
 ---
 
