@@ -35,8 +35,6 @@ Ask:
 3. Does this improve system quality or structure?  
 4. Or is something broken?  
 
-Use the mapping table below to determine the correct GitHub type and required title prefix.
-
 ---
 
 # Canonical Mapping Table
@@ -57,213 +55,15 @@ Use the mapping table below to determine the correct GitHub type and required ti
 
 ---
 
-# Type Definitions
-
-## Feature
-
-Use Feature when work delivers new or modified system behavior OR changes how users navigate or experience the system.
-
-Includes:
-
-- New user capabilities  
-- Business logic changes  
-- API additions  
-- UX improvements  
-- Copy changes affecting interaction  
-- Information Architecture updates  
-- Route changes  
-- Navigation changes  
-
-If a user can do something new, differently, or more clearly because of this issue, it is a Feature.
-
----
-
-## Bug
-
-Use Bug when behavior does not match intended design or specification.
-
-Includes:
-
-- Runtime errors  
-- Broken flows  
-- Incorrect logic  
-- Rendering defects  
-- Authentication failures  
-- Data corruption  
-- Redirect loops  
-
-A Bug restores intended behavior. It does not introduce new behavior.
-
----
-
-## Task
-
-Use Task for work that does not directly introduce new user-facing functionality.
-
-This includes:
-
-- Non-Functional Requirements  
-- Epics  
-- Spikes  
-- Refactors  
-- Infrastructure work  
-- Governance updates  
-- Documentation updates  
-- QA validation work  
-
----
-
-# Internal Concept Rules
-
-## Epic
-
-Epics are containers for related issues.
-
-Mapping:  
-- Type: Task  
-- Title Prefix: EPIC:  
-
-Rules:  
-- Epics must link to all child issues  
-- Epics do not contain implementation details  
-- Epics are not sized  
-- Epics remain open until all child issues are complete  
-
----
-
-## NFR (Non-Functional Requirement)
-
-NFRs define system quality attributes such as:
-
-- Performance  
-- Security  
-- Accessibility  
-- Scalability  
-- Observability  
-- Logging  
-- Compliance  
-- Rate limiting  
-- Data retention  
-
-Mapping:  
-- Type: Task  
-- Title Prefix: NFR:  
-
----
-
-## UXUE (User Experience / User Engineering)
-
-UXUE issues improve user interaction, clarity, and consistency.
-
-Mapping:  
-- Type: Feature  
-- Title Prefix: UXUE:  
-
----
-
-## IA (Information Architecture)
-
-IA issues define or modify:
-
-- Canonical routes  
-- Surface naming  
-- Navigation structure  
-- Public vs authenticated boundaries  
-- Mental model clarity  
-
-Mapping:  
-- Type: Feature  
-- Title Prefix: IA:  
-
----
-
-## Spike
-
-Spikes are time-boxed research or evaluation efforts.
-
-Mapping:  
-- Type: Task  
-- Title Prefix: SPIKE:  
-
-Rules:  
-- Must define question, expected outcome, and time boundary  
-
----
-
-## Refactor
-
-Refactors improve internal structure without changing behavior.
-
-Mapping:  
-- Type: Task  
-- Title Prefix: REFACTOR:  
-
----
-
-## Infrastructure
-
-Infrastructure issues relate to hosting, CI/CD, deployment, environment configuration, or operational setup.
-
-Mapping:  
-- Type: Task  
-- Title Prefix: INFRA:  
-
----
-
-## Documentation
-
-Documentation issues update governance, policies, wiki content, or contributor instructions.
-
-Mapping:  
-- Type: Task  
-- Title Prefix: DOCS:  
-
----
-
-## QA
-
-QA issues define structured validation of implemented behavior.
-
-Mapping:  
-- Type: Task  
-- Title Prefix: QA:  
-
----
-
-# Decision Guide
-
-Adds new capability → Feature  
-Changes navigation or routes → Feature with IA prefix  
-Improves user interaction → Feature with UXUE prefix  
-Improves system quality → Task with NFR prefix  
-Fixes broken behavior → Bug  
-Groups related work → Task with EPIC prefix  
-Investigates feasibility → Task with SPIKE prefix  
-Improves internal code only → Task with REFACTOR prefix  
-Updates hosting or deployment → Task with INFRA prefix  
-Updates governance or wiki → Task with DOCS prefix  
-Validates behavior → Task with QA prefix  
-
----
-
 # Sizing Model
 
 Sizing is predefined and should be selected, not estimated.
-
-Mapping:
 
 - XS = 1 point (1 hour)  
 - S = 2 points (2 hours)  
 - M = 3 points (3 hours)  
 - L = 5 points (5 hours)  
 - XL = 8 points (8 hours)  
-
-Rules:
-
-- Select the closest size based on effort  
-- Epics are not sized  
-- Spikes must remain time-boxed  
-- Only implementable work is sized  
 
 ---
 
@@ -295,11 +95,19 @@ Rules:
 ## Title Prefix Rules
 
 - Prefixes are mandatory  
-- Multiple prefixes are allowed when appropriate  
+- Multiple prefixes are allowed  
 
 Examples:  
 - SPIKE: FEATURE: Evaluate Repost Strategy  
 - UXUE: BUG: Fix Comment Overflow  
+
+### Security Prefix
+
+- Use prefix: **SECURITY:** for any work item requiring special security review  
+
+Examples:  
+- SECURITY: FEAT: Add Auth Rate Limiting  
+- SECURITY: BUG: Fix Token Exposure  
 
 ---
 
@@ -311,24 +119,31 @@ Examples:
 - Phase 2 = MVP  
 - Phase Future = any work beyond MVP  
 
-Phases are transient planning constructs and may shift as priorities evolve.
+---
+
+## Labels (Strict Enforcement)
+
+The following are the **ONLY allowed labels**:
+
+- Demo  
+- Pri:Must  
+- Pri:Should  
+- Pri:Could  
+
+No additional labels should be created or used.
 
 ---
 
 ## Demo Labeling
 
-- Any work needed for an upcoming demo should be labeled:  
-  **demo**
-
-This label is transient and should be used to reflect near-term presentation or demo needs.
+- Any work needed for an upcoming demo should be labeled: **Demo**  
+- This label is transient  
 
 ---
 
 ## Priority Interpretation
 
 Priority must be read **within the context of Milestones first, then Labels, and Priority last**.
-
-Priority does not stand alone and should not be interpreted globally without its milestone and label context.
 
 Order of interpretation:
 
@@ -338,44 +153,43 @@ Order of interpretation:
 
 Examples:
 
-- **Phase 1 + label demo + Priority 0**  
-  means Beta work that is demo-related, but should be completed **after the immediate demo musts**
+- Phase 1 + Demo + Priority 0  
+  = Beta demo-related work, completed after demo musts  
 
-- **Phase 2 + no demo label + Priority 0**  
-  means MVP work with lower sequencing priority within that milestone/label context
+- Phase 2 + Pri:Must  
+  = MVP must-have work  
 
-- **Phase Future + Priority 0**  
-  does not outrank Phase 1 or Phase 2 work simply because it has a 0 priority
+- Phase Future + Pri:Could  
+  = Future optional work  
 
-Priority is relative within the planning bucket it belongs to.
+Priority is always relative to its milestone and label context.
 
 ---
 
 # Governance Rules
 
-1. The GitHub Type field must contain only:  
+1. GitHub Type must be:
    - Feature  
    - Bug  
    - Task  
 
-2. Title prefixes are required and must follow canonical definitions  
+2. Title prefixes are required  
 
-3. Multiple prefixes may be used when needed  
+3. Multiple prefixes allowed  
 
 4. Do not invent new GitHub types  
 
-5. Do not duplicate prefix meaning inside the Type field  
+5. Do not use labels outside the approved set  
 
 6. If classification is unclear:  
-   - Default to Feature for behavior  
-   - Default to Task for quality or structure  
-   - Default to Bug for defects  
+   - Feature = behavior  
+   - Task = structure/quality  
+   - Bug = defect  
 
 ---
 
 # Related Governance Documents
 
 - Canonical Information Architecture  
-- Story Point Sizing Model  
 
 Operational clarity is part of platform integrity.
