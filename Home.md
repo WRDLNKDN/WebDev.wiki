@@ -103,12 +103,3 @@ These pages define how the project is represented and governed:
   https://github.com/WRDLNKDN/WebDev/wiki/Structure-and-Governance  
 
 Read these before publishing content, representing the project, or assuming authority.
-
----
-
-## 🧾 Files, Assets, and Source of Truth
-
-Before creating, moving, or publishing files, read:
-
-- **Google Drive Structure and Usage**  
-  https://github.com/WRDLNKDN/WebDev/wi
