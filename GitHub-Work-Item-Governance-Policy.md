@@ -147,8 +147,9 @@ Status must follow these definitions:
 Once an item is set to **In Review** and reassigned:
 
 - The reviewing team member may:
-  - Move the item directly to **Done**, OR  
-  - Move the item back to **Ready** and reassign it to the original team for rework  
+  - Move the item directly to **Done**, OR "In Progress" if they want more granular track their own flow
+  - Move the item back right to **Ready** and reassign it to the original team member for rework  
+
 
 - The reviewer may move the item through valid status transitions as needed, except re-entering Review  
 
